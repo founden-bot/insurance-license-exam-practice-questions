@@ -201,4 +201,4 @@ D. Is insured at standard rates with no medical evidence
 
 ---
 
-[All subjects](../README.md) · [What your state asks](../README.md#what-each-state-asks) · [Insurance companies that pay for the license](https://salesjobs.now/insurance-companies-that-pay-for-your-license?utm_source=github&utm_medium=insurance-exam)
+[All subjects](../README.md) · [What your state asks](../README.md#what-each-state-asks) · [Insurance companies that pay for the license](../insurance-companies-that-pay-for-your-license.md)

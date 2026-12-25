@@ -93,7 +93,7 @@ Read on the states' and their exam companies' own pages on December 24, 2026. Ea
 
 ## Jobs that take you without a license
 
-Some insurers pay for the course and the exam, or hire you first and give you weeks to pass: [insurance companies that pay for your license](https://salesjobs.now/insurance-companies-that-pay-for-your-license?utm_source=github&utm_medium=insurance-exam), each in the words of its own job postings.
+24 insurers pay for the course, the exam or your study time, and 67 more hire you before you have the license: [insurance companies that pay for your license](insurance-companies-that-pay-for-your-license.md), each in the words of its own job postings.
 
 ## How the questions were made
 
