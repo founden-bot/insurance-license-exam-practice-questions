@@ -1,0 +1,9 @@
+title: Insurance license exam practice questions
+description: Free life and health and property and casualty insurance license exam practice questions with answers, and what each state asks before you may sell insurance.
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /insurance-license-exam-practice-questions
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links

@@ -1,0 +1,2601 @@
+$CATEGORY: Property and casualty insurance license exam (salesjobs.now)
+
+::basics-1::In insurance, what does the word "risk" mean?{
+~A condition that makes a loss more likely
+~The dollar amount paid after a loss
+~The event that actually causes a loss
+=Uncertainty about whether a loss will happen
+####Risk is uncertainty about loss. The cause of a loss is a peril, and a condition that raises the chance of loss is a hazard.
+}
+
+::basics-2::Which of these is a hazard rather than a peril?{
+~A windstorm that tears off a roof
+~A fire that destroys a garage
+=Faulty electrical wiring in a house
+~A theft of jewelry from a bedroom
+####Faulty wiring raises the chance of a fire, so it is a hazard. Windstorm, theft and fire are causes of loss, which are perils.
+}
+
+::basics-3::Which situation is a speculative risk?{
+~A home that could be damaged by a storm
+=Buying shares of stock that may rise or fall
+~A car that could be stolen from a driveway
+~A worker who could die unexpectedly
+####A speculative risk can end in a gain or a loss and is generally not insurable. The others offer only loss or no loss, which makes them pure risks.
+}
+
+::basics-4::According to the law of large numbers, what happens as an insurer covers more similar, independent exposures?{
+~The total dollar amount of all claims gets smaller
+~Each insured becomes less likely to suffer a loss
+=Actual losses tend to come closer to expected losses
+~The insurer no longer needs to set aside any money
+####A larger pool makes losses more predictable. It does not change how likely any one person is to have a loss.
+}
+
+::basics-5::A hurricane damages thousands of homes an insurer covers in one county. Which condition of an ideally insurable risk was weakest here?{
+~Losses that can be measured in dollars
+~Premiums that buyers can afford to pay
+~Losses that are unintentional and accidental
+=Losses that are independent of one another
+####One event hitting many insureds at once means the losses are not independent, which weakens the law of large numbers.
+}
+
+::basics-6::Under the principle of insurable interest, the buyer of insurance must{
+=stand to suffer a loss or harm if the insured event happens
+~expect to make a profit if the insured event happens
+~have paid at least one full year of premium in advance
+~hold legal title to whatever property or life is insured
+####Insurable interest means the buyer would be hurt by the loss. Legal title is not required.
+}
+
+::basics-7::For life insurance on another person, when does the law generally require insurable interest to exist?{
+=When the contract is made
+~When the claim is paid
+~When the insured person dies
+~At every premium due date
+####In life insurance the interest must exist at the start and need not exist later. Property insurance looks to the time of the loss.
+}
+
+::basics-8::Which best describes adverse selection?{
+=People with higher than average risk seek insurance more
+~Agents steer buyers toward the costliest policy sold
+~Insurers accept only the applicants with the lowest risk
+~Insureds grow careless once they have bought a policy
+####Adverse selection is the tendency of higher risks to buy more coverage. Growing careless after buying is a morale hazard.
+}
+
+::basics-9::Because Devon's bicycle is insured, Devon often leaves it unlocked and does not care what happens to it. This is an example of{
+~a physical hazard
+~a speculative risk
+=a morale hazard
+~adverse selection
+####Morale hazard is carelessness because insurance exists. A moral hazard involves dishonesty, such as causing a loss to collect.
+}
+
+::basics-10::An owner secretly sets fire to their own unprofitable shop to collect the insurance. The owner's willingness to do this is{
+=a moral hazard
+~a morale hazard
+~a physical hazard
+~a speculative risk
+####Moral hazard involves dishonesty or intent to gain from a loss. Morale hazard is mere carelessness.
+}
+
+::basics-11::Marisol decides never to own a motorcycle so that she cannot be hurt riding one. Which method of handling risk is this?{
+~Transfer
+=Avoidance
+~Retention
+~Reduction
+####Avoidance means not taking on the exposure at all. Reduction would be riding with a helmet.
+}
+
+::basics-12::A business sets money aside to pay its own small, frequent losses instead of insuring them. This is{
+=risk retention
+~risk transfer
+~risk reduction
+~risk avoidance
+####Keeping the loss and paying it yourself is retention, often called self-insurance. Buying a policy would transfer it.
+}
+
+::basics-13::Reinsurance is best described as{
+~the renewal of a lapsed policy by the same insurance company
+~a state fund that pays claims when an insurer becomes insolvent
+=insurance that an insurer buys to pass on part of its risk
+~a second policy that a consumer buys for the same property
+####A reinsurer takes over part of the primary insurer's risk in exchange for part of the premium. A state guaranty fund handles insolvencies.
+}
+
+::basics-14::Who owns a mutual insurance company?{
+~Its appointed agents
+~Its attorney-in-fact
+=Its policyholders
+~Its stockholders
+####A mutual is owned by its policyholders, who may receive dividends.
+}
+
+::basics-15::A fraternal benefit society is best described as{
+~a government agency that insures people private firms reject
+~a for-profit corporation that sells shares to the public
+~a group of syndicates whose members assume risks personally
+=a not-for-profit society with a lodge system serving its members
+####A fraternal operates without capital stock, for its members and their beneficiaries, with a lodge system.
+}
+
+::basics-16::In a reciprocal insurer, who administers the exchange of risk among the subscribers?{
+~A lead syndicate
+=An attorney-in-fact
+~A state commissioner
+~A board of stockholders
+####Each subscriber grants power of attorney to an attorney-in-fact, who runs the reciprocal.
+}
+
+::basics-17::Which statement about a Lloyd's association is correct?{
+~It is a federal program for risks private firms decline
+~The organization itself guarantees every member's policy
+=Individual underwriter members assume the risks they write
+~It is a mutual insurer owned by all of its policyholders
+####In a Lloyd's association each member assumes risk personally, and the organization takes on no obligation for it.
+}
+
+::basics-18::An insurer that is licensed and authorized to do business in a particular state is called{
+~a surplus lines insurer
+~a captive insurer
+=an admitted insurer
+~a domestic insurer
+####Admitted refers to being licensed in the state. Domestic refers to where the insurer was organized.
+}
+
+::basics-19::Coverage for an unusual risk that admitted insurers will not write is generally obtained from{
+~a state guaranty association that covers hard risks
+~a fraternal benefit society through one of its lodges
+=a nonadmitted insurer through the surplus lines market
+~a reinsurer that sells policies directly to the public
+####Surplus lines coverage comes from nonadmitted carriers when licensed insurers do not offer it.
+}
+
+::basics-20::Which set lists the basic elements of a legally enforceable contract?{
+~Offer and acceptance, a witness, a notary seal, legal purpose
+=Offer and acceptance, consideration, capacity, legal purpose
+~Consideration, a written form, a witness, competent parties
+~Capacity, equal bargaining power, a written form, payment
+####A contract needs mutual assent, consideration, capacity and legality. Witnesses, seals and equal bargaining power are not basic elements.
+}
+
+::basics-21::What is consideration in a contract?{
+~The insurer's approval of the application it receives
+=The value each party gives or promises to the other
+~The legal ability of each party to make the agreement
+~The careful review each party makes before signing
+####Consideration is the exchange of value or promises. Legal ability to agree is capacity.
+}
+
+::basics-22::Which person is most likely to lack the capacity needed to make a binding contract?{
+~A person who did not read it
+~A first-time buyer
+~A retired teacher
+=A young child
+####Capacity generally requires a minimum age and a sound mind. Failing to read a contract does not remove capacity.
+}
+
+::basics-23::A contract whose purpose is to do something unlawful fails which requirement?{
+~Capacity
+~Consideration
+~Acceptance
+=Legality
+####A court will not enforce a contract without a lawful purpose.
+}
+
+::basics-24::An insurance policy is a contract of adhesion. What does that mean?{
+~Each party's duties depend on an event that may never happen
+~Only one party makes a promise that the law will enforce
+=One party drafts it and the other has no real chance to bargain
+~Both parties negotiate every clause before either one signs
+####The insurer prepares the standard form. The dependence on a chance event makes a contract aleatory.
+}
+
+::basics-25::Kofi pays one premium and then has a covered fire, and the insurer pays far more than the premium. This unequal exchange shows that the contract is{
+~conditional
+~unilateral
+=aleatory
+~adhesive
+####In an aleatory contract, performance depends on a chance event, so the values exchanged can be very unequal.
+}
+
+::basics-26::In a unilateral contract,{
+~one side writes every term without bargaining
+~neither side has a duty that a court enforces
+=a promise is given in exchange for an act
+~each side exchanges a promise for a promise
+####A unilateral contract is accepted by performing, not by promising in return. A bilateral contract trades promises.
+}
+
+::basics-27::A policy says the insurer will pay only after the insured submits proof of loss. This reflects that the policy is a{
+=conditional contract
+~contract of adhesion
+~personal contract
+~unilateral contract
+####A conditional contract makes a duty depend on certain requirements being met.
+}
+
+::basics-28::Under the principle of indemnity, an insured who has a covered loss should be{
+~paid the full policy limit whatever the size of the loss
+=restored to no better than the position held before the loss
+~placed in a better position to reward buying the coverage
+~repaid every premium in addition to the amount of the loss
+####Indemnity makes the insured whole without a profit.
+}
+
+::basics-29::Which type of contract is generally NOT a contract of indemnity?{
+~A homeowners policy
+=A life insurance policy
+~A liability policy
+~A commercial property policy
+####Life insurance is a valued contract that pays a stated amount at death. Property and liability policies mostly indemnify.
+}
+
+::basics-30::The law in many states treats an applicant's statements on an insurance application as{
+~conditions of payment
+~endorsements
+~warranties
+=representations
+####Application statements are generally representations, which need only be material or fraudulent to matter if false. A warranty must be strictly met.
+}
+
+::basics-31::A misstatement on an application is most likely to let the insurer deny a claim if it{
+=would have changed the insurer's decision or premium
+~was made in ink instead of typed into an online form
+~concerned a detail that had no effect on underwriting
+~was discovered by the applicant before the policy began
+####A false statement counts when it is material or fraudulent, for example when the insurer would not have issued the policy at that rate.
+}
+
+::basics-32::Concealment in insurance means{
+~promising that a condition will remain true during the term
+~stating a fact that the speaker honestly believes is true
+~giving up a right that the contract allows one to enforce
+=failing to disclose a material fact that should be revealed
+####Concealment is withholding material information. Giving up a right is waiver.
+}
+
+::basics-33::An insurer knowingly and voluntarily gives up its right to require a written proof of loss. This is{
+=a waiver
+~a warranty
+~an estoppel
+~a concealment
+####Waiver is the voluntary surrender of a known right. Estoppel prevents someone from contradicting earlier words or conduct.
+}
+
+::basics-34::Which doctrine can stop an insurer from asserting a position that contradicts its earlier conduct, on which the insured relied?{
+~Adhesion
+=Estoppel
+~Parol evidence
+~Indemnity
+####Estoppel bars a party from going back on what it has said or done before.
+}
+
+::basics-35::The parol evidence rule generally prevents a party from{
+~asking a court to enforce the terms that the written contract states
+~showing in court that the written contract was obtained by fraud
+=using earlier oral promises to contradict a complete written contract
+~changing a written contract later by a signed written agreement
+####A complete written agreement cannot be varied by prior or same-time oral statements. Fraud and mistake can still be shown.
+}
+
+::basics-36::An agent's written contract states that the agent may collect initial premiums. This authority is{
+=express
+~implied
+~assumed
+~apparent
+####Express authority is granted directly, in writing or orally.
+}
+
+::basics-37::A customer reasonably believes Lee still represents an insurer because the insurer let Lee keep using its forms and signs. This is{
+~no authority at all
+~express authority
+~implied authority
+=apparent authority
+####Apparent authority arises from the principal's own conduct leading a third party to believe the agent may act.
+}
+
+::basics-38::An agent is expressly told to sell policies and also does the ordinary tasks needed to complete those sales. Authority for those tasks is{
+~apparent
+=implied
+~express
+~fiduciary
+####Implied authority covers steps reasonably necessary to carry out an express grant.
+}
+
+::basics-39::When buying commercial insurance through a broker, whom does the broker generally represent?{
+=The buyer
+~The insurer
+~The reinsurer
+~The state
+####A broker represents and advises buyers. An agent acts on behalf of insurers.
+}
+
+::basics-40::An agent collects a client's premium and uses it for personal bills before sending it on. Which duty has the agent most clearly broken?{
+=A fiduciary duty
+~A duty of adhesion
+~A duty of subrogation
+~A duty of indemnity
+####A fiduciary must act in the other party's interest and not for personal gain.
+}
+
+::property-basics-1::Which part of a property policy shows the named insured, the policy period, the covered location and the limits of coverage?{
+~Insuring agreement
+~Conditions
+=Declarations
+~Definitions
+####The declarations page holds the facts specific to this policy. The insuring agreement states the insurer's promise.
+}
+
+::property-basics-2::Which part of a property policy states the insurer's basic promise to provide insurance in return for the premium?{
+~Conditions
+~Declarations
+=Insuring agreement
+~Endorsements
+####The agreement is the exchange of the insurer's promise for premium and compliance with the policy.
+}
+
+::property-basics-3::A policy says the insured must give prompt notice of a loss and protect the property from further damage. In which part of the policy do these duties belong?{
+=Conditions
+~Definitions
+~Exclusions
+~Declarations
+####Duties after loss are conditions\: rules each side must follow for coverage to apply.
+}
+
+::property-basics-4::What is the purpose of the exclusions in an insurance policy?{
+=To list causes and situations the policy does not cover
+~To name the insured, the property and the limits
+~To give the meaning of special words in the policy
+~To list the duties the insured has after a loss
+####Exclusions remove certain causes and conditions from coverage.
+}
+
+::property-basics-5::Lena's agent adds a written amendment to her policy that changes its coverage. What is this amendment called?{
+~An exclusion
+~A binder
+~A declaration
+=An endorsement
+####An endorsement (also called a rider) adds, removes or changes coverage. A binder is temporary coverage before a policy is issued.
+}
+
+::property-basics-6::What is a peril?{
+~The amount of a loss that the insurer pays
+~A condition that raises the chance of a loss
+=The cause of a possible loss
+~The property that the policy insures
+####Fire, hail and theft are perils. A condition that raises the chance of loss is a hazard.
+}
+
+::property-basics-7::How does named peril coverage work?{
+=It covers only the causes of loss the policy lists
+~It covers every cause of loss the policy does not exclude
+~It covers only losses caused by the insured
+~It covers only the property items the policy lists
+####Named peril coverage lists what is covered. Open peril coverage covers everything not excluded.
+}
+
+::property-basics-8::A policy covers direct physical loss from any cause that is not excluded or limited. What is this approach called?{
+~Named peril coverage
+=Open peril coverage
+~Blanket coverage
+~Valued coverage
+####Open peril (all-risk) coverage starts broad and takes causes away through exclusions. Blanket refers to one limit over several items or places.
+}
+
+::property-basics-9::A fire damages Omar's bakery building. Which of these is an INDIRECT loss?{
+~The oven that the flames destroy
+~The shelves charred by the fire
+~The roof that burns through
+=The income lost while the bakery is closed for repairs
+####Indirect (consequential) loss follows from the direct damage. The burned items are direct losses.
+}
+
+::property-basics-10::A kitchen fire is put out with water, and the water ruins the floor below. The fire policy covers fire but the floor never burned. Which idea explains why the water damage is treated as caused by the fire?{
+~Coinsurance
+~Subrogation
+=Proximate cause
+~Abandonment
+####The proximate cause is the cause that in direct sequence, unbroken by a new intervening cause, produces the damage.
+}
+
+::property-basics-11::How is actual cash value usually figured?{
+~Market price of the home including the land
+=Replacement cost minus depreciation
+~Replacement cost plus a margin for inflation
+~Original purchase price minus the deductible
+####Depreciation reflects age and wear. Market value includes land and is a different measure.
+}
+
+::property-basics-12::A roof would cost $12,000 to replace today and has depreciated by 40 percent. Ignoring any deductible, what is its actual cash value?{
+~$4,800
+=$7,200
+~$8,400
+~$12,000
+####40 percent of $12,000 is $4,800, and $12,000 minus $4,800 is $7,200. $4,800 is only the depreciation.
+}
+
+::property-basics-13::What does replacement cost coverage pay for, up to the policy limits?{
+~The cost to replace minus depreciation for age and wear
+~The original price the insured paid for the property
+=The cost to repair or replace with no deduction for depreciation
+~The price the property would sell for on the open market
+####Replacement cost does not subtract depreciation. Subtracting it gives actual cash value.
+}
+
+::property-basics-14::Under a valued policy, what has the insurer and insured done before any loss?{
+=Agreed on the value of the property
+~Agreed to use the market price at loss time
+~Agreed to deduct depreciation from claims
+~Agreed to split each loss in fixed shares
+####A valued policy agrees the value in advance, so it is not worked out from the loss afterward. This is the idea behind agreed value coverage for items such as fine art.
+}
+
+::property-basics-15::An old house has plaster walls. Its policy settles damage with functionally equivalent property at a lower cost. What might the insurer pay to install after a fire?{
+~The full market value of the house instead of repairs
+~Nothing, because plaster is no longer a common material
+=Drywall that serves the same purpose as plaster
+~New hand-applied plaster matching the original
+####Functional replacement cost pays for a less costly item that does the same job rather than one of like kind and quality.
+}
+
+::property-basics-16::What does a coinsurance clause in a property policy require for a partial loss to be paid in full?{
+~Two insurers sharing every loss in equal parts
+~A deductible equal to a stated percentage of the limit
+~Payment of a stated percentage of each loss by the insured
+=Insurance equal to at least a stated percentage of the property's value
+####Property coinsurance is about insuring to value. The percentage share of each bill is health insurance coinsurance.
+}
+
+::property-basics-17::A building is worth $200,000. The policy has an 80 percent coinsurance clause and a $120,000 limit. Ignoring any deductible, what does the insurer pay for a $40,000 loss?{
+~$24,000
+=$30,000
+~$40,000
+~$32,000
+####Required insurance is $160,000. Carried divided by required is 120/160, or 75 percent, and 75 percent of $40,000 is $30,000.
+}
+
+::property-basics-18::A building has a value of $300,000 and an 80 percent coinsurance clause. The owner carries $180,000. Ignoring any deductible, how much is paid on a $20,000 loss?{
+~$12,000
+=$15,000
+~$16,000
+~$20,000
+####The owner needed $240,000. 180/240 is 75 percent, and 75 percent of $20,000 is $15,000.
+}
+
+::property-basics-19::A property worth $500,000 has an 80 percent coinsurance clause. The owner carries $450,000 and has a $50,000 covered loss. Ignoring any deductible, what is paid?{
+~$40,000
+~$56,250
+~$45,000
+=$50,000
+####The requirement is $400,000, and $450,000 meets it, so no penalty applies. The insurer never pays more than the loss.
+}
+
+::property-basics-20::Ana has a $500 deductible. A covered loss to her shed is $3,800, well within the limit. What does the insurer pay?{
+=$3,300
+~$3,800
+~$4,300
+~$500
+####The insured keeps the deductible\: $3,800 minus $500 is $3,300.
+}
+
+::property-basics-21::What is a policy limit?{
+~The amount the insured pays before the insurer does
+~The total premium charged for the policy period
+~The least the insured must carry to avoid a penalty
+=The most the policy will pay, overall or under a coverage
+####A limit caps the insurer's payment. The amount the insured pays first is the deductible.
+}
+
+::property-basics-22::A single limit that applies to property at more than one location, or to more than one class of property, is called what?{
+=Blanket coverage
+~Excess coverage
+~Specific coverage
+~Valued coverage
+####Blanket coverage spreads one limit over several places or classes. Specific coverage gives a stated limit to a particular item or location.
+}
+
+::property-basics-23::Under the New York standard fire policy, how long may a building be vacant or unoccupied before coverage for loss is suspended?{
+=More than 60 consecutive days
+~More than 180 consecutive days
+~More than 90 consecutive days
+~More than 10 consecutive days
+####The standard fire policy suspends coverage beyond a period of 60 consecutive days of vacancy or unoccupancy.
+}
+
+::property-basics-24::A family leaves for a long trip. Their furniture and belongings stay in the house. How is the house usually described?{
+=Unoccupied
+~Abandoned
+~Vacant
+~Condemned
+####Unoccupied means furnished but with no one living there for a time. Vacant means no furniture or other contents.
+}
+
+::property-basics-25::Under the standard fire policy, two policies cover the same building\: Company A for $100,000 and Company B for $300,000. Under pro rata sharing, what does Company A pay on a $40,000 loss?{
+~$20,000
+=$10,000
+~$30,000
+~$40,000
+####A holds 100,000 of 400,000 total insurance, or one quarter, and one quarter of $40,000 is $10,000.
+}
+
+::property-basics-26::Under pro rata liability, how is a loss shared when two policies cover the same property against the same peril?{
+~The older policy pays first until its limit is used
+~Each pays an equal half regardless of its limit
+~The insured picks one policy and the other pays nothing
+=Each pays in proportion to its share of the total insurance
+####Pro rata sharing follows each policy's limit compared with all insurance on the property.
+}
+
+::property-basics-27::A neighbor's contractor starts a fire that damages Raj's garage. Raj's insurer pays him and then pursues the contractor. What is this right called?{
+~Salvage
+=Subrogation
+~Appraisal
+~Abandonment
+####Subrogation lets the insurer step into the insured's rights against a third party after paying.
+}
+
+::property-basics-28::Which is a main purpose of subrogation?{
+~To let the insured hand damaged property to the insurer
+~To raise the policy limit after a large loss
+=To stop the insured from collecting twice for one loss
+~To settle a dispute about the amount of a loss
+####The right of recovery passes to the insurer to the extent it has paid, so the insured is not paid twice.
+}
+
+::property-basics-29::An insured and insurer agree the loss is covered but cannot agree on its amount. Which policy provision is meant for this?{
+~Abandonment
+~Cancellation
+=Appraisal
+~Subrogation
+####Appraisal resolves the amount of loss\: each side picks an appraiser and the two pick an umpire. It does not decide coverage disputes.
+}
+
+::property-basics-30::In the usual appraisal process, what happens when the two appraisers cannot agree?{
+=An umpire decides, and agreement by any two sets the amount
+~The insured's appraiser decides the amount alone
+~The policy is canceled and the premium is returned
+~The insurer's appraiser decides the amount alone
+####The two appraisers choose an umpire, and a decision agreed to by any two sets the loss.
+}
+
+::property-basics-31::Which of these is a duty of the insured after a property loss?{
+~Make all permanent repairs before reporting
+~Sue any third party before filing a claim
+~Hand the damaged property to the insurer
+=Protect the property from further damage
+####Insureds must give notice, protect the property and document the loss. Permanent repairs should wait until the insurer has reviewed the damage.
+}
+
+::property-basics-32::A fire badly damages Tom's boat shed. Tom tells the insurer to keep the wreck and pay the full limit. What does the usual abandonment condition say?{
+~The insurer must take any property damaged by fire
+~The insurer must take it if the damage exceeds half its value
+~The insured may abandon property once a claim is filed
+=The insured cannot force the insurer to take the property
+####The standard fire policy states there can be no abandonment to the company.
+}
+
+::property-basics-33::After paying for a damaged item, an insurer takes it and sells it to recover part of its payment. What is the remaining value of the item called?{
+~Subrogation
+~Depreciation
+~Assessment
+=Salvage
+####Salvage is value recoverable after a loss. Subrogation is recovery from a responsible third party.
+}
+
+::property-basics-34::A home has a mortgage. What does the mortgage clause generally do when a covered building is damaged?{
+=Pays the mortgagee and the insured as their interests appear
+~Pays only the insured, who then repays the lender
+~Pays only the real estate agent who sold the home
+~Cancels the loan by paying its full balance
+####The lender has an insurable interest in the building, so it is named in payment.
+}
+
+::property-basics-35::An insurer denies the owner's claim because of the owner's act. A named mortgagee meets its own duties under the standard mortgage clause. What is true?{
+~The mortgagee loses its rights along with the owner
+~The mortgagee must wait for the owner to win in court
+~The mortgagee gets a premium refund instead of payment
+=The mortgagee's valid claim is not defeated by the denial
+####The mortgage clause protects the lender's claim even when the owner's claim is denied.
+}
+
+::property-basics-36::A lender finances Kim's scheduled jewelry and is listed on the declarations to be protected for that personal property. What is the lender called?{
+~An adjuster
+~A beneficiary
+=A loss payee
+~A mortgagee
+####A loss payee is named for listed personal property. A mortgagee holds an interest in the building.
+}
+
+::property-basics-37::What is a binder?{
+~The signed application kept in the insurer's file
+~A clause that adds property to an issued policy
+=Temporary coverage that applies until a policy is issued
+~A notice that the insurer will not renew coverage
+####A binder gives coverage while the policy is being written or delivered.
+}
+
+::property-basics-38::Which describes cancellation, as opposed to nonrenewal?{
+~Coverage continues at a higher premium
+=Coverage ends during the policy period
+~Coverage is suspended until a claim is paid
+~Coverage ends at the policy's expiration date
+####Cancellation ends coverage midterm. Nonrenewal means the insurer will not continue it when the term ends.
+}
+
+::property-basics-39::A policy expires June 30, and the insurer sends notice in advance that it will not offer another term. What is this?{
+=Nonrenewal
+~Cancellation
+~Rescission
+~Abandonment
+####Refusing to continue at the expiration date is nonrenewal. Cancellation happens before that date.
+}
+
+::property-basics-40::A loss is caused by two perils acting together, one covered and one not. Under the doctrine of concurrent causation, how have insurers been required to treat it?{
+~Pay exactly half of the loss
+~Pay only after a court ruling
+~Deny the whole loss
+=Pay the loss
+####Concurrent causation has led to payment when a covered peril combines with an uncovered one. Many forms now use wording to block it for certain exclusions.
+}
+
+::homeowners-1::Under the standard homeowners special form, what does Coverage A insure?{
+~The insured's personal belongings anywhere
+~Detached structures such as a shed or fence
+~Extra living costs while the home is unfit
+=The dwelling and structures attached to it
+####Coverage A is the dwelling, including attached structures. Detached ones fall under Coverage B.
+}
+
+::homeowners-2::Which loss would fall under Coverage B, Other Structures, of a homeowners policy?{
+~Hail damage to an attached porch roof
+~Hail damage to a rented car
+~Hail damage to patio chairs
+=Hail damage to a detached garage
+####Coverage B is for structures set apart from the dwelling by clear space. An attached porch is part of Coverage A.
+}
+
+::homeowners-3::Under the standard special form, what is the basic limit for Coverage B?{
+~20 percent of the Coverage A limit
+~50 percent of the Coverage A limit
+~5 percent of the Coverage A limit
+=10 percent of the Coverage A limit
+####Coverage B is 10 percent of A and is added to it, not taken out of it.
+}
+
+::homeowners-4::A home is insured for $300,000 under Coverage A with the standard other structures limit. A covered fire destroys a detached workshop worth $45,000 that is not used for business. What is the most paid under Coverage B, before any deductible?{
+~$15,000
+=$30,000
+~$45,000
+~$60,000
+####10 percent of $300,000 is $30,000, so the $45,000 loss is capped there.
+}
+
+::homeowners-5::Which three homeowners coverages are usually set automatically as percentages of the Coverage A limit?{
+~B, E and F
+=B, C and D
+~C, E and F
+~D, E and F
+####Other structures, personal property and loss of use scale with the dwelling limit. Liability and medical payments limits are chosen separately.
+}
+
+::homeowners-6::Under the standard special form, which of these is personal property the policy does NOT cover?{
+~The insured's television
+~The insured's clothing
+~The insured's sofa
+=The insured's pet parrot
+####Animals, birds and fish are listed as property not covered.
+}
+
+::homeowners-7::Dev's laptop is stolen from a hotel room on a vacation abroad. Under the standard special form, where does Coverage C apply to the insured's personal property?{
+~Only within 100 miles of home
+~Only within the United States
+~Only on the residence premises
+=Anywhere in the world
+####Coverage C follows the insured's property anywhere, subject to special limits and some restrictions.
+}
+
+::homeowners-8::Under the standard special form, which coverage pays the extra cost of a motel and restaurant meals while a fire-damaged home cannot be lived in?{
+=Coverage D, Loss of Use
+~Coverage E, Personal Liability
+~Coverage C, Personal Property
+~Coverage F, Medical Payments
+####Additional living expense under Coverage D pays the necessary increase in living costs.
+}
+
+::homeowners-9::A covered fire forces the Lees out for a month. Their mortgage payment continues as before. What does additional living expense pay?{
+~All living costs, including the usual mortgage
+~A flat amount equal to the Coverage D limit
+~Only the mortgage payment for that month
+=Only the increase in living costs above normal
+####It covers the necessary increase needed to keep the household's normal standard of living.
+}
+
+::homeowners-10::Nia rents out a room of their home, and a covered loss makes that room unfit to live in. Which part of Coverage D replaces the lost rent, less expenses that stop?{
+~Civil authority
+~Landlord's furnishings
+=Fair rental value
+~Additional living expense
+####Fair rental value covers the rented part of the premises. Additional living expense covers the insured's own extra costs.
+}
+
+::homeowners-11::Under the standard special form, how long does Civil Authority coverage last when officials bar access because a neighboring home was damaged by a covered peril?{
+=No more than two weeks
+~No more than 90 days
+~No more than 72 hours
+~No more than 30 days
+####Coverage D pays for up to two weeks when a civil authority prohibits use of the home.
+}
+
+::homeowners-12::Under the standard special form, how are the dwelling and other structures (Coverages A and B) insured?{
+~Against only the perils named for personal property
+~Against fire, lightning and internal explosion only
+~Against any loss, with no exclusions at all
+=Against direct physical loss unless excluded or limited
+####The special form is open peril on the buildings and named peril on personal property.
+}
+
+::homeowners-13::Under the standard special form, how is personal property insured?{
+~Against fire and lightning only
+=Against a list of named perils
+~Against all causes not excluded
+~Against theft and vandalism only
+####Coverage C lists its perils, such as fire, windstorm, theft and falling objects. The open peril wording applies to the buildings.
+}
+
+::homeowners-14::Which homeowners form gives open peril coverage on personal property as well as on the dwelling?{
+~HO-8, the modified form
+=HO-5, the comprehensive form
+~HO-2, the broad form
+~HO-3, the special form
+####HO-5 broadens personal property coverage beyond the HO-3's named perils.
+}
+
+::homeowners-15::Which form is designed for a tenant who needs to insure belongings and personal liability but not the building?{
+~HO-8
+=HO-4
+~HO-6
+~HO-2
+####HO-4 is the renters (contents broad) form. HO-6 is for condo unit owners.
+}
+
+::homeowners-16::Marisol owns a condominium unit, and the association insures the main building. Which homeowners form fits Marisol?{
+~HO-3
+~HO-4
+=HO-6
+~HO-8
+####HO-6 is the unit-owners form. It covers the unit items and property the association's policy does not.
+}
+
+::homeowners-17::Which form is meant for an older home whose cost to rebuild is far higher than its market value?{
+~HO-5
+~HO-6
+~HO-3
+=HO-8
+####The HO-8 modified form uses functional replacement cost, repairing with common modern materials.
+}
+
+::homeowners-18::Which need would a standard dwelling policy typically NOT meet without added coverage, unlike a standard homeowners policy?{
+=Personal liability protection
+~Fire damage to the building
+~Damage from an internal explosion
+~Lightning damage to the building
+####Dwelling policies typically do not include liability. Fire, lightning and internal explosion are the basic perils.
+}
+
+::homeowners-19::Which perils make up the core of the DP-1 basic dwelling form?{
+~Fire, freezing and collapse
+=Fire, lightning and internal explosion
+~Fire, theft and falling objects
+~Fire, flood and earthquake
+####Other perils are added by extended coverage or endorsement.
+}
+
+::homeowners-20::A landlord has a DP-3 special form on a rental house. Which statement is true?{
+=The buildings are open peril and personal property is named peril
+~The buildings and personal property are both fire only
+~The buildings and personal property are both open peril
+~The buildings are named peril and personal property is open peril
+####DP-3 gives open peril coverage on real property only.
+}
+
+::homeowners-21::Under the 2011 edition of the standard special form, what is the special limit for money?{
+~$1,000
+~$1,500
+~$2,500
+=$200
+####Money, bank notes, bullion and similar items are limited to $200. The 2022 edition raised it to $300. If your state's exam outline names an edition, learn that one's amounts.
+}
+
+::homeowners-22::A burglar takes $6,000 of jewelry from a home insured on the 2011 edition of the standard special form, with no endorsements. Before any deductible, what is the most paid for the jewelry?{
+~$6,000
+~$5,000
+=$1,500
+~$2,500
+####Theft of jewelry, watches and furs has a $1,500 special limit. $2,500 is the firearms theft limit. The 2022 edition raised them to $2,000 and $3,000.
+}
+
+::homeowners-23::Under the 2011 edition of the standard special form, what is the special limit for loss of firearms by theft?{
+~$5,000
+~$200
+=$2,500
+~$1,500
+####Theft of firearms and related equipment is limited to $2,500. The 2022 edition raised it to $3,000.
+}
+
+::homeowners-24::Priya owns a $9,000 ring and wants it insured for its full value. What is the usual solution?{
+=A scheduled personal property endorsement
+~A higher medical payments limit
+~A lower dwelling deductible
+~A higher Coverage E liability limit
+####Scheduling lists the item with its own amount, beyond the policy's special limits.
+}
+
+::homeowners-25::Which of these is excluded from the standard homeowners special form?{
+~Windstorm
+~Fire
+~Theft
+=Flood
+####Water exclusions remove flood and surface water. Flood insurance is bought separately.
+}
+
+::homeowners-26::An earthquake cracks Sam's walls and then a fire breaks out. Under the standard special form, what is covered?{
+~Neither the earthquake nor the fire damage
+~Both the earthquake and the fire damage
+~The earthquake damage, but not the fire damage
+=The fire damage, but not the earthquake damage
+####Earth movement is excluded, but direct loss by fire that results from it is covered.
+}
+
+::homeowners-27::Which of these losses to a dwelling is excluded under the standard special form?{
+=Gradual wear and tear on the roof
+~Hail damage to the roof
+~Fire damage to the roof
+~A tree falling through the roof
+####Wear and tear and deterioration are excluded because they are expected, not sudden.
+}
+
+::homeowners-28::A sewer backs up into a finished basement. Under the standard special form with no endorsement, what applies?{
+~The loss is paid under Coverage E
+~The loss is paid under Coverage F
+=The loss is excluded
+~The loss is paid in full
+####Water that backs up through sewers or drains is excluded. A water backup endorsement adds it.
+}
+
+::homeowners-29::A city code requires costlier wiring when a fire-damaged home is rebuilt. Under the standard special form, what ordinance or law coverage is built in?{
+~No amount without buying an endorsement
+~Up to 50 percent of the Coverage A limit
+~Up to 10 percent of the Coverage C limit
+=Up to 10 percent of the Coverage A limit
+####The form includes 10 percent of A for increased costs from building laws. An endorsement can raise it.
+}
+
+::homeowners-30::Chen runs a paid daycare from home. Which best describes the standard homeowners liability coverage for injuries arising from that business?{
+~It is covered up to half the limit
+~It is covered only under Coverage F
+~It is covered in full
+=It is excluded
+####Section II excludes business activity. A home business endorsement or separate policy is needed.
+}
+
+::homeowners-31::A guest trips on a loose step at Ivy's home and sues. Which coverage provides a defense and pays damages Ivy is legally liable for?{
+~Coverage A, Dwelling
+~Coverage D, Loss of Use
+=Coverage E, Personal Liability
+~Coverage F, Medical Payments
+####Coverage E defends and pays when the insured is legally liable.
+}
+
+::homeowners-32::A visitor is bitten by Luis's dog and needs stitches. Which coverage can pay the visitor's medical bills without first proving Luis was at fault?{
+=Coverage F, Medical Payments to Others
+~Coverage D, Loss of Use
+~Coverage E, Personal Liability
+~Coverage C, Personal Property
+####Medical payments applies regardless of legal liability.
+}
+
+::homeowners-33::Under the standard special form, whose injuries are NOT paid by medical payments to others?{
+=The named insured's own child who lives there
+~A delivery person hurt on the front walk
+~A friend bitten by the insured's cat
+~A neighbor visiting with permission
+####Coverage F does not apply to the insured or regular household residents.
+}
+
+::homeowners-34::Under the 2011 edition of the standard special form, up to what amount per occurrence is damage to property of others paid, regardless of fault?{
+~$2,500
+=$1,000
+~$200
+~$500
+####This additional coverage pays at replacement cost up to $1,000. The 2022 edition raised it to $5,000.
+}
+
+::homeowners-35::A windstorm blows off shingles, and the owner nails up a tarp to stop further damage. Under the standard special form, how is that temporary cost treated?{
+~The owner pays it with no reimbursement
+~It is paid only if repairs exceed $2,500
+=The reasonable cost is covered
+~It is paid only under Coverage E
+####Reasonable repairs to protect covered property from further damage from a covered peril are reimbursed.
+}
+
+::homeowners-36::Under the 2011 edition of the standard special form, what does trees and shrubs coverage pay at most for any one tree?{
+~$250
+~$2,500
+~$1,000
+=$500
+####The coverage totals up to 5 percent of the dwelling limit, with no more than $500 for one tree or shrub. The 2022 edition raised that to $1,500.
+}
+
+::homeowners-37::Under the standard special form, which peril is NOT covered for damage to the insured's trees and shrubs?{
+~Fire
+~Theft
+=Windstorm
+~Vandalism
+####The listed perils for trees include fire, theft and vandalism, but not wind.
+}
+
+::homeowners-38::A covered fire leaves a pile of debris. The damage plus removal cost exceeds the limit on the damaged property. Under the standard special form, how much extra is available for debris removal?{
+~1 percent of that limit
+~25 percent of that limit
+~No additional amount
+=5 percent of that limit
+####Debris removal is inside the limit, with an extra 5 percent when the limit is used up.
+}
+
+::homeowners-39::A home would cost $400,000 to rebuild and is insured for $340,000. A covered fire causes $50,000 of damage to the building, and the owner has had it repaired. Under the standard special form, how is it paid, ignoring the deductible?{
+~$42,500, a proportional share
+~$40,000, the 80 percent share
+=$50,000, at replacement cost
+~$50,000 minus depreciation
+####80 percent of $400,000 is $320,000. The insured carries more, so once the repairs are done replacement cost applies without depreciation.
+}
+
+::homeowners-40::Under the standard special form, how is a loss to personal property settled unless the policy is endorsed?{
+~At replacement cost
+~At agreed value
+=At actual cash value
+~At market value of the home
+####Contents are settled at actual cash value, but not more than the cost to repair or replace. A replacement cost endorsement changes this.
+}
+
+::homeowners-41::Under the standard special form, after how long a vacancy does the policy stop covering vandalism and glass breakage to the dwelling?{
+~More than 120 consecutive days
+~More than 14 consecutive days
+=More than 60 consecutive days
+~More than 30 consecutive days
+####A dwelling vacant beyond 60 days loses these coverages. A dwelling under construction is not considered vacant.
+}
+
+::homeowners-42::How is a mobile home usually insured for its structure, contents and liability?{
+~With an HO-4 renters form
+~With a personal auto policy
+=With a package policy written for mobile homes
+~With an HO-6 unit-owners form
+####Mobile homeowner policies are package policies made for these homes.
+}
+
+::homeowners-43::What are the maximum NFIP building and contents limits for a single-family home?{
+~$250,000 building and $250,000 contents
+~$500,000 building and $250,000 contents
+~$100,000 building and $50,000 contents
+=$250,000 building and $100,000 contents
+####Residential maximums are $250,000 on the dwelling and $100,000 on contents.
+}
+
+::homeowners-44::Ken buys a new NFIP policy, with no loan closing or map change involved. When does coverage generally start?{
+~On the 10th day after application and payment
+~On the day the application is signed
+=On the 30th day after application and payment
+~On the 90th day after application and payment
+####The general rule is a 30-day waiting period, with exceptions.
+}
+
+::homeowners-45::A flood forces a family out of their insured home. Under the Standard Flood Insurance Policy, what about their hotel bills?{
+~They are paid under contents coverage
+=They are not covered
+~They are paid for up to two weeks
+~They are paid up to 20 percent of the building limit
+####The flood policy does not pay additional living expenses.
+}
+
+::personal-auto-1::In auto liability limits written as 50/100/25, what does the second number mean?{
+~The most paid for all claims during the policy period
+~The most paid for property damage in one accident
+~The most paid for bodily injury to any one person
+=The most paid for bodily injury to all people in one accident
+####The order is bodily injury per person, bodily injury per accident, then property damage per accident.
+}
+
+::personal-auto-2::Maria has 50/100/25 liability limits. She causes a crash that does $70,000 of bodily injury to one person, $20,000 to a second person, and $30,000 of property damage. How much will her liability coverage pay in total?{
+~$75,000
+~$120,000
+=$95,000
+~$100,000
+####The first person is capped at $50,000, the second is paid $20,000 and property damage is capped at $25,000, for $95,000.
+}
+
+::personal-auto-3::Devon carries 50/100/25 limits and causes a crash in which three people each have $60,000 of bodily injury. What is the most the bodily injury liability coverage will pay?{
+~$50,000
+=$100,000
+~$180,000
+~$150,000
+####Each person is capped at $50,000, and all of them together are capped at the $100,000 per accident limit.
+}
+
+::personal-auto-4::A driver has a $300,000 combined single limit. In one at-fault crash they owe $220,000 for injuries and $40,000 for property damage. How much does the liability coverage pay?{
+~$300,000
+~$150,000
+=$260,000
+~$220,000
+####A combined single limit is one amount for bodily injury and property damage together, and the whole $260,000 fits within it.
+}
+
+::personal-auto-5::Which auto coverage pays for damage the insured causes to another person's fence?{
+=Property damage liability
+~Collision
+~Medical payments
+~Other than collision
+####Liability coverage pays for harm to others; collision and other than collision pay for damage to the insured's own car.
+}
+
+::personal-auto-6::What does medical payments coverage in a personal auto policy do?{
+=Pays medical expenses of the insured and passengers regardless of fault
+~Pays injured people in other cars for pain and suffering
+~Pays the insured's lost wages when another driver is uninsured
+~Pays medical expenses only when the insured was not at fault
+####Medical payments is a no-fault coverage for medical and funeral costs. Claims for pain and suffering are liability claims.
+}
+
+::personal-auto-7::Keisha is injured when a hit-and-run driver strikes her car and is never found. Which of her coverages is designed to pay for her bodily injury as damages the other driver owed?{
+~Bodily injury liability coverage
+=Uninsured motorist coverage
+~Collision coverage
+~Property damage liability coverage
+####Standard forms treat an unidentified hit-and-run driver as uninsured. Her own liability coverage pays only others.
+}
+
+::personal-auto-8::A policy pays underinsured motorist damages above the other driver's limit, up to the difference between the two limits. Sam has $100,000 of underinsured motorist coverage, the at-fault driver has a $35,000 liability limit, and Sam's damages are $80,000. What does Sam's underinsured motorist coverage pay?{
+~$65,000
+~$80,000
+=$45,000
+~$35,000
+####The other insurer pays $35,000. The remaining $45,000 is within the $65,000 difference between the limits.
+}
+
+::personal-auto-9::Which loss is normally paid under collision coverage?{
+~Hail dents the insured's parked car
+=The insured's car overturns on a curve
+~The insured's car strikes a deer
+~The insured's car is stolen from a lot
+####Collision means contact with another object or upset of the car. Theft, hail and animal contact fall under other than collision.
+}
+
+::personal-auto-10::A falling tree limb damages Andre's parked car. Under the standard definitions, which coverage applies?{
+~Uninsured motorist property damage
+~Collision
+=Other than collision
+~Property damage liability
+####Falling objects are listed among other than collision (comprehensive) causes of loss, even though something hit the car.
+}
+
+::personal-auto-11::Priya's car is a total loss in an at-fault crash. Its actual cash value is $12,000 and her collision deductible is $500. How much does the insurer pay, ignoring salvage and fees?{
+~$500
+~$12,000
+~$12,500
+=$11,500
+####Physical damage coverage pays up to actual cash value less the deductible.
+}
+
+::personal-auto-12::Who most often requires a car owner to carry collision and other than collision coverage?{
+~The state's assigned risk plan
+~Every state's financial responsibility law
+=The lender or leasing company until the car is paid off
+~The other drivers' liability insurers
+####State laws focus on liability and related coverages. Physical damage coverage protects the lender's collateral.
+}
+
+::personal-auto-13::Right after a covered accident, which of these is a duty of the insured under a personal auto policy?{
+~Repair the car before the insurer can inspect it
+~Agree on fault with the other driver at the scene
+~Pay the other driver's repair bill before reporting
+=Promptly tell the insurer how, when and where it happened
+####The insured must give prompt notice. Voluntarily paying or admitting obligations is done at the insured's own cost.
+}
+
+::personal-auto-14::A person seeking uninsured motorist benefits after a hit-and-run has which additional duty?{
+=To promptly notify the police
+~To find the driver before filing a claim
+~To cancel their medical payments coverage
+~To sue the state motor vehicle department
+####The policy adds prompt police notice for hit-and-run claims under uninsured motorist coverage.
+}
+
+::personal-auto-15::After an insurer pays Lena for a crash another driver caused, what does subrogation allow?{
+~Lena may collect the full amount a second time
+=The insurer may recover what it paid from the party at fault
+~The insurer may raise the policy limit after the loss
+~Lena may transfer her policy to the other driver
+####The insurer takes over the insured's right of recovery up to what it paid, and the insured must not harm that right.
+}
+
+::personal-auto-16::Under a typical personal auto policy, who is an insured for liability while using the covered auto?{
+~Only people who are listed as passengers at the time
+~Only the person whose name is on the declarations page
+=The named insured, household family members, and others using it with permission
+~Anyone using it, including a person who took it without permission
+####Coverage extends beyond the named insured to household members and permissive users, but not to someone who takes the car.
+}
+
+::personal-auto-17::Under the personal auto policy, which vehicle is a temporary substitute auto?{
+=A borrowed car used while the insured's car is in the shop
+~A second car the insured bought last week
+~A car a household member uses every day for work
+~A car the insured rents out to a neighbor
+####A temporary substitute replaces a covered auto for a short time because of breakdown, repair, servicing, loss or damage.
+}
+
+::personal-auto-18::Tom buys a new private passenger car during the policy period to replace the one listed on his policy. What does the standard policy generally provide?{
+~Coverage only if he buys a second separate policy
+~No coverage of any kind until the next renewal
+=Liability coverage carries over, subject to the policy's notice rules for physical damage
+~Physical damage coverage for life with no notice to the insurer
+####A newly acquired replacement auto is picked up automatically, but the insured must notify the insurer within the policy's time limit to keep some coverage.
+}
+
+::personal-auto-19::A household member owns a car that is not listed on the named insured's policy, and that member drives it. Why is their liability for it usually NOT covered by that policy?{
+~Household members are never insureds under the policy
+~Liability coverage applies only on business trips
+=Vehicles owned by a household member but not listed are excluded
+~The policy covers only cars less than a year old
+####Otherwise a household could insure one car and get coverage on every other car it owns.
+}
+
+::personal-auto-20::Jordan uses their personal car to deliver food for pay and causes a crash during a delivery. Under the standard personal auto policy, what is the likely result?{
+~The claim is paid as a temporary substitute use
+=The claim is excluded as carrying or delivering for a fee
+~The claim is paid at double the liability limit
+~The claim is paid because food is not a passenger
+####Carrying persons or property for compensation is excluded unless an endorsement or commercial coverage is bought.
+}
+
+::personal-auto-21::Which use is NOT removed from coverage by the livery or delivery exclusion?{
+~Delivering meals for wages and tips
+=A share-the-expense car pool
+~Driving paying passengers as a taxi
+~Delivering packages for a fee
+####Sharing costs in a car pool is not treated as carrying people for a fee.
+}
+
+::personal-auto-23::An insured deliberately rams a neighbor's car during an argument. How does the insured's auto liability coverage respond?{
+~It pays under the insured's collision deductible
+~It pays only the insurer's share of half the damage
+~It pays because the neighbor was not at fault
+=It excludes damage the insured intended or expected
+####Insurance covers accidents. Intentional damage by the insured is excluded.
+}
+
+::personal-auto-24::Under a no-fault auto system, who first pays an injured driver's covered medical costs?{
+~The insurer of the driver who caused the crash
+~The injured driver's employer in all cases
+~The state motor vehicle department
+=The driver's own insurer
+####No-fault requires each person's own insurer to pay certain losses regardless of who caused the accident.
+}
+
+::personal-auto-25::Besides medical expenses, which loss can personal injury protection (PIP) commonly cover that medical payments usually does not?{
+~Damage to another person's property
+~Damage to the insured's car
+=Lost wages
+~Theft of the insured's car
+####PIP is broader than medical payments and can add lost income, replacement services and funeral costs.
+}
+
+::personal-auto-26::Where a state offers a limited right to sue option with no-fault coverage, what does the driver give up?{
+=Some ability to sue for pain and suffering
+~The right to buy collision coverage
+~All ability to sue for any economic loss
+~The right to have their own medical bills paid
+####A limitation on lawsuit restricts non-economic claims except for serious injuries, in exchange for lower premium.
+}
+
+::personal-auto-27::What is the purpose of a state financial responsibility law?{
+~To pay the claims of insurers that become insolvent
+~To set the price every insurer charges drivers
+~To require every driver to buy collision coverage
+=To require drivers to show they can pay for harm they cause
+####Drivers commonly satisfy the law with minimum liability insurance. It protects others, not the driver's own car.
+}
+
+::personal-auto-28::What is an SR-22 filing?{
+~A waiver that removes a driver's duty to carry insurance
+=Proof filed with the state that a driver carries required insurance
+~A police report of an accident with injuries
+~An application for collision coverage on a new car
+####It is usually required after a serious violation or an uninsured accident, and the insurer files it.
+}
+
+::personal-auto-29::Because of a poor driving record, Nadia cannot buy auto insurance in the voluntary market. What can she turn to?{
+~The collision coverage of a relative's policy
+~A surety bond that replaces her need to drive legally
+=The state's automobile insurance plan, or assigned risk plan
+~A personal umbrella policy with no auto policy under it
+####The plan assigns high-risk applicants to insurers doing business in the state.
+}
+
+::personal-auto-30::How does an automobile insurance assigned risk plan place applicants?{
+=It assigns them to private insurers doing business in the state
+~It gives each applicant a waiver of the insurance law
+~The state treasury insures them directly with tax money
+~It places them all with the insurer that declined them
+####The risk is shared among private insurers rather than carried by the state.
+}
+
+::personal-auto-31::Elena owes $22,000 on her car loan when the car is totaled. Its actual cash value is $18,000. Ignoring any deductible, what amount is gap insurance meant to cover?{
+~$40,000
+=$4,000
+~$18,000
+~$22,000
+####The standard policy pays the $18,000 value, and gap pays the difference between that and the loan balance.
+}
+
+::personal-auto-32::Which buyer has the clearest need for gap insurance?{
+=A buyer who financed a new car with a very small down payment
+~A person who never owns a car and takes the bus
+~An owner who carries only the state minimum liability on a paid-off car
+~A buyer who paid cash for an older used car
+####A gap arises when the loan or lease balance can be higher than the car's market value.
+}
+
+::personal-auto-33::A renter is offered a collision damage waiver at the rental counter. What should they check before buying it?{
+~Whether the rental firm carries their homeowners policy
+~Whether their life insurance pays for dented fenders
+~Whether their health plan repairs rental vehicles
+=Whether their own auto policy already covers damage to a rental car
+####Personal auto physical damage coverage often extends to a rental car, so the waiver may duplicate it.
+}
+
+::personal-auto-34::Two auto liability policies both apply in proportion to their limits to one $80,000 loss. Policy A has a $100,000 limit and Policy B a $300,000 limit. How much does Policy A pay?{
+~$40,000
+~$26,667
+=$20,000
+~$80,000
+####A holds $100,000 of the $400,000 total limits, or one quarter, so it pays one quarter of $80,000.
+}
+
+::personal-auto-35::A driver has a $250,000 auto liability limit and a $1,000,000 personal umbrella. A covered crash leads to a $900,000 judgment. How much does the umbrella pay, assuming it sits directly over the auto limit?{
+~$900,000
+~$750,000
+=$650,000
+~$250,000
+####The auto policy pays its $250,000 first and the umbrella pays the remaining $650,000.
+}
+
+::personal-auto-36::Before selling a personal umbrella, what do insurers usually require?{
+~A collision deductible of zero
+~Cancellation of the auto liability coverage
+=Minimum liability limits on the underlying auto and home policies
+~That the buyer own a business
+####The umbrella pays after underlying limits are used up, so the insurer requires a solid layer below it.
+}
+
+::personal-auto-37::The insured's auto policy covers an accident in another state that requires higher minimum liability limits than the policy shows. What does the policy typically do?{
+~Pays only the lower declared limits in every case
+~Cancels on the date of the accident
+~Provides no coverage outside the home state
+=Provides at least the limits that state requires
+####The out-of-state coverage provision raises coverage to what the other jurisdiction requires.
+}
+
+::personal-auto-38::Where does the standard personal auto policy generally apply?{
+~Only the state where the car is garaged
+=The United States, its territories and possessions, and Canada
+~Every country in the world
+~The United States, Canada and all of Mexico
+####Driving in Mexico needs separate coverage.
+}
+
+::personal-auto-39::Which loss is excluded from physical damage coverage under a personal auto policy?{
+~A car taken by a thief
+~A windshield broken by a stone
+=Engine failure from ordinary wear and tear
+~A car damaged by flood water
+####Wear and tear and mechanical breakdown are maintenance costs, not accidental losses.
+}
+
+::personal-auto-40::Rosa lends her car to a friend who has permission to drive it, and the friend causes a crash. Which statement is generally true?{
+=Rosa's auto policy covers the friend as a permissive user
+~Rosa's policy covers the friend's medical bills but never liability
+~Only the friend's homeowners policy applies
+~No policy can apply because Rosa was not driving
+####A person using the covered auto with permission is an insured for liability.
+}
+
+::liability-1::Which set lists the usual elements a plaintiff must prove for negligence?{
+=Duty, breach of duty, causation and harm
+~Offer, acceptance, consideration and capacity
+~Intent, malice, premeditation and harm
+~Peril, hazard, exposure and loss
+####Negligence needs a duty owed, a failure to meet it, and harm actually and proximately caused by that failure.
+}
+
+::liability-2::What standard of care is generally used to decide whether someone was negligent?{
+=What a reasonable person would do in the same circumstances
+~What the most careful expert alive would do
+~What the defendant honestly believed was enough
+~What the injured person hoped would happen
+####The test is objective; the defendant's own belief does not set the standard.
+}
+
+::liability-3::A store mops a floor and puts up no warning. A shopper walks past without slipping and is not hurt. Why would a negligence claim fail?{
+~Shoppers assume every risk in a store
+=There is no harm
+~The store owed shoppers no duty
+~Negligence requires intent to injure
+####Careless conduct alone is not actionable; the plaintiff must have suffered damage.
+}
+
+::liability-4::In deciding proximate cause, courts often ask whether the harm was\:{
+=A foreseeable result of the conduct
+~Covered by the defendant's insurance
+~Intended by the person who acted
+~Larger than the defendant can pay
+####Proximate cause limits liability to consequences closely enough connected to the act, often tested by foreseeability.
+}
+
+::liability-5::A driver breaks a traffic law written to prevent crashes and injures a person the law protects. Which doctrine may treat the violation itself as a breach of duty?{
+~Contributory negligence
+=Negligence per se
+~Last clear chance
+~Assumption of risk
+####Violating a safety statute without excuse can establish negligence as a matter of law; causation still must be proven.
+}
+
+::liability-6::A heavy object under a company's sole control falls on a passerby, something that does not normally happen without carelessness. Which doctrine helps the passerby prove negligence?{
+~Respondeat superior
+=Res ipsa loquitur
+~Strict products liability
+~Negligence per se
+####Res ipsa loquitur lets the circumstances themselves support an inference of negligence.
+}
+
+::liability-7::Under pure contributory negligence, a plaintiff found 5 percent at fault with $40,000 in damages recovers\:{
+~$38,000
+=Nothing
+~$40,000
+~$2,000
+####Any fault by the plaintiff bars recovery in the few places that keep this rule.
+}
+
+::liability-8::Under pure comparative negligence, Ana is 70 percent at fault and has $100,000 in damages. How much may she recover from the other party?{
+~$70,000
+~Nothing
+~$100,000
+=$30,000
+####Recovery is reduced by the plaintiff's share of fault, however large it is.
+}
+
+::liability-9::In a state with a 51 percent bar rule, Luis has $60,000 in damages and is found 20 percent at fault. What can he recover?{
+~$12,000
+~Nothing
+=$48,000
+~$60,000
+####He is below the bar, so his award is reduced by 20 percent.
+}
+
+::liability-10::Under a 50 percent bar rule, a plaintiff found exactly 50 percent at fault for an $80,000 loss recovers\:{
+~$80,000
+~$20,000
+~$40,000
+=Nothing
+####The 50 percent bar blocks recovery at 50 percent or more; a 51 percent bar would have allowed $40,000.
+}
+
+::liability-11::Which doctrine can let a careless plaintiff still recover because the defendant had the final opportunity to avoid the harm?{
+~Res ipsa loquitur
+~Assumption of risk
+=Last clear chance
+~Vicarious liability
+####It developed mainly to soften the all or nothing result of contributory negligence.
+}
+
+::liability-12::Owen signs a clear waiver and voluntarily joins a contact sport, then suffers an injury that is an ordinary risk of the game. Which defense fits best?{
+=Assumption of risk
+~Respondeat superior
+~Negligence per se
+~Strict liability
+####A person who knowingly and voluntarily accepts a risk may be barred or limited in recovering for it.
+}
+
+::liability-13::What does strict liability mean in tort law?{
+~Liability applies only when intent to harm is proven
+=Liability can apply without proof of negligence or intent
+~Liability applies only when a criminal statute is broken
+~Liability can never exceed the actual medical bills
+####It applies to areas such as abnormally dangerous activities, some animals and defective products.
+}
+
+::liability-14::Which activity is the classic subject of strict liability?{
+~Driving slightly over the speed limit
+~Forgetting to shovel a sidewalk
+=Carrying on an abnormally dangerous activity
+~Giving careless accounting advice
+####The other choices are judged by negligence standards.
+}
+
+::liability-15::A delivery employee negligently hits a cyclist while making a delivery for the employer. On what theory can the employer be held liable?{
+=Respondeat superior, a form of vicarious liability
+~The employer's own intentional tort
+~Res ipsa loquitur against the employer
+~Assumption of risk by the cyclist
+####An employer answers for an employee's wrongs committed within the scope of employment.
+}
+
+::liability-16::Respondeat superior generally does NOT make a business liable for the acts of\:{
+~An employee doing assigned errands
+=An independent contractor
+~A full-time employee on duty
+~A part-time employee on duty
+####The doctrine depends on an employment or agency relationship with control over the work.
+}
+
+::liability-17::Three defendants are jointly and severally liable for a $300,000 injury. What may the plaintiff do?{
+=Collect the full $300,000 from any one of them
+~Collect no more than $100,000 from each one
+~Collect $300,000 from each one for $900,000
+~Collect only if all three can pay their shares
+####Each is responsible for the whole, and the one who pays can seek contribution from the others. The plaintiff still recovers only once.
+}
+
+::liability-18::After an injury, a claimant has medical bills, lost wages and car repair costs. In tort law these are called\:{
+~Punitive damages
+=Special damages
+~Nominal damages
+~General damages
+####Special damages are losses that can be calculated in money. Pain and suffering has no set value and is a general damage.
+}
+
+::liability-19::What is the main purpose of punitive damages?{
+~To repair the claimant's damaged property
+~To pay the claimant's medical bills
+~To replace the claimant's lost income
+=To punish especially harmful conduct
+####They are awarded on top of compensatory damages, for intentional or wanton conduct.
+}
+
+::liability-20::Which is an intentional tort rather than negligence?{
+~Running a red light while distracted
+~Miscalculating a client's tax return
+=Battery
+~Leaving a spill on a shop floor
+####Battery requires an intentional act; the others are careless conduct.
+}
+
+::liability-21::Which offense is covered under Coverage B of the standard commercial general liability (CGL) form?{
+~Damage to a customer's home by a painting crew
+~An employee's on-the-job back injury
+=Malicious prosecution
+~Bodily injury from a slip on the premises
+####Coverage B is personal and advertising injury\: offenses such as false arrest, malicious prosecution, libel and wrongful eviction.
+}
+
+::liability-22::Under CGL Coverage C, medical payments are made\:{
+~Only after a lawsuit finds the insured liable
+~Only for injuries caused by finished products
+~Only to the named insured's own employees
+=Regardless of fault
+####Coverage C pays limited medical costs of injured members of the public without a liability finding.
+}
+
+::liability-23::Whose medical expenses would CGL Coverage C typically pay?{
+=A customer who trips inside the insured's shop
+~The insured business owner
+~A person hurt while taking part in athletics
+~An employee covered by workers' compensation
+####Coverage C excludes insureds, workers' compensation cases and athletic participants.
+}
+
+::liability-24::Under an occurrence CGL policy, which loss is covered?{
+=Injury that happens during the policy period, even if claimed years later
+~Only claims both made and paid before expiration
+~Only injuries reported on the day they happen
+~Any claim made during the policy period, whenever the injury happened
+####The occurrence trigger looks at when the injury or damage took place.
+}
+
+::liability-25::A claims-made policy has a retroactive date of March 1, 2024. An injury that happened in January 2024 is first claimed during the current policy period. What is the result?{
+=No coverage, because the event came before the retroactive date
+~Full coverage, because the claim was made during the policy
+~Coverage at half the occurrence limit
+~Coverage under Coverage C only
+####A claims-made form excludes events before the retroactive date even when the claim is timely.
+}
+
+::liability-26::What does an extended reporting period, or tail, do on a claims-made policy?{
+~Raises the each occurrence limit for current claims
+~Covers new events that happen after the policy ends
+=Allows later reporting of claims for events covered before the policy ended
+~Moves the retroactive date forward each year
+####A tail extends the time to report, not the time during which covered events may happen.
+}
+
+::liability-27::A CGL policy has a $1,000,000 each occurrence limit. One occurrence injures three people whose claims total $1,500,000. What is the most paid for damages?{
+~$3,000,000
+~$500,000
+=$1,000,000
+~$1,500,000
+####The each occurrence limit caps all bodily injury and property damage from one occurrence, however many claimants.
+}
+
+::liability-28::A CGL policy has a $1,000,000 each occurrence limit and a $2,000,000 general aggregate. In one policy year, three separate premises occurrences each cost $900,000. How much is paid for the third?{
+~$100,000
+~Nothing
+~$900,000
+=$200,000
+####The first two use $1,800,000 of the aggregate, leaving $200,000.
+}
+
+::liability-29::Damages for which of these reduce the CGL general aggregate limit?{
+~Premiums returned after a premium audit
+~Injuries in the products-completed operations hazard
+~Defense costs paid as supplementary payments
+=Personal and advertising injury under Coverage B
+####The general aggregate covers Coverage A (other than products-completed operations), B and C. Completed operations has its own aggregate.
+}
+
+::liability-30::A CGL insurer defends a suit and pays a $500,000 judgment at the policy limit after spending $80,000 on defense. Under the standard form, what is its total outlay?{
+~$80,000
+~$420,000
+~$500,000
+=$580,000
+####Defense costs are supplementary payments that do not reduce the limits.
+}
+
+::liability-31::When does the insurer's duty to defend under CGL Coverages A and B end?{
+~When the insured reports the occurrence
+~When defense costs equal half the limit
+~As soon as a suit is filed
+=When the applicable limit is used up paying judgments or settlements
+####Defense is outside the limits, but the duty stops once the limit is exhausted.
+}
+
+::liability-32::A builder finishes a deck and leaves. Months later it collapses and injures a guest. Which CGL exposure is this?{
+~Premises and operations
+~Medical payments only
+~Personal and advertising injury
+=Products-completed operations
+####Injury away from the insured's premises arising out of completed work falls in the products-completed operations hazard.
+}
+
+::liability-33::Which claim arises from a premises and operations exposure?{
+~An ex-employee alleges wrongful termination
+~A finished roof leaks a year after the job
+~A sold appliance catches fire in a buyer's home
+=A visitor trips on loose flooring at the insured's store
+####Premises and operations covers harm from the insured's location or work in progress.
+}
+
+::liability-34::A tenant agrees in a lease to take on the landlord's tort liability to third parties. Why can the tenant's CGL cover it despite the contractual liability exclusion?{
+~The landlord becomes the first named insured
+~All contracts are covered without exception
+~Coverage C pays all contract obligations
+=A lease of premises is an insured contract
+####The exclusion does not apply to liability assumed in an insured contract, which includes a premises lease.
+}
+
+::liability-35::A general contractor wants protection under a subcontractor's CGL for the subcontractor's work. What is the usual way to get it?{
+~Be listed on the subcontractor's payroll
+~Buy Coverage C for the subcontractor's workers
+~Ask the subcontractor to raise the deductible
+=Be added as an additional insured by endorsement
+####An endorsement extends insured status to another party for specified liability.
+}
+
+::liability-36::A bar serves a visibly drunk patron who then injures someone. The bar's standard CGL excludes this claim. Which coverage does the bar need?{
+=Liquor liability
+~Professional liability
+~Employment practices liability
+~Directors and officers liability
+####The CGL liquor exclusion applies to businesses that serve or sell alcohol.
+}
+
+::liability-37::What do dram shop laws do?{
+~Require every host to buy an umbrella policy
+=Hold alcohol sellers liable for harm from serving intoxicated or underage patrons
+~Excuse bars from liability once a patron leaves
+~Limit liquor liability to damage to the bar itself
+####They create a route for injured people to claim against the business that served the drinker.
+}
+
+::liability-38::An accountant's careless error costs a client money, with no bodily injury or property damage. Which coverage is designed for this?{
+~Products-completed operations
+=Errors and omissions (professional liability)
+~CGL Coverage C
+~CGL Coverage A
+####Professional negligence causing financial loss is excluded from or outside general liability.
+}
+
+::liability-39::A company's board members are sued for a misleading statement to investors. Which policy is designed to respond?{
+~Pollution liability
+~Commercial general liability
+~Liquor liability
+=Directors and officers liability
+####D&O covers wrongful acts by directors and officers in their management roles.
+}
+
+::liability-40::A former employee sues alleging wrongful termination and harassment. Which coverage is designed for this claim?{
+~Errors and omissions
+~CGL Coverage B
+~Workers' compensation
+=Employment practices liability
+####EPLI covers employment claims, which general liability usually does not.
+}
+
+::liability-41::Hackers steal customer records from a retailer, which then faces notification costs and lawsuits. Which coverage is built for this?{
+=Cyber liability
+~Directors and officers liability
+~Liquor liability
+~CGL Coverage C
+####A stand-alone cyber policy addresses data breach liability, notification and recovery costs.
+}
+
+::liability-42::A factory needs protection for gradual leaking of chemicals into nearby soil. What should it buy?{
+=A separate pollution liability policy
+~More CGL medical payments coverage
+~Employment practices liability
+~A higher products-completed operations aggregate
+####The CGL excludes most pollution, so it is insured separately.
+}
+
+::liability-43::How does a commercial excess or umbrella policy help a business?{
+~It replaces the need for any primary liability policy
+=It adds limits above the underlying liability policies
+~It removes the deductible on property coverage
+~It pays the business's own building repairs
+####It sits over primary coverage and pays when those limits are used up; an umbrella may also be broader.
+}
+
+::liability-44::A policy has a $25,000 self-insured retention. A covered claim costs $100,000. How much does the insurer pay toward it, assuming the retention applies once and limits are ample?{
+~$25,000
+~$100,000
+=$75,000
+~$125,000
+####The insured bears the first $25,000 and the insurer pays the rest.
+}
+
+::liability-45::How does a self-insured retention commonly differ from a deductible?{
+~A retention is refunded to the insured at renewal
+=The insured handles and pays defense until the retention is met
+~The insurer must defend from the first dollar under a retention
+~A retention applies only to damage to the insured's own car
+####Under a deductible the insurer usually controls the defense from the start and collects the deductible from the insured.
+}
+
+::commercial-1::What is a commercial package policy (CPP)?{
+~A single coverage part written only for commercial buildings
+~A liability policy that pays above the limits of other policies
+~A fixed package sold only to very small retail businesses
+=A single policy that combines two or more commercial coverage parts
+####A CPP assembles two or more coverage parts such as property, general liability and auto. The fixed package for small firms is the businessowners policy.
+}
+
+::commercial-2::Devon's growing manufacturing firm buys a commercial package policy. Which of these must they still buy as a separate policy?{
+~Commercial property
+~Inland marine
+~Equipment breakdown
+=Workers compensation
+####Workers compensation is not part of a commercial package policy. The other three can be added as parts of it.
+}
+
+::commercial-3::In commercial property insurance, which item is part of building coverage?{
+~Desks and chairs that are not attached
+=Permanently installed machinery and equipment
+~Customers' property left for repair
+~Inventory held for sale
+####Permanently installed fixtures, machinery and equipment are insured as part of the building. Loose furniture and inventory are business personal property.
+}
+
+::commercial-4::A repair shop wants to insure customers' laptops that are in its care. Which property category describes them?{
+=Personal property of others
+~The shop's own business personal property
+~Completed additions
+~Building property
+####Property belonging to others in the business's care, custody or control is its own category of commercial property cover.
+}
+
+::commercial-5::How does the broad causes of loss coverage differ from the basic coverage?{
+~It removes named perils in exchange for a lower price
+~It applies only to liability claims
+~It covers every peril except those excluded
+=It adds more named perils to the basic list
+####Broad coverage is still a list of named perils, just a longer one. Covering everything not excluded is the special, or open perils, approach.
+}
+
+::commercial-6::A commercial building is insured on an open perils form. It suffers damage from a cause that the policy neither lists nor excludes. How is the damage treated?{
+~It is covered only if the basic form also lists it
+~It is paid only under the liability coverage part
+=It is covered because no exclusion applies
+~It is not covered because the peril is not named
+####An open perils form covers any cause of loss that is not specifically excluded. A named perils form is the one that needs the peril to be listed.
+}
+
+::commercial-7::Which cause of loss is commonly excluded even from open perils commercial property coverage?{
+=Flood
+~Windstorm
+~Fire
+~Vandalism
+####Flood and earth movement are common exclusions, so they need separate coverage.
+}
+
+::commercial-8::A policy pays to replace a damaged machine with a new one of like kind and quality, up to the limit. Which valuation method is this?{
+~Actual cash value
+~Market value
+~Agreed value
+=Replacement cost
+####Replacement cost takes nothing off for depreciation. Actual cash value does.
+}
+
+::commercial-9::A bakery's insured oven would cost $20,000 to replace and has depreciated by $8,000. Ignoring the deductible, what does actual cash value coverage pay for its total loss?{
+~$28,000
+=$12,000
+~$20,000
+~$8,000
+####Actual cash value is replacement cost minus depreciation\: $20,000 minus $8,000 is $12,000.
+}
+
+::commercial-10::What does a coinsurance requirement in commercial property insurance ask of the policyholder?{
+~To insure the same property with at least two different insurance companies at all times
+~To split every covered loss equally with a second insurer that the policyholder chooses
+=To carry insurance equal to a set percentage of the property's value to be paid in full on a loss
+~To pay a set dollar amount out of each claim before the insurer starts to pay anything
+####Coinsurance penalizes underinsurance. The flat amount taken from each claim is the deductible.
+}
+
+::commercial-11::A fire closes Priya's store for repairs. Which coverage replaces the profit the store would have earned and pays continuing expenses?{
+~Commercial general liability
+=Business income
+~Equipment breakdown
+~Building property
+####Business income (business interruption) coverage pays lost income and continuing expenses after a covered direct physical loss. Property coverage pays for the damage itself.
+}
+
+::commercial-12::After a covered fire, a dental office rents temporary rooms so it can keep seeing patients. Which coverage is meant for that added cost?{
+~Contingent business income
+~Debris removal
+=Extra expense
+~Personal property of others
+####Extra expense pays costs above normal to avoid or shorten a shutdown.
+}
+
+::commercial-13::A chair designer loses sales because a fire shut the factory of the only supplier. Which coverage addresses this?{
+~Civil authority coverage
+~Bailee customer coverage
+~Extra expense at the described premises
+=Business income from dependent properties
+####Dependent property (contingent business income) coverage applies when a supplier or customer the business relies on suffers a covered loss.
+}
+
+::commercial-14::Police close a whole block for a week after an explosion damages neighboring shops. A salon on the block is undamaged. Which business income feature may apply?{
+~Dependent property
+~Debris removal
+=Civil authority
+~Seasonal increase
+####Civil authority coverage pays lost income when officials block access because of covered damage to other property.
+}
+
+::commercial-15::A builders risk policy written for the owner of a building under construction ordinarily ends when{
+~the building has been occupied for five years
+=the work is completed and accepted
+~the first contractor is paid in full
+~the foundation has been poured
+####Builders risk covers the construction period. For an owner, coverage ends once the work is completed and accepted.
+}
+
+::commercial-16::Under a condominium act such as Washington's, who must maintain property insurance on the condominium as a whole?{
+~Each tenant who rents a unit
+~The real estate agent who sold the units
+~The mortgage lender of each unit
+=The unit owners' association
+####The association carries the property and liability insurance for the condominium. A unit owner may still buy their own policy.
+}
+
+::commercial-17::Which business is the best fit for a businessowners policy (BOP)?{
+~A large steel manufacturer
+=A small greeting card shop
+~An international shipping line
+~A nationwide railroad
+####A BOP is designed for small to mid-sized, lower-hazard main street businesses. Large or complex risks need a CPP or specialized policies.
+}
+
+::commercial-18::Which set of coverages does a standard businessowners policy bundle?{
+~Auto, flood and earthquake
+=Property, liability and business income
+~Property, auto and workers compensation
+~Liability, professional liability and health
+####The BOP's core is property, liability and business interruption. Auto, workers compensation and professional liability are bought separately.
+}
+
+::commercial-19::Lena owns a small accounting firm with a businessowners policy. Which exposure does she need a separate policy for?{
+~A visitor who slips and falls in the office
+~Fire damage to the computers in the office
+=Claims that her firm made a professional error
+~Lost income while repairs follow a covered fire
+####BOPs do not cover professional liability. The other three fall within the BOP's property, liability and business income cover.
+}
+
+::commercial-20::Which of these is usually EXCLUDED from the property coverage of a basic businessowners policy?{
+~Tenant's improvements
+~Office computers
+=A registered delivery truck
+~Inventory on the premises
+####Vehicles subject to registration need their own auto policy. The other items are property the BOP covers.
+}
+
+::commercial-21::A dry cleaner wants coverage for customers' clothing while it is in the shop for cleaning. Which policy is designed for this?{
+~A salesperson's samples floater
+=A bailee customer policy
+~A contractors' equipment floater
+~An installation floater
+####A bailee holds another's property for a purpose such as cleaning or repair, and bailee customer policies are written for that property.
+}
+
+::commercial-22::A paving company moves its rollers and compressors from job to job. Which coverage is designed to insure them?{
+~A floor plan policy
+~A bailee customer policy
+=A contractors' equipment floater
+~A commercial building form
+####Mobile equipment not designed mainly for highway use is insured by an inland marine floater that follows the property.
+}
+
+::commercial-23::What is a floor plan policy meant to insure?{
+~Blueprints and drawings held by an architect
+~The floors and carpets installed in a commercial building
+~Furniture used by a business in its own offices
+=Merchandise a dealer has financed with a lender and holds for sale
+####Floor plan policies cover financed goods in a dealer's possession. The name refers to the lending arrangement, not flooring.
+}
+
+::commercial-24::Which loss falls mainly within ocean marine insurance?{
+~Fire damage to a downtown office building
+~Theft of tools from a locked storage shed
+=Damage to a ship's hull after a collision at sea
+~Injury to a customer inside a retail shop
+####Ocean marine covers vessels, their cargo and related liabilities. Inland marine covers mainly goods moving by land or air.
+}
+
+::commercial-26::An employee secretly takes money from the business over several months. Which protection is written for this?{
+~Mercantile burglary coverage
+~Mercantile robbery coverage
+=Employee dishonesty (fidelity) coverage
+~A contract performance bond
+####Fidelity coverage pays losses from employees' dishonest acts. Burglary and robbery insurance are not meant for theft by staff.
+}
+
+::commercial-27::Someone takes a cash bag from a store clerk by threatening violence. Which crime is this?{
+=Robbery
+~Embezzlement
+~Forgery
+~Burglary
+####Robbery is taking property from a person by force or fear. Burglary is unlawful entry of a building to commit a crime.
+}
+
+::commercial-28::In a businessowners policy, what evidence does burglary coverage typically require?{
+~A shortage found during an inventory count
+~A threat made to a person holding the property
+=Marks of forcible entry or exit
+~A signed confession from the person responsible
+####Burglary is taking property from inside the premises after unlawful entry shown by marks of force. A threat to a person points to robbery, and an unexplained shortage is excluded.
+}
+
+::commercial-29::A compressor in a building's air conditioning system breaks down from an internal mechanical failure. Which coverage is aimed at this loss?{
+=Equipment breakdown
+~Inland marine transit
+~Commercial general liability
+~Commercial crime
+####Equipment breakdown, once called boiler and machinery, covers malfunction losses that commercial property policies usually exclude.
+}
+
+::commercial-30::A farmowners policy is best described as{
+~a federal program that guarantees the minimum price a farmer receives for each season's crops
+=a package of property and liability cover for farms, including homes and farm structures
+~a policy that covers only a farmer's livestock and only while it is being moved by truck
+~a bond that guarantees a farmer will repay the operating loan borrowed for the growing season
+####Farmowners policies combine named perils property cover and liability, usually for the home, contents, barns and other structures.
+}
+
+::commercial-31::On a business auto policy, which covered auto symbol means 'any auto'?{
+~Symbol 9
+~Symbol 7
+~Symbol 8
+=Symbol 1
+####Symbol 1 is the broadest. Symbol 7 is specifically described autos, 8 is hired autos and 9 is non-owned autos.
+}
+
+::commercial-32::Omar's business wants liability coverage for employees who run company errands in their own cars. Which type of covered auto is this?{
+=Non-owned autos
+~Specifically described autos
+~Hired autos only
+~Owned private passenger autos
+####Employees' own cars used in the business are non-owned autos. Hired autos are those the business leases, rents or borrows, not from its employees.
+}
+
+::commercial-33::A business auto policy shows only symbol 7 for collision coverage. Which autos have that coverage?{
+~Only autos that the business rents from a rental company for a period of less than 30 days
+=Only those described in the policy's schedule for which a premium is charged
+~Only autos that the employees themselves own and then drive while doing work for the business
+~Any auto at all that the business owns, rents, leases or borrows during the policy period
+####Symbol 7 is specifically described autos. Any auto is symbol 1.
+}
+
+::commercial-34::Which coverage pays when a repair garage is legally liable for damage to a customer's car left there for service?{
+~Drive other car
+=Garagekeepers
+~Hired auto liability
+~Products liability
+####Garagekeepers covers the insured's legal liability for loss to customers' autos in its care.
+}
+
+::commercial-35::Why is a federal MCS-90 endorsement attached to certain motor carrier liability policies?{
+~To cover physical damage to the carrier's own trucks
+~To insure the cargo against every cause of loss
+~To give the carrier's drivers workers compensation benefits
+=To meet federal financial responsibility rules for carriers
+####The MCS-90 is the prescribed endorsement showing the required public liability responsibility. It is not cargo, injury or physical damage cover.
+}
+
+::commercial-36::Under federal rules, what is the minimum public liability responsibility for a for-hire interstate carrier of nonhazardous property in vehicles of 10,001 pounds or more?{
+~$5,000,000
+~$100,000
+=$750,000
+~$300,000
+####The federal minimum is $750,000. The $5,000,000 level applies to certain highly hazardous cargo.
+}
+
+::commercial-37::In a performance bond on a building project, who is the obligee?{
+~The lender that financed the contractor's equipment
+~The contractor whose performance is being guaranteed
+=The party that contracted for the work and is protected by the bond
+~The company that guarantees the contractor's performance
+####The obligee receives the protection. The contractor is the principal and the guarantor is the surety.
+}
+
+::commercial-38::Nadia's firm wins a public job. Which bond guarantees that its suppliers and subcontractors will be paid?{
+~License bond
+~Bid bond
+=Payment bond
+~Performance bond
+####A payment bond protects those who furnish labor and materials. A performance bond guarantees completion, and a bid bond backs the bid.
+}
+
+::commercial-39::A bid bond guarantees that the bidder, if awarded the contract, will{
+=enter into the contract and furnish the required performance and payment bonds
+~buy property insurance on the finished building and name the owner as the insured
+~pay every subcontractor and supplier in full before any of the work on site begins
+~finish the whole project for no more than the price stated in the bid, whatever it costs
+####A bid bond backs the seriousness of the bid\: the winner signs and provides the final bonds.
+}
+
+::commercial-40::How does a surety bond differ from an ordinary insurance policy?{
+~It is a two-party contract under which losses are never recovered from anyone
+~It pays the principal directly for damage to the principal's own property
+=It is a three-party promise, and the surety expects to recover its loss from the principal
+~It can be issued only by the federal government
+####In suretyship the surety answers to the obligee for the principal's default and then looks to the principal and indemnitors for repayment.
+}
+
+::commercial-41::An executor of an estate is required by the court to post a bond guaranteeing faithful handling of the assets. What kind of bond is this?{
+~Payment bond
+~Bid bond
+=Fiduciary bond
+~Fidelity bond on employees
+####A fiduciary (probate) bond is required of executors, trustees and similar fiduciaries. A fidelity bond protects an employer against dishonest employees.
+}
+
+::commercial-42::What is the main purpose of a license (commercial) bond that a government agency requires of a business?{
+~To replace the business's lost income while it is unable to operate after a covered loss
+=To guarantee the business follows the applicable laws and regulations, protecting the public
+~To guarantee the business owner will earn back the money invested in opening the business
+~To reimburse the business for fire or storm damage to its own premises and equipment
+####Commercial bonds protect the public against violations such as fraud. They are not property or income insurance.
+}
+
+::workers-comp-1::What is the basic bargain behind workers compensation?{
+~The employer pays benefits only when a government safety inspector finds that a workplace rule was broken
+~The worker must first prove the employer was negligent, and may then collect whatever amount a jury awards
+~The worker and the employer split the medical and wage costs of every job injury in equal shares
+=The worker gets benefits without proving fault, and generally gives up the right to sue the employer
+####Workers compensation is a no-fault trade\: sure but fixed benefits in place of lawsuits.
+}
+
+::workers-comp-2::Carlos is hurt at work partly because of their own carelessness. The employer is properly insured. What generally follows?{
+=Carlos can still receive workers compensation benefits
+~Carlos receives nothing because they were careless
+~Carlos must first win a negligence lawsuit
+~Carlos is paid only if a coworker was also at fault
+####Benefits do not depend on fault, so ordinary carelessness does not defeat a claim.
+}
+
+::workers-comp-3::Under the Longshore Act, what may an injured employee do if the employer failed to secure the required compensation?{
+=Either claim compensation under the Act or sue the employer for damages
+~Only wait until the employer buys a policy
+~Neither claim compensation nor bring any lawsuit
+~Only file a claim with their own health insurer
+####Exclusive liability protects employers who secured compensation. One who failed to can be sued instead.
+}
+
+::workers-comp-4::Which is a standard category of workers compensation benefit?{
+=Survivor benefits to dependents of a worker killed on the job
+~Refund of the worker's income taxes
+~Payment for damage to the worker's own home
+~Damages for the worker's pain and suffering
+####The core benefits are medical care, disability income, rehabilitation and death benefits. Pain and suffering damages belong to lawsuits.
+}
+
+::workers-comp-5::A worker cannot do any work for eight weeks after an injury and is then expected to recover fully. How is this disability classed?{
+~Permanent partial
+~Temporary partial
+=Temporary total
+~Permanent total
+####The worker is wholly unable to work (total) for a limited time (temporary).
+}
+
+::workers-comp-6::After healing, Mei has permanently lost the use of one finger but returns to work. Which disability class fits?{
+~Permanent total
+~Temporary total
+=Permanent partial
+~Temporary partial
+####The loss is lasting but does not prevent all work.
+}
+
+::workers-comp-7::Which exposure is the employers liability part of a workers compensation policy meant to cover?{
+~Claims by customers injured by a product the employer sold
+~The scheduled medical and wage benefits set by state law
+=Lawsuits against the employer over an employee's work injury or illness
+~Lawsuits claiming an employee was fired because of discrimination
+####Employers liability (Part Two) defends and pays suits outside the statutory benefits. Discrimination and firing claims belong to employment practices liability.
+}
+
+::workers-comp-8::A longshore worker's average weekly wage was $900. During temporary partial disability their earning capacity is $600. Using two thirds of the difference, what is the weekly benefit?{
+~$300
+~$600
+~$400
+=$200
+####The difference is $900 minus $600, or $300. Two thirds of $300 is $200.
+}
+
+::workers-comp-9::What is the purpose of a second injury fund?{
+~To pay a worker a second full benefit when the same injury is reported to two different insurers
+=To encourage employers to hire workers with an existing disability by sharing the cost of a further injury
+~To pay lost wages to workers who are injured a second time while they are away from their jobs
+~To insure employers who have applied for coverage and been refused by every insurer in the state
+####The fund absorbs part of the cost when a new injury combines with an earlier impairment. Refused employers go to the residual market.
+}
+
+::workers-comp-10::In a monopolistic workers compensation state, an employer that does not self-insure buys coverage from{
+~a federal compensation program
+=the state fund only
+~any licensed private insurer
+~a surplus lines insurer
+####A monopolistic state fund is the only insurer. A competitive state fund sells alongside private insurers.
+}
+
+::workers-comp-11::Which of these states has a monopolistic workers compensation fund?{
+~Illinois
+~Florida
+=Ohio
+~Texas
+####The monopolistic states are North Dakota, Ohio, Washington and Wyoming.
+}
+
+::workers-comp-12::Which law lets an injured railroad employee in interstate commerce recover damages by showing the railroad's negligence?{
+=Federal Employers' Liability Act (FELA)
+~Federal Employees' Compensation Act
+~Longshore and Harbor Workers' Compensation Act
+~Jones Act
+####FELA is a negligence liability law for railroad workers, not a no-fault compensation system.
+}
+
+::workers-comp-13::Tariq, a crew member (seaman) on a fishing vessel, is injured in the course of employment. Which law allows a lawsuit against the employer?{
+=The Jones Act
+~The Black Lung Benefits Act
+~The Federal Employees' Compensation Act
+~The Longshore and Harbor Workers' Compensation Act
+####The Jones Act lets seamen sue their employer. The Longshore Act covers other maritime workers such as those loading ships at a dock.
+}
+
+::workers-comp-14::A worker is injured while unloading a ship on a pier used for that purpose. Which federal law is designed for this worker?{
+~Jones Act
+=Longshore and Harbor Workers' Compensation Act
+~Federal Employees' Compensation Act
+~Federal Employers' Liability Act
+####The Longshore Act covers maritime workers on navigable waters and adjoining piers, docks and terminals.
+}
+
+::workers-comp-15::Under the federal Standard Flood Insurance Policy, a general and temporary inundation counts as a flood when it affects at least{
+~one acre of normally dry land or one property, which need not be the policyholder's
+=two acres of normally dry land or two properties, one of them the policyholder's
+~five acres of normally dry land or five properties, one of them the policyholder's
+~ten acres of normally dry land or three properties, none of them the policyholder's
+####The definition requires two or more acres or two or more properties, one of which is the insured's.
+}
+
+::workers-comp-16::Which event fits the flood policy's definition of a flood when it inundates a wide area?{
+~A pipe that bursts inside one house
+~Rain that enters through a hole in one roof
+=Unusual and rapid runoff of surface water from any source
+~A landslide of dry rock and soil
+####Overflow of waters, rapid surface runoff and mudflow are floods. A burst pipe or roof leak is not.
+}
+
+::workers-comp-17::Except for listed exceptions, when does a new National Flood Insurance Program policy take effect after application and payment?{
+~On the 90th day
+~The same day
+~On the 10th day
+=On the 30th day
+####There is normally a 30 day waiting period. A purchase made for a mortgage loan is one exception.
+}
+
+::workers-comp-18::Grace is closing on a mortgage and applies and pays for flood insurance at the closing in connection with the loan. When is the coverage effective?{
+=At the time of the loan closing
+~On the first day of the next year
+~90 days after the closing
+~30 days after the closing
+####The waiting period does not apply to coverage bought in connection with making a loan.
+}
+
+::workers-comp-19::Under the National Flood Insurance Program's regular program, what is the maximum building coverage for a single-family dwelling?{
+~$100,000
+~$500,000
+=$250,000
+~$1,000,000
+####Single-family building limit is $250,000. $500,000 applies to nonresidential and larger residential buildings.
+}
+
+::workers-comp-20::What is the maximum contents coverage for a residential property under the National Flood Insurance Program's regular program?{
+=$100,000
+~$35,000
+~$250,000
+~$500,000
+####Residential contents are limited to $100,000. $250,000 is the single-family building limit.
+}
+
+::workers-comp-21::What is a Write Your Own (WYO) company in flood insurance?{
+~A broker that places flood risks only with nonadmitted insurers
+~A homeowner who drafts their own flood policy wording
+~A state agency that pays flood losses from tax revenue
+=A private insurer that offers federal flood insurance under an arrangement with the program
+####WYO insurers sell the federal flood coverage under their own names through their usual agents.
+}
+
+::workers-comp-22::Under the federal Terrorism Risk Insurance Program, who certifies an event as an act of terrorism?{
+~The insurance commissioner of the state where it happened
+~The National Association of Insurance Commissioners
+~The insurer that receives the first claim
+=The Secretary of the Treasury, in consultation with other federal officials
+####Certification is a federal decision made by the Treasury Secretary with the Attorney General and the Secretary of Homeland Security.
+}
+
+::workers-comp-23::An employer in a monopolistic state fund state wants employers liability protection. What is this added coverage often called?{
+~Second injury coverage
+~Retrospective coverage
+~Umbrella drop down coverage
+=Stop gap coverage
+####State fund policies in those states do not include employers liability, so it is bought separately as stop gap coverage.
+}
+
+::workers-comp-24::What is a FAIR Plan?{
+~A federal program that insures the deposits that property owners keep at banks and credit unions
+~A private insurer that accepts only the newest properties with the lowest chance of any loss
+~A premium discount that insurers give to owners who install smoke detectors and alarm systems
+=A residual market pool that offers property insurance to owners who cannot get it in the regular market
+####FAIR Plans are insurers of last resort for property, with licensed property insurers sharing the results.
+}
+
+::workers-comp-25::A workshop owner is turned down by standard insurers because of an unusual hazard. An agent places the risk with a nonadmitted insurer. What is this market called?{
+=Surplus lines
+~Self-insurance
+~Residual market pool
+~Reinsurance
+####Surplus lines insurance is written by nonadmitted insurers for risks the licensed market will not take. Residual pools are a different, shared market.
+}
+
+::workers-comp-26::A workers compensation experience modification factor adjusts an employer's premium mainly on the basis of{
+~the average credit score of the employees
+=that employer's own payroll and loss experience
+~the age of the employer's buildings and equipment
+~the number of insurers competing in the state
+####Experience rating compares the employer's own losses, in light of its payroll, with what is expected, and raises or lowers the premium.
+}
+
+::workers-comp-27::Kai's shop has $200,000 of payroll, a class rate of $3 per $100 of payroll and an experience modification of 0.90. Ignoring other adjustments, what is the premium?{
+=$5,400
+~$6,000
+~$6,600
+~$54,000
+####$200,000 divided by 100 is 2,000, times $3 is $6,000, times 0.90 is $5,400.
+}
+
+::workers-comp-28::Which statement describes a risk retention group?{
+~A state pool that insures drivers refused by other insurers
+~A buying club that purchases property insurance for unrelated households
+~A group of insurers that shares flood losses for the government
+=A liability insurer owned by its members, who have similar liability exposures
+####A risk retention group assumes and spreads its members' liability exposure. A purchasing group only buys insurance together.
+}
+
+::workers-comp-29::What is the role of other states insurance (Part Three) in a workers compensation policy?{
+~To pay benefits under the laws of foreign countries
+~To cover employees of other companies injured on the premises
+~To replace the state funds in the monopolistic states
+=To extend protection to other states where the employer may begin operations during the policy
+####Part Three extends to listed states if work starts there. It cannot stand in for a monopolistic state fund.
+}
+
+::workers-comp-30::Federal rules require U.S. direct air carriers to maintain aircraft accident liability insurance that pays for{
+~only lost or delayed passenger baggage
+~the carrier's lost profit when flights are cancelled
+~only physical damage to the carrier's own aircraft
+=injury to people and damage to others' property from the carrier's aircraft operations
+####The required coverage is third-party and passenger liability, not hull or income insurance.
+}
+
+::regulation-1::Under the McCarran-Ferguson Act, who has the main role in regulating the business of insurance?{
+~The National Association of Insurance Commissioners
+~The U.S. Department of the Treasury
+~The Federal Trade Commission
+=The individual states
+####The Act makes insurance subject to state laws on regulation and taxation. The NAIC helps state regulators coordinate but is not itself the regulator.
+}
+
+::regulation-2::Congress passes a general business law that does not mention insurance, and it would override part of a state's insurance regulatory statute. Under the McCarran-Ferguson Act, what is the result?{
+~The insurer may choose which of the two laws to follow
+~The federal law controls because it is newer
+~The state law is void until the legislature passes it again
+=The state insurance law is not overridden
+####A federal law does not supersede a state law regulating insurance unless it specifically relates to the business of insurance.
+}
+
+::regulation-3::Which statement best describes the National Association of Insurance Commissioners (NAIC)?{
+~A fund that pays the claims of insolvent insurers
+=An organization of state regulators that sets standards and drafts model laws
+~A trade group of insurers that sets premium rates
+~A federal agency that licenses and examines every insurer
+####The NAIC is governed by the chief insurance regulators of the states and supports them. Its models have force only when a state adopts them.
+}
+
+::regulation-4::An insurer is described as an admitted company in a state. What does that mean?{
+~It was organized under that state's laws in every case
+~It has passed the state's producer examination
+=It is licensed to do business in that state
+~It sells only surplus lines coverage there
+####An admitted insurer is licensed (authorized) in the state, whether or not it was formed there. A company formed there is called domestic.
+}
+
+::regulation-5::Under the NAIC Model Law on Examinations, how often must the commissioner examine every insurer licensed in the state, at a minimum?{
+=Once every five years
+~Once every two years
+~Once every ten years
+~Once every year
+####The commissioner may examine as often as they see fit, but not less than once every five years.
+}
+
+::regulation-6::What is the purpose of a state insurance guaranty fund?{
+~To insure bank deposits held by insurance companies
+~To guarantee the investment returns on variable products
+=To cover policyholder obligations of insolvent insurers
+~To pay producers' commissions when an insurer is late
+####Guaranty funds protect policyholders and claimants when an insurer fails, up to limits set by law.
+}
+
+::regulation-7::Under the NAIC Life and Health Insurance Guaranty Association Model Act, what is the most the association covers in life insurance death benefits on one life?{
+~$100,000
+~$500,000
+~$250,000
+=$300,000
+####The model sets $300,000 for death benefits, with no more than $100,000 of it in net cash surrender values. $250,000 is the annuity figure and $500,000 is for health benefit plans.
+}
+
+::regulation-8::Under the NAIC Property and Casualty Insurance Guaranty Association Model Act, a claimant has a covered liability claim of $650,000 against an insolvent insurer, within the policy limit. Workers' compensation is not involved. What is the most the association pays on it?{
+~$10,000
+~$650,000
+=$500,000
+~$300,000
+####The model caps covered claims other than workers' compensation and unearned premium at $500,000 per claimant. $10,000 is the cap for return of unearned premium.
+}
+
+::regulation-9::A producer wants to tell a prospect that the policy is safe to buy because the state guaranty association stands behind it. Under the NAIC guaranty association model, is this allowed?{
+=No, the association may not be used to sell insurance
+~Yes, but only for life insurance and annuities
+~Yes, as long as the coverage limits are stated correctly
+~Only if the insurer approves the wording in writing
+####The model prohibits advertisements or statements that use the existence of the guaranty association to sell or solicit insurance.
+}
+
+::regulation-10::Under the NAIC Producer Licensing Model Act, a person must be licensed for a line of authority in order to do what with insurance in the state?{
+~Investigate, adjust or settle claims on it
+=Sell, solicit or negotiate it
+~Print or distribute general advertising about it
+~Underwrite, rate or classify it
+####Section 3 requires a license to sell, solicit or negotiate. Underwriting and claim work by insurer employees are listed exceptions.
+}
+
+::regulation-11::Under the NAIC Producer Licensing Model Act, which person needs an insurance producer license?{
+~A salaried underwriter who earns no commission
+~A benefits clerk who runs their own employer's group plan and gets nothing from the insurer
+~A claims adjuster employee of an insurer who settles claims and earns no commission
+=An agency receptionist who urges callers to apply for a particular insurer's policy
+####Urging someone to apply for insurance from a particular company is soliciting. The other three fall within the Act's exceptions.
+}
+
+::regulation-12::As defined in the NAIC Producer Licensing Model Act, what does "negotiate" mean?{
+~To agree with an insurer on the commission rate a producer will earn
+~To advertise an insurer's products in media that reach several states
+=To confer with or advise a purchaser about a contract's benefits, terms or conditions
+~To exchange a contract of insurance for money on behalf of an insurer
+####Negotiating is direct advice about a particular contract by someone who sells it or obtains it. Exchanging a contract for money is the definition of "sell".
+}
+
+::regulation-13::Under the NAIC Producer Licensing Model Act, which line of authority covers insurance against legal liability for injury or property damage?{
+~Credit
+=Casualty
+~Property
+~Personal lines
+####Casualty is coverage against legal liability. Property covers direct or consequential loss or damage to property itself.
+}
+
+::regulation-14::Under the NAIC Producer Licensing Model Act, what is one condition for a nonresident to receive a license in another state?{
+~Keeping an office and a mailing address in the other state
+~Having held a resident license for at least five years
+=Being licensed as a resident and in good standing in their home state
+~Passing the other state's full written examination first
+####Nonresident licensing rests on the home state license plus reciprocity, without a new examination.
+}
+
+::regulation-15::Under the NAIC Producer Licensing Model Act, a producer licensed in one state moves their legal residence to another and applies for a resident license there. Within how many days of establishing residence must they apply to keep the exemption from prelicensing and examination?{
+=90 days
+~120 days
+~30 days
+~180 days
+####The model gives 90 days. The 30-day rule is for filing a change of address.
+}
+
+::regulation-16::Under the NAIC Producer Licensing Model Act, what is the longest period for which a temporary producer license may be issued?{
+~30 days
+~One year
+~90 days
+=180 days
+####Section 11 limits a temporary license to no more than 180 days.
+}
+
+::regulation-17::Under the NAIC Producer Licensing Model Act (in states that use appointments), who files the notice of appointment and when?{
+=The insurer, within 15 days of the agency contract or the first application
+~The producer, within 30 days of passing the examination
+~The producer, before receiving a license from the commissioner
+~The insurer, within 90 days of the first policy renewal
+####Appointment is the insurer's filing that makes a licensed producer its agent. The clock runs from the contract date or the first application.
+}
+
+::regulation-18::Under the NAIC Producer Licensing Model Act, an insurer ends a producer's appointment because the producer misused premium money. What must the insurer do?{
+~Report it at the insurer's next financial examination
+~Keep the reason private to avoid a defamation claim
+=Notify the commissioner within 30 days of the termination
+~Notify the commissioner only if the producer is later convicted
+####Termination for cause must be reported within 30 days, and the model gives immunity for reports made without actual malice.
+}
+
+::regulation-19::Under the NAIC Producer Licensing Model Act, another state fines a producer in an administrative action. When must the producer report it to the commissioner of this state?{
+~At the next license renewal
+=Within 30 days of the final disposition
+~Only if the other state revoked the license
+~Within 90 days of the final disposition
+####Section 17 requires a report within 30 days with a copy of the order, whatever the penalty.
+}
+
+::regulation-20::Under the NAIC Producer Licensing Model Act, a producer is charged with a crime. What starts the 30-day period for reporting the prosecution to the commissioner?{
+~The date of sentencing
+=The initial pretrial hearing date
+~The date of conviction
+~The date of the arrest
+####A criminal prosecution is reported within 30 days of the initial pretrial hearing, without waiting for a verdict.
+}
+
+::regulation-21::Under the NAIC Producer Licensing Model Act, which of these is NOT listed as a ground for suspending or revoking a producer's license?{
+~Forging another person's name on an insurance application
+~Knowingly accepting insurance business from an unlicensed person
+=Failing to meet an insurer's annual sales quota
+~Failing to comply with a court order for child support
+####Sales volume is a matter between producer and insurer. The other three are listed causes in Section 12.
+}
+
+::regulation-22::Under the NAIC Producer Licensing Model Act, a producer was properly licensed when they sold a policy and has since let the license end. May they be paid renewal commissions on that sale?{
+=Yes, because they were licensed when the sale was made
+~No, commissions may go only to a person licensed on the date of payment
+~Only for the first 12 months after the license ends
+~Only if a licensed producer countersigns each payment
+####Section 13 allows renewal and deferred commissions if the person was licensed at the time of the sale.
+}
+
+::regulation-23::A producer tells a prospect that a whole life policy's dividends are guaranteed when they are not. Under the NAIC Unfair Trade Practices Act, which practice is this?{
+=Misrepresentation
+~Rebating
+~Unfair discrimination
+~Defamation
+####Misstating the benefits, terms or dividends of a policy is misrepresentation.
+}
+
+::regulation-24::A producer uses a misleading comparison to persuade a client to drop a policy and buy one from a different insurer. What is this usually called?{
+~Churning
+=Twisting
+~Rebating
+~Coercion
+####Twisting moves the client to another insurer by misleading statements. Churning uses the existing policy's values to buy a new one from the same insurer.
+}
+
+::regulation-25::A producer persuades a client to use the cash value of a life policy to buy a new policy from the same insurer, mainly to earn a new commission, with no real benefit to the client. What is this usually called?{
+~Commingling
+~Twisting
+~Boycott
+=Churning
+####Churning is replacement within the same insurer for compensation. Twisting involves moving the business to another insurer by misleading the client.
+}
+
+::regulation-26::An applicant is offered $100 of the producer's commission back in cash if they buy a life policy, and the policy says nothing about it. Under the NAIC Unfair Trade Practices Act, this is{
+~twisting
+=rebating
+~a permitted dividend
+~defamation
+####Giving part of the premium or anything of value not specified in the policy as an inducement to buy is a rebate, unless a stated exception applies.
+}
+
+::regulation-27::Under the NAIC Unfair Trade Practices Act, circulating a false statement about another insurer's financial condition that is calculated to injure it is called{
+=defamation
+~unfair discrimination
+~misrepresentation of a policy
+~coercion
+####The model's defamation rule covers false or maliciously critical statements about an insurer's finances.
+}
+
+::regulation-28::Several agencies agree to refuse business from any client who also buys from a new competitor, which restrains trade in insurance. Under the NAIC Unfair Trade Practices Act, this falls under{
+=boycott, coercion and intimidation
+~defamation
+~false financial statements
+~rebating
+####An agreement or concerted act of boycott that tends to restrain insurance trade or create a monopoly is prohibited.
+}
+
+::regulation-29::Under the NAIC Unfair Trade Practices Act, which is unfair discrimination in life insurance?{
+~Declining an applicant who has a terminal illness
+~Charging a smoker more than a nonsmoker of the same age
+~Charging an older applicant more than a younger one
+=Charging different rates to people of the same class and equal life expectancy
+####Differences based on real differences in risk are permitted underwriting. Treating equal risks unequally is not.
+}
+
+::regulation-30::A lender tells a borrower that a home loan will be approved only if the homeowners policy is bought through the lender's own agency. Under the NAIC Unfair Trade Practices Act, this is{
+=prohibited, since the borrower may choose the insurer and producer
+~allowed if the lender's premium is the lowest available
+~prohibited only when the lender is not a licensed producer
+~allowed, since insurance may be required for a loan
+####A lender may require acceptable insurance but may not require that it be bought from a particular insurer or producer.
+}
+
+::regulation-31::Under the NAIC Unfair Claims Settlement Practices Act, when does an act such as failing to acknowledge claim letters promptly become an improper claims practice?{
+=When done flagrantly or often enough to show a general business practice
+~Only after a court has awarded the claimant punitive damages
+~Only when the claimant has hired a lawyer
+~When it happens even once by honest mistake
+####The model reaches flagrant conduct in conscious disregard of the law, or conduct frequent enough to indicate a business practice.
+}
+
+::regulation-32::Under the NAIC Unfair Claims Settlement Practices Act, which of these is a listed unfair claims practice?{
+~Asking a claimant for a proof of loss form
+~Denying a claim for a loss the policy excludes, with the reason explained
+~Paying a claim in full while naming the coverage it falls under
+=Refusing to pay claims without a reasonable investigation
+####Denying without investigating is listed. The other choices describe ordinary, proper claim handling.
+}
+
+::regulation-33::A producer deposits clients' premium payments into the same bank account that holds the agency's operating money. What is this called?{
+~Twisting
+=Commingling
+~Churning
+~Rebating
+####Commingling is keeping fiduciary funds and other funds in one account. States limit or forbid it because the premium money belongs to others.
+}
+
+::regulation-34::Under 18 USC 1033, a person once convicted of a felony involving dishonesty or breach of trust wants to work in the business of insurance affecting interstate commerce. What do they need?{
+~A letter from the hiring insurer accepting the risk
+=Written consent from an insurance regulatory official that refers to this law
+~A wait of seven years after completing the sentence
+~A new producer examination with a passing score
+####Without that written consent, willfully taking part is itself a federal crime. No waiting period removes the bar.
+}
+
+::regulation-35::Under 18 USC 1033, an agency employee willfully takes $20,000 of premiums for personal use, without endangering any insurer's soundness. What is the maximum prison term?{
+~15 years
+~1 year
+~5 years
+=10 years
+####Embezzlement above $5,000 carries up to 10 years. The 1-year limit is for $5,000 or less, and 15 years applies when it helps put an insurer into receivership.
+}
+
+::regulation-36::An insurer charges an applicant a higher premium partly because of information in a consumer report. What does the Fair Credit Reporting Act require?{
+~Deletion of the report after the policy is issued
+=An adverse action notice naming the consumer reporting agency
+~A refund of the first year's premium difference
+~Written approval from the state commissioner
+####The user must give notice of the adverse action, identify the agency, and tell the consumer of the right to a free copy and to dispute.
+}
+
+::regulation-37::Under the Gramm-Leach-Bliley Act, before a financial institution such as an insurer shares nonpublic personal information with a nonaffiliated third party, what must the consumer generally be given?{
+=Notice and a chance to opt out
+~A payment for each use of the information
+~A written opt-in form signed before a notary
+~Nothing, if the third party promises to keep it private
+####The general rule is notice plus an opportunity to say no. There are exceptions, such as processing a transaction the consumer asked for.
+}
+
+::regulation-38::Under the federal telemarketing rules (47 CFR 64.1200), a producer in New York calls a residential number in California to solicit insurance, with no prior permission. When may the call be made?{
+~Between 9 a.m. and 8 p.m. New York time
+=Between 8 a.m. and 9 p.m. California time
+~At any hour on weekdays
+~Between 8 a.m. and 9 p.m. New York time
+####The window is 8 a.m. to 9 p.m. local time where the called person is.
+}
+
+::regulation-39::Under 47 CFR 64.1200, an agency relying on the safe harbor for the National Do Not Call Registry must call from a copy of the registry obtained no more than how many days before the call?{
+~180 days
+~90 days
+=31 days
+~10 days
+####The registry version used must be no more than 31 days old, with records of the process kept.
+}
+
+::regulation-40::A person on a telemarketing call asks an agency not to call again. Under 47 CFR 64.1200, how long may the agency take at most to honor the request?{
+~90 calendar days
+~30 calendar days
+=10 business days
+~31 calendar days
+####The request is recorded when made and honored within a reasonable time not exceeding 10 business days. It then lasts 5 years.
+}
+
+::regulation-41::Under the Telephone Consumer Protection Act rules, a producer wants to send sales messages in a prerecorded voice to a consumer's residential line. What is generally needed first?{
+~A published business address for the producer
+~Nothing, if the call is made before 9 p.m.
+=The consumer's prior express written consent
+~A listing of the producer's license number with the carrier
+####Prerecorded advertising or telemarketing calls to residential lines require prior express written consent.
+}
+
+::regulation-42::A producer sends a marketing email to people who did not ask for it. Which item does the CAN-SPAM Act require the message to include?{
+~The producer's Social Security number
+~A copy of the producer's state license
+=A valid physical postal address of the sender
+~The full policy form being advertised
+####A commercial email needs identification as an advertisement, a way to opt out and a valid physical postal address.
+}
+
+::regulation-43::Under the NAIC Insurance Fraud Prevention Model Act, a producer reasonably believes a client's claim is fraudulent. What must the producer do?{
+=Report the information to the commissioner
+~Return the claim to the client and keep quiet
+~Settle the claim for a smaller amount
+~Report it only after a court finds fraud
+####People engaged in the business of insurance must report knowledge or reasonable belief of a fraudulent insurance act, and get civil immunity if there is no actual malice.
+}
+
+::regulation-44::An applicant asks a producer to leave a recent serious diagnosis off a health insurance application so the premium will be lower, and the producer agrees. How does the NAIC Insurance Fraud Prevention Model Act treat this?{
+~As a matter only between the applicant and the insurer
+=As a fraudulent insurance act
+~As fraud only if a claim is later filed for that condition
+~As permitted if the applicant signs the application
+####Knowingly, with intent to defraud, concealing a material fact in an application, or helping to do it, is a fraudulent insurance act. No claim is needed.
+}
+
+::regulation-45::A client's check for a premium reaches a producer, who uses it to pay office rent and plans to send the insurer the money next month. Under the NAIC Producer Licensing Model Act, what is this?{
+~Proper if the policy stays in force throughout
+~Proper, as long as the insurer is paid before the due date
+~A matter for discipline only after a criminal conviction
+=Cause for license discipline, even if the money is later repaid
+####Improperly withholding, misappropriating or converting money received in the business is itself a listed cause. Repayment does not undo it.
+}

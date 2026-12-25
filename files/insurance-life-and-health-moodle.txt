@@ -1,0 +1,2825 @@
+$CATEGORY: Life and health insurance license exam (salesjobs.now)
+
+::basics-1::In insurance, what does the word "risk" mean?{
+~A condition that makes a loss more likely
+~The dollar amount paid after a loss
+~The event that actually causes a loss
+=Uncertainty about whether a loss will happen
+####Risk is uncertainty about loss. The cause of a loss is a peril, and a condition that raises the chance of loss is a hazard.
+}
+
+::basics-2::Which of these is a hazard rather than a peril?{
+~A windstorm that tears off a roof
+~A fire that destroys a garage
+=Faulty electrical wiring in a house
+~A theft of jewelry from a bedroom
+####Faulty wiring raises the chance of a fire, so it is a hazard. Windstorm, theft and fire are causes of loss, which are perils.
+}
+
+::basics-3::Which situation is a speculative risk?{
+~A home that could be damaged by a storm
+=Buying shares of stock that may rise or fall
+~A car that could be stolen from a driveway
+~A worker who could die unexpectedly
+####A speculative risk can end in a gain or a loss and is generally not insurable. The others offer only loss or no loss, which makes them pure risks.
+}
+
+::basics-4::According to the law of large numbers, what happens as an insurer covers more similar, independent exposures?{
+~The total dollar amount of all claims gets smaller
+~Each insured becomes less likely to suffer a loss
+=Actual losses tend to come closer to expected losses
+~The insurer no longer needs to set aside any money
+####A larger pool makes losses more predictable. It does not change how likely any one person is to have a loss.
+}
+
+::basics-5::A hurricane damages thousands of homes an insurer covers in one county. Which condition of an ideally insurable risk was weakest here?{
+~Losses that can be measured in dollars
+~Premiums that buyers can afford to pay
+~Losses that are unintentional and accidental
+=Losses that are independent of one another
+####One event hitting many insureds at once means the losses are not independent, which weakens the law of large numbers.
+}
+
+::basics-6::Under the principle of insurable interest, the buyer of insurance must{
+=stand to suffer a loss or harm if the insured event happens
+~expect to make a profit if the insured event happens
+~have paid at least one full year of premium in advance
+~hold legal title to whatever property or life is insured
+####Insurable interest means the buyer would be hurt by the loss. Legal title is not required.
+}
+
+::basics-7::For life insurance on another person, when does the law generally require insurable interest to exist?{
+=When the contract is made
+~When the claim is paid
+~When the insured person dies
+~At every premium due date
+####In life insurance the interest must exist at the start and need not exist later. Property insurance looks to the time of the loss.
+}
+
+::basics-8::Which best describes adverse selection?{
+=People with higher than average risk seek insurance more
+~Agents steer buyers toward the costliest policy sold
+~Insurers accept only the applicants with the lowest risk
+~Insureds grow careless once they have bought a policy
+####Adverse selection is the tendency of higher risks to buy more coverage. Growing careless after buying is a morale hazard.
+}
+
+::basics-9::Because Devon's bicycle is insured, Devon often leaves it unlocked and does not care what happens to it. This is an example of{
+~a physical hazard
+~a speculative risk
+=a morale hazard
+~adverse selection
+####Morale hazard is carelessness because insurance exists. A moral hazard involves dishonesty, such as causing a loss to collect.
+}
+
+::basics-10::An owner secretly sets fire to their own unprofitable shop to collect the insurance. The owner's willingness to do this is{
+=a moral hazard
+~a morale hazard
+~a physical hazard
+~a speculative risk
+####Moral hazard involves dishonesty or intent to gain from a loss. Morale hazard is mere carelessness.
+}
+
+::basics-11::Marisol decides never to own a motorcycle so that she cannot be hurt riding one. Which method of handling risk is this?{
+~Transfer
+=Avoidance
+~Retention
+~Reduction
+####Avoidance means not taking on the exposure at all. Reduction would be riding with a helmet.
+}
+
+::basics-12::A business sets money aside to pay its own small, frequent losses instead of insuring them. This is{
+=risk retention
+~risk transfer
+~risk reduction
+~risk avoidance
+####Keeping the loss and paying it yourself is retention, often called self-insurance. Buying a policy would transfer it.
+}
+
+::basics-13::Reinsurance is best described as{
+~the renewal of a lapsed policy by the same insurance company
+~a state fund that pays claims when an insurer becomes insolvent
+=insurance that an insurer buys to pass on part of its risk
+~a second policy that a consumer buys for the same property
+####A reinsurer takes over part of the primary insurer's risk in exchange for part of the premium. A state guaranty fund handles insolvencies.
+}
+
+::basics-14::Who owns a mutual insurance company?{
+~Its appointed agents
+~Its attorney-in-fact
+=Its policyholders
+~Its stockholders
+####A mutual is owned by its policyholders, who may receive dividends.
+}
+
+::basics-15::A fraternal benefit society is best described as{
+~a government agency that insures people private firms reject
+~a for-profit corporation that sells shares to the public
+~a group of syndicates whose members assume risks personally
+=a not-for-profit society with a lodge system serving its members
+####A fraternal operates without capital stock, for its members and their beneficiaries, with a lodge system.
+}
+
+::basics-16::In a reciprocal insurer, who administers the exchange of risk among the subscribers?{
+~A lead syndicate
+=An attorney-in-fact
+~A state commissioner
+~A board of stockholders
+####Each subscriber grants power of attorney to an attorney-in-fact, who runs the reciprocal.
+}
+
+::basics-17::Which statement about a Lloyd's association is correct?{
+~It is a federal program for risks private firms decline
+~The organization itself guarantees every member's policy
+=Individual underwriter members assume the risks they write
+~It is a mutual insurer owned by all of its policyholders
+####In a Lloyd's association each member assumes risk personally, and the organization takes on no obligation for it.
+}
+
+::basics-18::An insurer that is licensed and authorized to do business in a particular state is called{
+~a surplus lines insurer
+~a captive insurer
+=an admitted insurer
+~a domestic insurer
+####Admitted refers to being licensed in the state. Domestic refers to where the insurer was organized.
+}
+
+::basics-19::Coverage for an unusual risk that admitted insurers will not write is generally obtained from{
+~a state guaranty association that covers hard risks
+~a fraternal benefit society through one of its lodges
+=a nonadmitted insurer through the surplus lines market
+~a reinsurer that sells policies directly to the public
+####Surplus lines coverage comes from nonadmitted carriers when licensed insurers do not offer it.
+}
+
+::basics-20::Which set lists the basic elements of a legally enforceable contract?{
+~Offer and acceptance, a witness, a notary seal, legal purpose
+=Offer and acceptance, consideration, capacity, legal purpose
+~Consideration, a written form, a witness, competent parties
+~Capacity, equal bargaining power, a written form, payment
+####A contract needs mutual assent, consideration, capacity and legality. Witnesses, seals and equal bargaining power are not basic elements.
+}
+
+::basics-21::What is consideration in a contract?{
+~The insurer's approval of the application it receives
+=The value each party gives or promises to the other
+~The legal ability of each party to make the agreement
+~The careful review each party makes before signing
+####Consideration is the exchange of value or promises. Legal ability to agree is capacity.
+}
+
+::basics-22::Which person is most likely to lack the capacity needed to make a binding contract?{
+~A person who did not read it
+~A first-time buyer
+~A retired teacher
+=A young child
+####Capacity generally requires a minimum age and a sound mind. Failing to read a contract does not remove capacity.
+}
+
+::basics-23::A contract whose purpose is to do something unlawful fails which requirement?{
+~Capacity
+~Consideration
+~Acceptance
+=Legality
+####A court will not enforce a contract without a lawful purpose.
+}
+
+::basics-24::An insurance policy is a contract of adhesion. What does that mean?{
+~Each party's duties depend on an event that may never happen
+~Only one party makes a promise that the law will enforce
+=One party drafts it and the other has no real chance to bargain
+~Both parties negotiate every clause before either one signs
+####The insurer prepares the standard form. The dependence on a chance event makes a contract aleatory.
+}
+
+::basics-25::Kofi pays one premium and then has a covered fire, and the insurer pays far more than the premium. This unequal exchange shows that the contract is{
+~conditional
+~unilateral
+=aleatory
+~adhesive
+####In an aleatory contract, performance depends on a chance event, so the values exchanged can be very unequal.
+}
+
+::basics-26::In a unilateral contract,{
+~one side writes every term without bargaining
+~neither side has a duty that a court enforces
+=a promise is given in exchange for an act
+~each side exchanges a promise for a promise
+####A unilateral contract is accepted by performing, not by promising in return. A bilateral contract trades promises.
+}
+
+::basics-27::A policy says the insurer will pay only after the insured submits proof of loss. This reflects that the policy is a{
+=conditional contract
+~contract of adhesion
+~personal contract
+~unilateral contract
+####A conditional contract makes a duty depend on certain requirements being met.
+}
+
+::basics-28::Under the principle of indemnity, an insured who has a covered loss should be{
+~paid the full policy limit whatever the size of the loss
+=restored to no better than the position held before the loss
+~placed in a better position to reward buying the coverage
+~repaid every premium in addition to the amount of the loss
+####Indemnity makes the insured whole without a profit.
+}
+
+::basics-29::Which type of contract is generally NOT a contract of indemnity?{
+~A homeowners policy
+=A life insurance policy
+~A liability policy
+~A commercial property policy
+####Life insurance is a valued contract that pays a stated amount at death. Property and liability policies mostly indemnify.
+}
+
+::basics-30::The law in many states treats an applicant's statements on an insurance application as{
+~conditions of payment
+~endorsements
+~warranties
+=representations
+####Application statements are generally representations, which need only be material or fraudulent to matter if false. A warranty must be strictly met.
+}
+
+::basics-31::A misstatement on an application is most likely to let the insurer deny a claim if it{
+=would have changed the insurer's decision or premium
+~was made in ink instead of typed into an online form
+~concerned a detail that had no effect on underwriting
+~was discovered by the applicant before the policy began
+####A false statement counts when it is material or fraudulent, for example when the insurer would not have issued the policy at that rate.
+}
+
+::basics-32::Concealment in insurance means{
+~promising that a condition will remain true during the term
+~stating a fact that the speaker honestly believes is true
+~giving up a right that the contract allows one to enforce
+=failing to disclose a material fact that should be revealed
+####Concealment is withholding material information. Giving up a right is waiver.
+}
+
+::basics-33::An insurer knowingly and voluntarily gives up its right to require a written proof of loss. This is{
+=a waiver
+~a warranty
+~an estoppel
+~a concealment
+####Waiver is the voluntary surrender of a known right. Estoppel prevents someone from contradicting earlier words or conduct.
+}
+
+::basics-34::Which doctrine can stop an insurer from asserting a position that contradicts its earlier conduct, on which the insured relied?{
+~Adhesion
+=Estoppel
+~Parol evidence
+~Indemnity
+####Estoppel bars a party from going back on what it has said or done before.
+}
+
+::basics-35::The parol evidence rule generally prevents a party from{
+~asking a court to enforce the terms that the written contract states
+~showing in court that the written contract was obtained by fraud
+=using earlier oral promises to contradict a complete written contract
+~changing a written contract later by a signed written agreement
+####A complete written agreement cannot be varied by prior or same-time oral statements. Fraud and mistake can still be shown.
+}
+
+::basics-36::An agent's written contract states that the agent may collect initial premiums. This authority is{
+=express
+~implied
+~assumed
+~apparent
+####Express authority is granted directly, in writing or orally.
+}
+
+::basics-37::A customer reasonably believes Lee still represents an insurer because the insurer let Lee keep using its forms and signs. This is{
+~no authority at all
+~express authority
+~implied authority
+=apparent authority
+####Apparent authority arises from the principal's own conduct leading a third party to believe the agent may act.
+}
+
+::basics-38::An agent is expressly told to sell policies and also does the ordinary tasks needed to complete those sales. Authority for those tasks is{
+~apparent
+=implied
+~express
+~fiduciary
+####Implied authority covers steps reasonably necessary to carry out an express grant.
+}
+
+::basics-39::When buying commercial insurance through a broker, whom does the broker generally represent?{
+=The buyer
+~The insurer
+~The reinsurer
+~The state
+####A broker represents and advises buyers. An agent acts on behalf of insurers.
+}
+
+::basics-40::An agent collects a client's premium and uses it for personal bills before sending it on. Which duty has the agent most clearly broken?{
+=A fiduciary duty
+~A duty of adhesion
+~A duty of subrogation
+~A duty of indemnity
+####A fiduciary must act in the other party's interest and not for personal gain.
+}
+
+::life-policies-1::Term life insurance pays a death benefit{
+=only if the insured dies within the stated period
+~whenever the insured dies, at any age at all
+~either at death or to a survivor at maturity
+~only after the insured has stopped paying premium
+####Term covers a set period. Paying at any age describes permanent insurance, and paying at maturity describes an endowment.
+}
+
+::life-policies-2::Compared with permanent insurance for the same face amount, term insurance bought at a young age generally{
+=has a lower premium and builds no cash value
+~has a higher premium and builds a larger cash value
+~has a higher premium and builds no cash value
+~has a lower premium and builds a larger cash value
+####Term gives more protection per premium dollar and generally does not build cash savings.
+}
+
+::life-policies-3::In a level term policy, what stays the same during the term?{
+~The premium, while death benefit falls
+~The cash value and the dividend
+=The death benefit and the premium
+~The death benefit, while premium falls
+####Level term locks in a fixed premium with an unchanging death benefit. A falling benefit is decreasing term.
+}
+
+::life-policies-4::Ana wants coverage that falls over time as the balance on her mortgage is paid down. Which policy fits best?{
+=Decreasing term
+~Single-premium whole life
+~Level term
+~Limited-pay whole life
+####Decreasing term has a death benefit that drops over the term, matching a shrinking debt.
+}
+
+::life-policies-5::What does the renewability feature of a term policy let the owner do?{
+=Start a new term without submitting medical information
+~Raise the face amount each year without any limit
+~Change to permanent insurance with no change in premium
+~Recover all premiums paid when the term comes to an end
+####Renewal does not require new evidence of health, though the premium may rise.
+}
+
+::life-policies-6::Tomas has a convertible term policy and his health has worsened. What can he do during the conversion period?{
+~Extend the term at no charge until his health improves
+~Exchange it for permanent insurance at his original premium
+~Cash it in for the total of the premiums he has paid
+=Exchange it for permanent insurance without a medical exam
+####Conversion needs no evidence of insurability, but the new permanent premium is usually higher.
+}
+
+::life-policies-7::When a renewable term policy is renewed for a new term, the premium usually{
+=goes up because the insured is older
+~is waived for the first year of the new term
+~stays exactly as it was in the first term
+~goes down because of the insured's loyalty
+####Term premiums increase with age at renewal.
+}
+
+::life-policies-8::Ordinary (straight) whole life is known for{
+=a set premium and a set death benefit for life
+~a benefit that falls as the insured person ages
+~a premium and benefit the owner may change at will
+~coverage that ends after a stated number of years
+####Straight life has a fixed premium that never changes and a fixed death benefit. Flexible premiums are a universal life feature.
+}
+
+::life-policies-9::What makes a limited-payment whole life policy different from straight life?{
+~The cash value is limited to a set yearly interest rate
+~Coverage stops after a set period, along with premiums
+=Premiums stop after a set period, but coverage continues
+~The death benefit is limited to the premiums paid in
+####Limited pay compresses premiums into fewer years, for example 20 years or to age 65, with lifetime coverage.
+}
+
+::life-policies-10::Two whole life policies are identical except that one is paid up in 20 years and the other is paid for life. The 20-year policy will have{
+~a lower annual premium
+=a higher annual premium
+~the same annual premium
+~no premium after year one
+####Fewer payments must fund the same lifetime benefit, so each is larger.
+}
+
+::life-policies-11::A policy bought with one lump-sum payment that covers the insured from then on is{
+~a straight life policy
+~a decreasing term policy
+=a single-premium policy
+~an annually renewable policy
+####A single-premium policy is purchased with one payment.
+}
+
+::life-policies-12::An endowment policy pays its benefit{
+=at death during the term or on survival to its end
+~at the death of the second of two insured people
+~only if the insured is still alive when the term ends
+~only if the insured dies before the term has ended
+####An endowment pays either way. Paying only for survival is a pure endowment, and paying only for death in the term is term insurance.
+}
+
+::life-policies-13::Meera buys a 20-year endowment and is still alive when the 20 years end. What happens?{
+=The policy's benefit is paid at that time
+~The policy expires and nothing is paid at all
+~Coverage continues with no payment until her death
+~Only the premiums she paid are refunded to her
+####An endowment pays its benefit on the stated date if the insured is living.
+}
+
+::life-policies-14::The feature that most sets universal life apart from traditional whole life is its{
+~fixed premium and fixed death benefit
+~lack of any cash value account
+~requirement to pay one premium only
+=flexible premiums and adjustable coverage
+####Universal life is adjustable life with premiums and coverage that can change.
+}
+
+::life-policies-15::Under a universal or adjustable life policy, raising the death benefit after issue generally requires{
+~waiting until the original premium period ends
+~surrendering all of the cash value first
+~buying an entirely new policy from the insurer
+=passing a medical exam or similar review
+####Increases are generally subject to evidence of insurability.
+}
+
+::life-policies-16::Omar stops paying into his universal life policy and lets its cash value cover the charges. What is the main danger?{
+~The policy turns into term insurance at once
+~The death benefit doubles and so do the charges
+=The policy may lapse if the cash value runs out
+~The insurer must lend him money without limit
+####Flexibility allows skipped payments only while the cash value covers the costs.
+}
+
+::life-policies-17::The cash value of a traditional universal life policy typically earns{
+=interest, such as a money market type rate
+~the return of stock funds the owner selects
+~a share of the insurer's stock price gains
+~no return of any kind while it is in force
+####Universal life credits interest. Owner-selected investment funds are the mark of variable products.
+}
+
+::life-policies-18::In a variable life policy, the death benefit and cash value{
+~depend only on the insured person's health
+~are fixed on the issue date and never change
+=can rise or fall with the underlying investments
+~are fully guaranteed to rise every single year
+####Investment results drive values. Some policies guarantee a minimum death benefit.
+}
+
+::life-policies-19::Which policy combines flexible premiums with investment choices in separate accounts?{
+~Traditional universal life
+~Level term life
+=Variable universal life
+~Straight whole life
+####Variable universal joins universal life flexibility with variable investing.
+}
+
+::life-policies-20::Lina wants to direct her cash value among investment accounts but keep a fixed schedule of premiums. Which policy fits best?{
+~Variable universal life
+=Variable life
+~Whole life
+~Universal life
+####Variable life offers investment accounts. Variable universal adds flexible premiums, and whole life offers no investment choice.
+}
+
+::life-policies-21::In an indexed universal life policy, some of the interest or credits added to policy values are{
+=linked to the performance of an index
+~equal to the insurer's yearly profit
+~set by shares the owner holds directly
+~fixed for life on the date of issue
+####Index-based credits follow an index. The owner does not own the securities in it.
+}
+
+::life-policies-22::A survivorship (second-to-die) policy on a married couple pays{
+=after both insured people have died
+~when either insured person retires
+~once at each of the two deaths
+~when the first insured person dies
+####Survivorship life pays after all insureds die, and is often used to help pay estate taxes.
+}
+
+::life-policies-23::Two business partners want one policy that pays as soon as either of them dies. They need{
+~group term life
+~credit life
+~survivorship life
+=joint (first-to-die) life
+####Joint first-to-die pays at the first death. Survivorship waits until the last death.
+}
+
+::life-policies-24::Sam leaves a job with $40,000 of group life and uses the conversion right. What is the most the individual policy can generally be for?{
+~The employer's total master policy limit
+~Any amount Sam chooses with no evidence
+=No more than the group coverage that ended
+~Twice the group coverage that had ended
+####Conversion without evidence of insurability is capped at the amount that ceases, sometimes less.
+}
+
+::life-policies-25::In group life insurance, the employee usually receives{
+~the master policy, while the employer holds a certificate
+~an individual policy issued after a required medical exam
+~a policy that the employee owns and alone may cancel
+=a certificate, while the employer holds the master policy
+####The group policyholder holds the contract and members receive evidence of coverage.
+}
+
+::life-policies-26::When a person's group life coverage ends because employment ends, the usual conversion right allows them to buy{
+~a new group policy issued in their own name alone
+~the same group coverage at the same employee price
+=an individual policy without evidence of insurability
+~an individual policy only after passing a medical exam
+####Conversion requires no proof of health. The premium is set for an individual policy.
+}
+
+::life-policies-27::Under the standard group life conversion provision, how long after termination does a person have to apply and pay the first premium?{
+~60 days
+~90 days
+=31 days
+~10 days
+####The application and first premium are due within 31 days after coverage ends because of termination.
+}
+
+::life-policies-28::Under federal tax law, an employee can generally exclude from income the cost of employer-provided group term life coverage up to{
+~$10,000
+~$250,000
+=$50,000
+~$100,000
+####The cost of coverage above $50,000, less what the employee pays, is taxable income.
+}
+
+::life-policies-29::Nadia's employer pays for $80,000 of group term life on her, and she pays nothing toward it. The taxable cost is figured on how much coverage?{
+~$80,000
+~$50,000
+~$0
+=$30,000
+####Only coverage above $50,000 counts\: 80,000 minus 50,000 is 30,000.
+}
+
+::life-policies-30::Who is the beneficiary of a credit life insurance policy?{
+~The debtor's estate, to divide among heirs
+=The creditor, to repay the debtor's balance
+~The debtor's spouse, to spend as they wish
+~The credit bureau, to protect the score
+####Credit life names the creditor so the debt is paid if the debtor dies.
+}
+
+::life-policies-31::Credit life insurance is mainly designed to{
+=pay off a borrower's loan if the borrower dies
+~give a borrower savings that grow with the loan
+~protect a lender against a borrower's job loss
+~replace all of a borrower's income for the family
+####It repays the loan balance at death. It is not income replacement.
+}
+
+::life-policies-32::Which approach to choosing a face amount adds up a family's future expenses and debts and subtracts the resources already available?{
+~Human life value
+~Rule of thumb multiple
+=Needs analysis
+~Buy-sell valuation
+####The needs approach compares needs with resources. Human life value looks at the insured's future earnings.
+}
+
+::life-policies-33::A family will need $500,000 after a death. They have $120,000 in savings and $80,000 of existing life insurance. Under a simple needs analysis, how much more coverage is needed?{
+=$300,000
+~$200,000
+~$420,000
+~$380,000
+####500,000 minus 120,000 minus 80,000 equals 300,000.
+}
+
+::life-policies-34::The human life value approach bases the amount of insurance mainly on{
+=the insured's expected future earnings
+~the market price of the family's property
+~the insured's past premiums paid to date
+~the family's current list of unpaid debts
+####Human life value projects future income, allowing for factors such as taxes and expenses.
+}
+
+::life-policies-35::A firm insures an employee whose death would cause it a large financial loss. In the usual key person arrangement, who is the beneficiary?{
+~The insurer
+~The employee's estate
+=The business
+~The employee's spouse
+####Key person insurance is bought by and for the benefit of the business.
+}
+
+::life-policies-36::The main purpose of key person life insurance is to{
+=offset the business's loss when a vital person dies
+~provide a retirement income to the key employee
+~pay the personal estate taxes of the key employee
+~guarantee that the key employee will not resign
+####It protects the business against the financial effect of losing someone essential.
+}
+
+::life-policies-37::Three owners agree that if one dies, the others will buy that owner's share, and they use life insurance to pay for it. This is funding for{
+~a credit life plan
+~a split-dollar plan
+=a buy-sell agreement
+~a key person plan
+####A buy-sell agreement arranges the purchase of a business interest, and life insurance supplies the cash.
+}
+
+::life-policies-38::A split-dollar life insurance arrangement is one in which two parties{
+=share a policy's premiums and benefits by agreement
+~divide one death benefit between two insurers
+~each buy a separate policy on the other's life
+~pay premiums half in cash and half by loan
+####Typically one party pays premiums and is repaid from the policy's proceeds, often an employer and employee. It is an arrangement, not a kind of policy.
+}
+
+::life-policies-39::As a general rule under federal income tax law, a lump-sum death benefit paid to a beneficiary is{
+=not included in gross income
+~taxed in full as ordinary income
+~taxed in full as a capital gain
+~taxed only on the first $50,000
+####Proceeds paid by reason of death are generally excluded, with exceptions such as transfers for value.
+}
+
+::life-policies-40::Which statement about the cash value of a permanent life policy is correct?{
+~It grows tax-deferred but cannot be used while the insured lives
+~It is paid to the owner each year as taxable income
+~It is taxed each year and can never be borrowed against
+=It grows tax-deferred and can often be borrowed against
+####Cash value can be a source of loans or premium payments during life.
+}
+
+::life-provisions-1::Which documents generally make up the entire contract of a life insurance policy?{
+~The policy and the agent's sales illustration
+~The application and the insurer's underwriting file
+=The policy and the attached copy of the application
+~The policy and the insurer's bylaws and rate book
+####The entire contract provision limits the agreement to the policy plus any application attached to it, so outside papers cannot change the terms.
+}
+
+::life-provisions-2::Absent fraud, how are an applicant's statements in a life insurance application treated?{
+~As waivers
+=As representations
+~As warranties
+~As endorsements
+####Representations are statements believed true. A warranty, the common mix-up, would have to be literally true.
+}
+
+::life-provisions-3::Keisha missed a premium due date and died a few days later, within the grace period. What will the insurer most likely do?{
+~Refund the premiums paid instead of the benefit
+~Pay the cash value only, with no death benefit
+=Pay the death benefit, less the overdue premium
+~Deny the claim because the premium was unpaid
+####Coverage stays in force during the grace period, and the unpaid premium can be deducted from the settlement.
+}
+
+::life-provisions-4::Which is normally required to reinstate a lapsed life insurance policy?{
+~Payment of the next premium only, with no health questions
+~A new policy priced at the insured's current age
+~The beneficiary's written consent and a new free look
+=Evidence of insurability and payment of overdue premiums
+####Reinstatement revives the old policy once the owner shows insurability and pays past premiums with interest.
+}
+
+::life-provisions-5::Which policy would usually NOT be eligible for reinstatement after a lapse?{
+~One whose premiums were paid monthly
+~One with an outstanding policy loan
+~One that names a contingent beneficiary
+=One surrendered for its cash value
+####Once the owner has taken the cash surrender value, the contract has ended and cannot be revived.
+}
+
+::life-provisions-6::Luis's policy has a two-year incontestability clause. Five years after issue, the insurer finds an innocent misstatement about his health on the application. He then dies. What happens?{
+=The insurer cannot contest the policy over that misstatement
+~The insurer may cut the benefit in proportion to the added risk
+~The insurer may void the policy and return the premiums
+~The insurer may delay payment until a new exam is reviewed
+####After the contest period the insurer can no longer challenge the policy's validity for application misstatements.
+}
+
+::life-provisions-7::Which matter can an insurer still raise after the incontestability period has passed?{
+~A forgotten prescription on the application
+=An exclusion written in the policy
+~An understated weight on the application
+~An omitted doctor visit on the application
+####Incontestability bars challenges to the policy's validity, not defenses based on what the policy excludes from coverage.
+}
+
+::life-provisions-8::Ana understated her age when she bought a life policy, and this is found at her death. How is the claim handled?{
+~The full face amount is paid with a penalty charged to her estate
+~The policy is voided and all premiums are returned
+=The benefit becomes what her premium would have bought at her true age
+~The full face amount is paid because the contest period ended
+####Misstatement of age adjusts the benefit. It is not treated as grounds to void the policy.
+}
+
+::life-provisions-9::A policy's premium of $600 bought $100,000 of coverage at the age stated. At the true, older age, $600 would have bought $80,000. The insured dies. What is payable?{
+~$100,000
+~$120,000
+~$20,000
+=$80,000
+####The benefit is what the premium paid would have purchased at the correct age.
+}
+
+::life-provisions-10::What does the free look provision allow a new policyowner to do?{
+=Return the policy within a set period for a premium refund
+~Inspect the insurer's underwriting file before paying
+~Skip the first renewal premium without losing coverage
+~Borrow the full face amount during the first month
+####The free look is a short window after delivery to reject the policy and get the premium back.
+}
+
+::life-provisions-11::Within a life policy's suicide exclusion period, an insured dies by suicide. Which result is the exclusion designed to produce?{
+=The insurer may deny the face amount
+~The insurer must pay the face amount less one premium
+~The insurer must pay double the face amount
+~The insurer must convert the policy to paid-up insurance
+####Suicide during the exclusion period is not covered. Insurers commonly return the premiums paid.
+}
+
+::life-provisions-12::Which cause of death can a life policy's war exclusion address?{
+~Death as a fare-paying passenger on a scheduled airline
+=Death from an act of war while serving in the military
+~Death from a heart attack while on a family vacation
+~Death from cancer diagnosed after the policy was issued
+####A war exclusion removes coverage for deaths caused by war or acts of war while serving.
+}
+
+::life-provisions-13::Marcus pledges his life policy to a bank as security for a business loan, keeping his other ownership rights. What is this?{
+=A collateral assignment
+~An absolute assignment
+~A nonforfeiture election
+~An irrevocable beneficiary change
+####A pledge as security is a collateral assignment. An absolute assignment transfers ownership itself.
+}
+
+::life-provisions-14::Which action transfers ownership of a life insurance policy to another person completely?{
+~A contingent designation
+=An absolute assignment
+~A policy loan request
+~A collateral assignment
+####An absolute assignment is a transfer of title. A collateral assignment only pledges the policy for a debt.
+}
+
+::life-provisions-15::When is a whole life policyowner generally able to take a policy loan?{
+=Once the policy has built cash value
+~As soon as the application is signed
+~Only after the incontestability period
+~Only after the policy is fully paid up
+####The loan is secured by the policy's cash value, so there must be some value first.
+}
+
+::life-provisions-16::Deshawn dies with an unpaid $8,000 policy loan and $500 of unpaid loan interest on a $150,000 policy. What does the beneficiary receive?{
+=$141,500
+~$142,000
+~$150,000
+~$158,500
+####The loan and interest are subtracted from the death benefit\: 150,000 minus 8,500.
+}
+
+::life-provisions-17::What may happen if a policy's loans plus interest grow to exceed its cash surrender value?{
+~The premium is waived
+~The loan is forgiven
+=The policy may terminate
+~The face amount doubles
+####When indebtedness uses up the policy's value, there is nothing left to secure it and the coverage can end.
+}
+
+::life-provisions-18::What does the automatic premium loan provision do?{
+~Waives premiums while the insured is totally disabled
+~Lends the owner money from the insurer to buy a second policy
+=Uses cash value to pay an unpaid premium and keep the policy in force
+~Converts the cash value to term insurance at the first missed payment
+####It borrows against cash value to cover the premium. Extended term, the tempting choice, is a nonforfeiture option.
+}
+
+::life-provisions-19::Which beneficiary receives the proceeds if the primary beneficiary has died before the insured?{
+~The assignee of record
+~The policy's agent
+=The contingent beneficiary
+~The primary's estate
+####A contingent beneficiary is next in line when the first choice cannot take.
+}
+
+::life-provisions-20::Tamika wants to be free to change her beneficiary at any time without asking anyone. Which designation gives her that?{
+=Revocable
+~Spendthrift
+~Irrevocable
+~Collateral
+####A revocable designation can be changed by the owner without the beneficiary's consent.
+}
+
+::life-provisions-21::A benefit is left to a son and a daughter per stirpes. The son died first, leaving two children. How is it divided?{
+~Each grandchild one half, daughter nothing
+~Daughter and each grandchild one third apiece
+~Daughter the whole benefit, grandchildren nothing
+=Daughter one half, each grandchild one quarter
+####Per stirpes passes a deceased beneficiary's branch share down to that person's children.
+}
+
+::life-provisions-22::A benefit is split per capita among one living daughter and the two children of a son who died. What share does each of the three take?{
+~One sixth
+~One half
+=One third
+~One quarter
+####Per capita means by head\: each person who takes gets an equal share.
+}
+
+::life-provisions-23::Under a common simultaneous death rule, the insured and the primary beneficiary die in an accident and no one can tell who died first. How are the proceeds paid?{
+~Half to each of the two estates
+~To the insurer until a court sets the order
+=As if the insured outlived the primary beneficiary
+~As if the primary beneficiary outlived the insured
+####Presuming the insured survived sends the money to the contingent beneficiary or the insured's side, not the beneficiary's estate.
+}
+
+::life-provisions-24::What is the purpose of a spendthrift provision for life insurance proceeds held for a beneficiary?{
+~To raise the death benefit when the cost of living rises
+=To keep the beneficiary from signing away the funds and to shield them from creditors
+~To let the beneficiary withdraw the whole amount whenever they wish
+~To let the beneficiary name a new owner of the policy
+####Spendthrift protection restricts the beneficiary's access so the money is not squandered or seized.
+}
+
+::life-provisions-25::Which settlement option leaves the proceeds with the insurer and pays the beneficiary only the earnings on them?{
+~Fixed period
+~Life income
+=Interest only
+~Lump sum
+####Under the interest option the principal stays on deposit and the interest paid is taxable.
+}
+
+::life-provisions-26::A beneficiary takes a death benefit in installments instead of a lump sum. How are the payments taxed?{
+~The whole of every installment is taxable
+~Only the final installment is taxable
+~The whole of every installment is tax free
+=The principal part is tax free and the interest part is taxable
+####Each payment is split between the death benefit itself, which is excluded, and interest, which is income.
+}
+
+::life-provisions-27::Which nonforfeiture option uses the cash value to buy a smaller permanent policy with no further premiums?{
+~Extended term insurance
+=Reduced paid-up insurance
+~Cash surrender
+~Paid-up additions
+####Reduced paid-up keeps lifetime coverage at a lower face amount. Paid-up additions is a dividend option.
+}
+
+::life-provisions-28::Jerome stops paying premiums and wants to keep the same face amount for as long as his cash value will buy it. Which option fits?{
+~Accumulation at interest
+=Extended term insurance
+~Automatic premium reduction
+~Reduced paid-up insurance
+####Extended term continues coverage for a limited time using the cash value.
+}
+
+::life-provisions-29::What is the main purpose of nonforfeiture provisions?{
+~To guarantee the insurer keeps all premiums after a lapse
+~To stop the beneficiary from being changed after issue
+=To preserve the owner's share of policy value if premiums stop
+~To waive premiums when the insured becomes disabled
+####Nonforfeiture benefits keep a lapsing or surrendering owner from losing the value built up.
+}
+
+::life-provisions-30::Which dividend option uses each dividend to buy extra permanent insurance that is itself fully paid for?{
+~Reduction of premium
+=Paid-up additions
+~Accumulate at interest
+~One-year term
+####Paid-up additions are small fully paid amounts of insurance added to the policy.
+}
+
+::life-provisions-31::Which statement about dividends on a participating life policy is correct?{
+~They are paid only on term policies
+~They are fixed at issue for the life of the policy
+=They are not guaranteed
+~They must be used to reduce the premium
+####Dividends depend on the insurer's results and the owner can choose among several uses.
+}
+
+::life-provisions-32::What does a waiver of premium rider do?{
+~Lends premiums against the cash value when payment is missed
+=Stops premium charges during a covered disability, after any waiting period
+~Pays a monthly income to the insured while disabled
+~Refunds all premiums if the insured outlives the policy
+####The policy stays in force without premiums. Paying an income is a disability income benefit, not a waiver.
+}
+
+::life-provisions-33::What does a guaranteed insurability rider let the insured do?{
+~Renew a lapsed policy without paying back premiums
+~Keep the premium fixed despite any age misstatement
+=Buy more coverage later without a medical exam
+~Collect the death benefit early after a diagnosis
+####It protects the right to add insurance even if health has declined.
+}
+
+::life-provisions-34::An insured with a terminal illness collects part of the death benefit while still alive. Which feature provides this?{
+~Accidental death benefit
+=Accelerated death benefit
+~Extended term option
+~Guaranteed insurability
+####An accelerated benefit advances the death benefit. Accidental death pays extra only when an accident causes death.
+}
+
+::life-provisions-35::Rosa has a $200,000 policy with an accidental death rider that pays an additional $200,000. She dies of cancer. What is paid?{
+~$100,000
+~$400,000
+~Nothing
+=$200,000
+####The rider pays only for a covered accidental death, so the base face amount alone is paid.
+}
+
+::life-provisions-36::What does a long-term care rider on a life policy typically draw on to pay care costs?{
+~A separate policy loan from a bank
+=Part of the death benefit
+~The insurer's dividend scale
+~The beneficiary's own funds
+####The rider lets the insured use death benefit for long-term care, which can reduce what is left for beneficiaries.
+}
+
+::life-provisions-37::Which settlement option pays the proceeds in equal installments over a number of years the recipient chooses?{
+~Life income
+=Fixed period
+~Fixed amount
+~Interest only
+####Fixed period sets how long payments last. Fixed amount sets the size of each payment instead.
+}
+
+::life-provisions-38::A beneficiary wants $2,000 a month for as long as the proceeds and their interest last. Which settlement option is this?{
+~Fixed period
+~Interest only
+=Fixed amount
+~Life income
+####The payment size is set, so the number of payments depends on the money available. It does not guarantee income for life.
+}
+
+::life-provisions-39::Which settlement option is designed so the beneficiary cannot outlive the payments?{
+~Lump sum
+~Fixed amount
+=Life income
+~Fixed period
+####Life income pays for as long as the recipient lives. The other choices can run out.
+}
+
+::life-provisions-40::A participating policyowner asks that the dividend buy extra protection that expires after twelve months. Which dividend option is this?{
+~Cash payment
+~Accumulation at interest
+=One-year term
+~Paid-up additions
+####The one-year term option buys term insurance payable on top of the face amount.
+}
+
+::life-provisions-41::Which dividend option lets the policyowner pay less out of pocket at the next due date?{
+~Paid-up additions
+~One-year term
+=Premium reduction
+~Accumulation at interest
+####The dividend is applied to the premium and the owner pays the balance.
+}
+
+::life-provisions-42::For the federal tax rules on accelerated death benefits, a terminally ill insured is one a physician certifies as reasonably expected to die within{
+=24 months
+~6 months
+~12 months
+~36 months
+####Federal law uses 24 months. Policies may set their own shorter trigger for payment.
+}
+
+::life-provisions-43::Under federal tax rules for long-term care, a chronically ill person may qualify by being unable to perform, without substantial help, at least how many activities of daily living?{
+~Five
+~One
+~Four
+=Two
+####The inability must be to perform at least 2 activities of daily living for at least 90 days.
+}
+
+::life-provisions-44::Which cause of death might an aviation exclusion leave uncovered while still covering an airline passenger on a scheduled flight?{
+~Being struck by a car in an airport parking lot
+=Flying as a private pilot
+~Having a stroke while waiting at a departure gate
+~Riding as a ticketed passenger on a major airline
+####Aviation exclusions typically except fare-paying passengers on regularly scheduled airlines.
+}
+
+::annuities-tax-1::During which phase of a deferred annuity does the owner pay in and the value build up tax deferred?{
+~Elimination phase
+~Annuitization phase
+~Distribution phase
+=Accumulation phase
+####Money builds in the accumulation phase. Payments to the annuitant begin in the payout, or annuitization, phase.
+}
+
+::annuities-tax-2::Nadia has a lump sum and wants income payments to start right away. Which annuity fits?{
+~Annual premium annuity
+=Immediate annuity
+~Deferred annuity
+~Flexible premium annuity
+####An immediate annuity starts paying soon after purchase, while a deferred annuity postpones payments.
+}
+
+::annuities-tax-3::In which annuity does the owner bear the investment risk in separate account funds?{
+=Variable
+~Immediate fixed
+~Indexed
+~Fixed
+####Variable annuity values rise and fall with the chosen subaccounts.
+}
+
+::annuities-tax-4::How does an indexed annuity generally determine interest credits?{
+~By a single rate the owner sets when the contract is issued
+~By direct ownership of the stocks in an index, with full gains and losses
+~By the dividends declared on the owner's life insurance
+=By reference to a market index, subject to limits such as caps and participation rates
+####The owner does not own the index; the contract formula limits what is credited.
+}
+
+::annuities-tax-5::Which payout option usually gives the largest periodic payment but stops at the annuitant's death?{
+~Fixed period of 20 years with refund
+=Life only
+~Joint and survivor
+~Life with period certain
+####With nothing promised after death, life only can pay the most to the annuitant.
+}
+
+::annuities-tax-6::Omar chooses life with a 10-year period certain and dies after 4 years. What happens?{
+~His beneficiary receives payments for life
+=His beneficiary receives payments for the remaining 6 years
+~Payments stop at his death
+~His beneficiary receives payments for 10 more years
+####The certain period guarantees 10 years of payments in total.
+}
+
+::annuities-tax-7::A married couple wants income that continues as long as either one is alive. Which option should they choose?{
+~Life only
+~Fixed amount
+~Fixed period
+=Joint and survivor life
+####Joint and survivor pays across two lives. Fixed period and fixed amount can run out.
+}
+
+::annuities-tax-8::What is a surrender charge on an annuity?{
+~A federal tax on withdrawals taken before age 59 1/2
+~A yearly charge for the contract's death benefit guarantee
+=A fee for withdrawing or cashing out during the early contract years
+~A fee for naming a new beneficiary on the contract
+####It is a contract charge that usually declines over time. The age 59 1/2 amount is a separate tax penalty.
+}
+
+::annuities-tax-9::Under the best interest standard for annuity recommendations, what must an agent avoid?{
+=Putting their own or the insurer's financial interest ahead of the consumer's
+~Earning any commission on the annuity they recommend
+~Offering only the products they are licensed to sell
+~Recommending any annuity that has a surrender charge
+####Commissions are allowed, but the recommendation must be in the consumer's best interest.
+}
+
+::annuities-tax-10::Which set lists the four obligations in the annuity best interest standard?{
+~Suitability, licensing, replacement, rebating
+~Solicitation, underwriting, delivery, servicing
+=Care, disclosure, conflict of interest, documentation
+~Offer, acceptance, consideration, capacity
+####An agent satisfies best interest by meeting these four obligations.
+}
+
+::annuities-tax-11::Before recommending an annuity, which information should an agent make reasonable efforts to collect?{
+~The consumer's driving record and vehicle values
+~The beneficiary's credit score and employment record
+~The consumer's political party and voting history
+=The consumer's income, liquidity needs and risk tolerance
+####The consumer profile covers finances, goals, time horizon and risk tolerance.
+}
+
+::annuities-tax-12::Who may generally contribute to a traditional IRA?{
+~Anyone whose only income is interest and dividends
+=Someone with taxable compensation, or whose joint-filing spouse has it
+~Only someone without any retirement plan at work
+~Only someone whose employer sponsors the account
+####Contributions depend on compensation. A workplace plan can limit the deduction but does not bar contributing.
+}
+
+::annuities-tax-13::Which statement about a Roth IRA is correct?{
+~All earnings are taxable even in a qualified distribution
+~Required distributions must start as soon as the owner retires
+=The owner is not required to take distributions during their lifetime
+~Contributions are deducted from income when made
+####Roth contributions are not deductible, and no minimum distributions apply while the owner lives.
+}
+
+::annuities-tax-14::For a Roth IRA distribution of earnings to be qualified, a 5-year period must be met together with a condition such as{
+~the owner's adjusted gross income falling
+=the owner being at least age 59 1/2
+~the account having been rolled over once
+~the owner having changed employers
+####Qualifying events include age 59 1/2, disability, death and a first home.
+}
+
+::annuities-tax-15::Priya, age 40, takes money from her traditional IRA for a vacation. Besides ordinary income tax on the taxable part, what generally applies?{
+~A 25% excise tax
+=A 10% additional tax
+~No other tax
+~A 20% additional tax
+####Withdrawals before age 59 1/2 carry a 10% additional tax unless an exception applies.
+}
+
+::annuities-tax-16::Which is an exception to the 10% additional tax on early IRA distributions?{
+~The owner wants to buy a new car
+=The owner is totally and permanently disabled
+~The owner wants to pay for a wedding
+~The owner has been laid off for one week
+####Disability is one listed exception.
+}
+
+::annuities-tax-17::At what age must an IRA owner now generally start required minimum distributions?{
+~70
+=73
+~59 1/2
+~65
+####The current starting age is 73.
+}
+
+::annuities-tax-18::Which retirement plan is also known as a tax-sheltered annuity plan?{
+=403(b)
+~Roth IRA
+~SEP
+~SIMPLE IRA
+####A 403(b) is offered by public schools and certain tax-exempt organizations.
+}
+
+::annuities-tax-19::Under a SEP, where are the employer's contributions placed?{
+=In an IRA set up for each eligible employee
+~In a life policy on each employee
+~In a company account paid out as bonuses
+~In a single annuity owned by the employer
+####A SEP uses individual retirement arrangements, called SEP IRAs.
+}
+
+::annuities-tax-20::A SIMPLE IRA plan is designed for employers with no more than how many employees who meet the pay threshold?{
+~500
+~25
+=100
+~50
+####SIMPLE plans are for small employers, using a 100-employee limit.
+}
+
+::annuities-tax-21::Ben's plan pays an eligible rollover distribution of $50,000 directly to him. How much must be withheld for federal tax?{
+~$2,500
+~$0
+=$10,000
+~$5,000
+####Withholding is 20% when paid to the participant. A direct rollover avoids it.
+}
+
+::annuities-tax-22::How long does a person generally have to complete a rollover after receiving a retirement distribution?{
+=60 days
+~30 days
+~One year
+~90 days
+####The money must reach the new plan or IRA within 60 days to stay tax free.
+}
+
+::annuities-tax-23::A 401(k) participant has a vested balance of $60,000, no other loans, and a plan that allows loans. What is the most the plan can lend under the federal limit?{
+~$50,000
+~$10,000
+~$60,000
+=$30,000
+####The limit is the greater of $10,000 or half the vested balance, capped at $50,000. Half of $60,000 is $30,000.
+}
+
+::annuities-tax-25::A whole life owner surrenders a policy for $28,000 after paying $20,000 in net premiums. How much is taxable income?{
+~$28,000
+~$20,000
+~$0
+=$8,000
+####Only the gain above the cost basis is taxed\: 28,000 minus 20,000.
+}
+
+::annuities-tax-26::When does a life insurance policy become a modified endowment contract?{
+~When its first loan is older than 7 years
+~When the owner has held it less than 7 years
+~When it fails to earn dividends for 7 years
+=When it fails the 7-pay test
+####Paying in faster than the 7-pay limit turns the policy into a modified endowment contract.
+}
+
+::annuities-tax-27::How is a loan from a modified endowment contract treated for tax purposes?{
+~As a return of premium first, with gain taxed last
+=As a distribution, taxable to the extent of gain first
+~As tax free in all cases
+~As a capital gain on the full loan amount
+####A modified endowment loses the favorable loan treatment of ordinary life insurance.
+}
+
+::annuities-tax-28::Which exchange does NOT qualify as tax free under section 1035?{
+=An annuity exchanged for a life insurance policy
+~An annuity exchanged for another annuity
+~A life insurance policy exchanged for another life policy
+~A life insurance policy exchanged for an annuity
+####Life can move to an annuity, but an annuity cannot move back to life insurance.
+}
+
+::annuities-tax-29::An annuitant invested $60,000 and the expected return is $100,000. How much of a $1,000 monthly payment is excluded from income?{
+=$600
+~$167
+~$1,000
+~$400
+####The exclusion ratio is investment divided by expected return, 60%, so $600 is return of principal.
+}
+
+::annuities-tax-30::Proceeds of a life policy are generally included in the insured's gross estate if the insured, at death,{
+=held incidents of ownership in the policy
+~had paid premiums from a joint account once
+~had named an adult child as beneficiary
+~was older than the policy's primary beneficiary
+####Rights such as changing the beneficiary or borrowing are incidents of ownership.
+}
+
+::annuities-tax-32::A business buys a policy on a key employee and is the beneficiary. How are the premiums treated for federal income tax?{
+=They are generally not deductible
+~They are deductible only if the employee consents
+~They are fully deductible as wages
+~They are deductible only in the first year
+####A business cannot deduct premiums when it benefits from the policy.
+}
+
+::annuities-tax-33::How is the growth inside a deferred annuity owned by an individual generally taxed?{
+~It is taxed every year as it is credited
+~It is permanently free of income tax
+~It is taxed once when the contract is issued
+=It is tax deferred until money is taken out
+####Interest and gains are not taxed until withdrawn, and then as ordinary income.
+}
+
+::annuities-tax-34::Grace takes a taxable withdrawal at age 45 from a modified endowment contract, with no exception applying. What applies besides ordinary income tax?{
+~No added tax because it is life insurance
+~A 50% excise tax on the withdrawal
+=A 10% additional tax on the taxable amount
+~A 10% additional tax on the whole face amount
+####Modified endowments carry a 10% addition on the taxable part of early distributions.
+}
+
+::annuities-tax-35::A life policy is sold to an unrelated investor for value, and no exception applies. How is the death benefit later treated?{
+~It is taxable in full with no offset
+~It remains entirely free of income tax
+=It is taxable beyond the price paid and later premiums
+~It is taxed as a gift to the insured's family
+####Under the transfer-for-value rule the exclusion is limited to what the buyer paid plus later premiums.
+}
+
+::health-policies-1::In a medical expense plan, what is the deductible?{
+~The flat fee the insured pays for each covered office visit
+~The percentage of each covered bill the insured pays after the plan starts paying
+~The most the insured can spend on covered care in a plan year
+=The amount of covered costs the insured pays before the plan starts to pay
+####The deductible comes first. The percentage is coinsurance, the flat fee is a copayment and the yearly ceiling is the out-of-pocket limit.
+}
+
+::health-policies-2::Which term describes the insured's share of a covered bill stated as a percentage, such as 20%?{
+~Deductible
+~Premium
+=Coinsurance
+~Copayment
+####Coinsurance is a percentage of the cost. A copayment is a fixed dollar amount.
+}
+
+::health-policies-3::Ana's plan charges her $25 each time she sees her family doctor, whatever the visit costs. What is this $25?{
+=A copayment
+~A premium
+~A coinsurance payment
+~A deductible carryover
+####A fixed dollar amount for a covered service is a copayment. Coinsurance is a percentage.
+}
+
+::health-policies-4::What happens once an insured reaches the plan's out-of-pocket limit for covered, in-network care?{
+~The plan's deductible starts over for the rest of the plan year
+~The plan stops paying benefits until the next plan year begins
+~The insured's monthly premiums stop for the rest of the plan year
+=The plan pays 100% of covered costs for the rest of the plan year
+####The limit caps the insured's cost sharing. Premiums are still owed.
+}
+
+::health-policies-5::Ben has a $1,000 deductible and 80/20 coinsurance, with nothing paid yet this year. He has a $6,000 covered bill and has not reached any out-of-pocket limit. How much does Ben pay?{
+~$1,000
+~$2,200
+~$1,200
+=$2,000
+####He pays the $1,000 deductible, then 20% of the remaining $5,000, which is $1,000, for $2,000 in all.
+}
+
+::health-policies-6::Carla's plan has a $500 deductible, 20% coinsurance and a $3,000 out-of-pocket limit that includes the deductible. Her first claim of the year is a $40,000 covered, in-network bill. How much does the plan pay?{
+~$36,500
+~$32,000
+~$31,600
+=$37,000
+####Her share would be $500 plus 20% of $39,500, or $8,400, but the limit holds it to $3,000. The plan pays $37,000.
+}
+
+::health-policies-7::After deductibles and coinsurance, and apart from internal limits or an agreed provider rate, what kind of charges is a major medical policy written to cover?{
+~The charges listed in Medicare's fee schedule only
+~Whatever amount the provider chooses to bill
+=Usual, customary and reasonable charges
+~A fixed daily indemnity for each hospital day
+####Major medical is written around usual, customary and reasonable charges. A fixed daily amount describes hospital indemnity coverage.
+}
+
+::health-policies-8::Which coverage pays daily hospital room and board, miscellaneous hospital services and hospital outpatient services, without covering physicians' surgical fees as a required benefit?{
+~Basic medical-surgical expense coverage
+~Hospital confinement indemnity coverage
+~Disability income protection coverage
+=Basic hospital expense coverage
+####Basic hospital expense covers the hospital's charges. Surgeons' and anesthesia fees belong to basic medical-surgical coverage.
+}
+
+::health-policies-9::Which services does basic medical-surgical expense coverage pay for?{
+~Weekly income payments during a period of disability
+~Hospital room and board and miscellaneous hospital services
+~A set daily cash amount for each day of hospital confinement
+=Surgical, anesthesia and in-hospital physician services
+####Basic medical-surgical pays for doctors' services. Room and board belongs to basic hospital expense coverage.
+}
+
+::health-policies-10::A major medical policy is written to sit on top of an insured's basic hospital and medical-surgical policies. How may its deductible be set?{
+~It must be equal to the premium of the underlying coverage
+=It may be increased by the benefits the underlying coverage provides
+~It may be applied only after the lifetime maximum has been reached
+~It must be waived for any claim the underlying coverage has paid
+####A policy that sits on top of basic coverage may raise its deductible by the amount the basic coverage pays.
+}
+
+::health-policies-11::Which plan type usually limits coverage to doctors who work for or contract with it and generally does not cover out-of-network care except in an emergency?{
+~Traditional indemnity plan
+~Preferred provider organization (PPO)
+=Health maintenance organization (HMO)
+~Point of service (POS) plan
+####An HMO usually stays inside its network. PPO and POS plans pay something for care outside the network.
+}
+
+::health-policies-12::Devon wants to be able to see doctors outside the plan's network, accepting that doing so will cost more. In a preferred provider organization (PPO), what is true?{
+=Out-of-network providers may be used for an additional cost
+~Out-of-network providers are paid the same as network providers
+~Out-of-network providers are covered only in an emergency
+~Out-of-network providers may be used only if they join the network
+####A PPO rewards use of its network but still allows outside providers at a higher cost. Emergency-only coverage outside the network is the HMO or EPO pattern.
+}
+
+::health-policies-13::Which plan is a hybrid that asks the member to choose a primary care physician but also allows out-of-network care at a higher cost?{
+=Point of service (POS) plan
+~Hospital indemnity plan
+~Health reimbursement arrangement
+~Exclusive provider organization (EPO)
+####A POS plan mixes HMO and PPO features\: a primary care physician plus out-of-network access at more cost.
+}
+
+::health-policies-14::How does an exclusive provider organization (EPO) plan treat non-emergency care from a provider outside its network?{
+~It is covered after a small flat copayment
+=It is generally not covered
+~It is covered the same as network care
+~It is covered only for members with an HSA
+####An EPO covers services only from network providers, except in an emergency.
+}
+
+::health-policies-15::Which arrangement must a person be covered by in order to be eligible to contribute to a health savings account (HSA)?{
+~A hospital indemnity policy
+=A high deductible health plan
+~A health maintenance organization
+~A health reimbursement arrangement
+####HSA eligibility requires high deductible health plan coverage. The plan's network type does not matter.
+}
+
+::health-policies-16::Erin is covered by a high deductible health plan and has no other health coverage. Which fact would still keep Erin from contributing to an HSA?{
+~Erin has a balance left in the HSA from last year
+~Erin pays the plan premium herself
+=Erin is enrolled in Medicare
+~Erin is self-employed
+####A person enrolled in Medicare cannot contribute to an HSA.
+}
+
+::health-policies-17::How are HSA distributions treated when they are used to pay qualified medical expenses?{
+~They are taxed as capital gains
+~They are taxed only above the deductible
+=They are not taxed
+~They are taxed as ordinary income
+####Qualified medical distributions are tax free. Distributions for other purposes are taxable and may carry an added tax.
+}
+
+::health-policies-18::Which account may receive contributions only from the employer?{
+~Archer medical savings account
+~Health savings account (HSA)
+~Health flexible spending arrangement (FSA)
+=Health reimbursement arrangement (HRA)
+####An HRA is funded by the employer alone. Employees can put their own money into HSAs and FSAs.
+}
+
+::health-policies-19::What generally happens to money left in a health FSA at the end of the plan year, unless the plan offers a grace period or a carryover?{
+~It moves automatically into an HSA
+~It stays in the account with no time limit
+~It is refunded to the employee in cash
+=It is forfeited
+####Health FSAs are generally use it or lose it. Keeping the balance year after year is an HSA feature.
+}
+
+::health-policies-20::In a disability income policy, what is the elimination period?{
+~The time after issue during which the insurer may contest statements
+~The extra time allowed to pay a premium that has come due
+=The time the insured must wait before periodic benefits are paid
+~The longest time for which periodic benefits can be paid
+####The elimination period works like a time deductible. The longest paying time is the benefit period.
+}
+
+::health-policies-21::In a disability income policy, what does the benefit period describe?{
+~The waiting time before the first benefit payment begins
+~The length of time premiums must be paid before coverage starts
+=The length of time a disabled insured can be paid benefits
+~The length of time the insured has to file proof of loss
+####The benefit period is how long payments can continue. The wait before them is the elimination period.
+}
+
+::health-policies-22::Farid's disability policy pays benefits of $3,000 a month after a 90-day elimination period. Farid is totally disabled for exactly 7 months and then returns to work. Treating 90 days as 3 months, how much is paid?{
+~$21,000
+~$9,000
+~$18,000
+=$12,000
+####Nothing is paid for the 3-month elimination period. The remaining 4 months at $3,000 come to $12,000.
+}
+
+::health-policies-23::Which definition of total disability is more favorable to a surgeon who can no longer operate but could teach medicine?{
+~Residual disability only
+~Any occupation
+=Own occupation
+~Presumptive disability only
+####Own occupation looks at whether the insured can do their own job. Any occupation would count the teaching work they could still do.
+}
+
+::health-policies-24::Under a presumptive disability provision, which loss would typically qualify?{
+=Total and permanent loss of sight in both eyes
+~Loss of a job because the employer closed
+~A broken arm expected to heal in three months
+~A temporary loss of hearing in one ear
+####Presumptive disability covers severe permanent losses such as speech, hearing in both ears, sight in both eyes or the use of two limbs.
+}
+
+::health-policies-25::Gina returns to work after an illness but cannot perform some of her major job duties, and her policy covers this situation. Which benefit applies?{
+~Business overhead expense
+~Accidental death and dismemberment
+~Presumptive disability
+=Partial or residual disability
+####Inability to do one or more, but not all, main duties is partial or residual disability.
+}
+
+::health-policies-26::Which expense would a disability business overhead expense policy typically reimburse while the owner is disabled?{
+~The owner's own salary
+~A purchase of a disabled owner's share
+~The owner's personal mortgage
+=Office rent
+####Business overhead expense covers running costs such as rent and utilities. The owner's own pay calls for personal disability income coverage.
+}
+
+::health-policies-27::Hana and Ivo own a firm together and want money to buy the other's ownership interest if one becomes totally disabled. Which coverage fits?{
+~Business overhead expense
+=Disability buy-sell
+~Individual disability income
+~Key person replacement
+####Disability buy-sell funds a written agreement to buy a disabled owner's interest. Overhead coverage only pays running expenses.
+}
+
+::health-policies-28::A company insures an engineer whose work contributes heavily to its earnings, to help the business if that engineer is disabled. What kind of disability coverage is this?{
+=Key person
+~Buy-sell
+~Business overhead expense
+~Group long-term disability
+####Key person coverage protects the business against losing a valued contributor.
+}
+
+::health-policies-30::Jon's only policy covers death, dismemberment, disability and medical care caused by accident. He is hospitalized for pneumonia. What will the policy pay?{
+~The full hospital bill, because it was a medical loss
+~The dismemberment amount, because he was hospitalized
+=Nothing, because the loss was not caused by an accident
+~Half the medical bill, because illness is partly covered
+####Accident only coverage does not pay for sickness.
+}
+
+::health-policies-31::Which of these is one of the activities of daily living listed in federal law for qualified long-term care insurance?{
+~Driving
+~Managing money
+~Shopping
+=Transferring
+####The listed activities are eating, toileting, transferring, bathing, dressing and continence.
+}
+
+::health-policies-32::Under federal tax-qualified long-term care rules, the activities of daily living trigger is met when a person cannot perform, without substantial help for at least 90 days, at least how many activities?{
+~5
+~1
+=2
+~3
+####The trigger is at least 2 activities. A qualified contract must consider at least 5 activities when deciding this.
+}
+
+::health-policies-33::Kira can bathe and dress herself but has severe cognitive impairment and needs substantial supervision to stay safe. Under a tax-qualified long-term care contract, can she qualify as chronically ill?{
+=Yes, severe cognitive impairment is a separate way to qualify
+~No, she must first be unable to do two activities of daily living
+~No, cognitive conditions are outside long-term care insurance
+~Yes, but only after spending three days in a hospital
+####A need for substantial supervision due to severe cognitive impairment qualifies on its own, with certification by a licensed practitioner.
+}
+
+::health-policies-34::Which level of long-term care is nursing and therapy that can be safely performed only by, or under the supervision of, professional or technical staff?{
+=Skilled care
+~Adult day care
+~Custodial care
+~Respite care
+####Skilled care needs professionals. Custodial care is help with daily activities.
+}
+
+::health-policies-35::A nursing home resident needs help only with bathing, dressing and eating. What kind of care is this, and does Original Medicare cover it when it is the only care needed?{
+=Custodial care, and it is not covered
+~Skilled care, and it is not covered
+~Custodial care, and it is fully covered
+~Skilled care, and it is fully covered
+####Help with daily activities is custodial care, which Original Medicare does not pay for when it is all that is needed.
+}
+
+::health-policies-36::What should Luis check before buying a stand-alone dental plan if he needs dental work right away?{
+~Whether the plan requires him to own a health savings account
+~Whether the plan converts into a disability policy later
+~Whether the plan counts his dental premium as a deductible
+=Whether the plan has a waiting period before it covers services
+####Stand-alone dental plans can have waiting periods, and premiums are owed during them.
+}
+
+::health-policies-37::A plan that at least partly covers eye exams and glasses provides which benefit?{
+~Critical illness coverage
+=Vision coverage
+~Accident only coverage
+~Hospital indemnity coverage
+####Vision coverage helps pay for eye care such as exams and eyewear.
+}
+
+::health-policies-38::Maya's policy pays her a cash benefit to help with expenses when she is diagnosed with a covered condition such as a heart attack or stroke. What kind of policy is it?{
+~Disability income
+~Long-term care
+~Hospital indemnity
+=Critical illness
+####Critical illness coverage pays on diagnosis of listed conditions. Hospital indemnity pays based on hospital stays.
+}
+
+::health-policies-39::A hospital confinement indemnity policy pays $150 a day. Noah is confined for 4 days and his major medical plan pays the hospital bill. Under the NAIC minimum standards model, what does the indemnity policy pay?{
+~$300, sharing equally with the other plan
+~Only the part of the bill left unpaid
+=$600, regardless of the other coverage
+~Nothing, because the bill is already paid
+####Hospital confinement indemnity pays its set daily amount regardless of other coverage\: 4 times $150 is $600.
+}
+
+::health-policies-40::Which need is a short-term, limited-duration health plan primarily designed to meet?{
+~Funding the purchase of a disabled owner's share
+=Filling a gap while moving from one coverage to another
+~Paying for years of custodial care late in life
+~Replacing lost wages during a long disability
+####Short-term plans bridge temporary gaps between coverages.
+}
+
+::health-policies-41::Rafael's child is about to pass the limiting age in a group health plan. The child cannot hold self-sustaining work because of a disability and depends chiefly on Rafael. With proof given in time, what happens to the child's coverage?{
+~It continues for one more year and then ends
+=It continues while the child remains disabled and dependent
+~It continues only if the child buys a separate policy
+~It ends on the limiting birthday like any other dependent's
+####Reaching the limiting age does not end coverage for a child who stays both incapable of self-support and chiefly dependent.
+}
+
+::health-policies-42::In group health insurance, who receives the master policy, and what does an insured employee receive?{
+=The employer receives the master policy and the employee a certificate
+~The insurer keeps the master policy and the employee receives nothing
+~The employee receives the master policy and the employer a certificate
+~The employer and each employee receive identical individual policies
+####The master policy goes to the group policyholder. Members get certificates summarizing their coverage.
+}
+
+::health-policies-43::An employer pays the entire premium for its group health plan, and employees contribute nothing. What is this plan called, and whom must it generally cover?{
+~Contributory, and half of eligible employees
+=Noncontributory, and all eligible employees
+~Noncontributory, and only those who show good health
+~Contributory, and all eligible employees
+####When employees pay no part of the premium the plan is noncontributory, and it must cover all eligible employees.
+}
+
+::health-policies-44::Which group health plan is contributory?{
+~The insurer refunds part of the premium after a good year
+~Each employee buys a separate individual policy directly
+=Employees pay part of the premium through payroll deduction
+~The employer pays the whole premium from company funds
+####Contributory means the insured employees contribute to the premium.
+}
+
+::health-policies-45::In a self-insured group health plan, who takes on the responsibility of paying employees' medical claims?{
+~The state insurance department
+~The network providers
+=The employer
+~The third party administrator
+####The employer bears the claims cost. A third party administrator may process claims but does not take on that responsibility.
+}
+
+::health-provisions-1::Olga asks her agent to cross out an exclusion in her health policy, and the agent initials the change. Under the NAIC model, is the change valid?{
+=No, it needs approval by an executive officer, endorsed on or attached to the policy
+~Yes, because the initials show that both parties agreed to it
+~Yes, because an agent may change a policy that the agent sold
+~No, it needs approval by the state insurance commissioner
+####No agent can change the policy or waive its provisions.
+}
+
+::health-provisions-2::Under the NAIC model's time limit on certain defenses, after how long from issue can the insurer no longer use a non-fraudulent misstatement in the application to void the policy?{
+~6 months
+~5 years
+~1 year
+=3 years
+####The model sets 3 years. Fraudulent misstatements are not protected.
+}
+
+::health-provisions-3::Under the NAIC model, what is the minimum grace period for a health policy with monthly premiums?{
+~7 days
+=10 days
+~45 days
+~31 days
+####The minimums are 7 days for weekly premiums, 10 for monthly and 31 for all other policies.
+}
+
+::health-provisions-4::Under the NAIC model, Priya's policy lapses and the insurer requires a reinstatement application and gives a conditional receipt. If the insurer neither approves nor disapproves it, when is the policy reinstated?{
+~Never, until the insurer approves it in writing
+~On the 15th day after the date of the conditional receipt
+=On the 45th day after the date of the conditional receipt
+~On the 90th day after the date of the conditional receipt
+####Without prior written disapproval, reinstatement happens on the 45th day.
+}
+
+::health-provisions-5::Under the NAIC model, a reinstated health policy covers sickness only if it begins more than how many days after reinstatement?{
+~30 days
+~60 days
+~45 days
+=10 days
+####Accidents are covered right after reinstatement, while sickness must begin more than 10 days later.
+}
+
+::health-provisions-6::Under the NAIC model, within what time must written notice of claim be given, if reasonably possible?{
+~60 days after the loss occurs or begins
+~15 days after the loss occurs or begins
+~90 days after the loss occurs or begins
+=20 days after the loss occurs or begins
+####Notice of claim is due in 20 days or as soon as reasonably possible. The 90-day limit is for proof of loss.
+}
+
+::health-provisions-7::Quentin gives notice of a claim, but the insurer sends no claim forms within 15 days. Under the NAIC model, what may Quentin do?{
+=Submit written proof describing the occurrence, character and extent of the loss
+~Cancel the policy and recover all premiums already paid
+~Treat the claim as approved and collect the full policy limit
+~Wait until forms arrive, with no deadline for proof of loss
+####The claimant is deemed to comply by sending their own written proof within the proof of loss deadline.
+}
+
+::health-provisions-8::Under the NAIC model, when is written proof of loss due for a single medical loss that does not involve periodic payments?{
+=Within 90 days after the date of the loss
+~Within 20 days after the date of the loss
+~Within 3 years after the date of the loss
+~Within 60 days after the date of the loss
+####Proof of loss is due in 90 days, with extra time only if that was not reasonably possible.
+}
+
+::health-provisions-9::Under the NAIC model, when are indemnities other than periodic payments to be paid?{
+~Within 90 days after notice of claim is given
+~At the next policy anniversary after the loss
+~Within one year after the date of the loss
+=Immediately upon receipt of due written proof of loss
+####Non-periodic benefits are paid immediately on due written proof. Periodic benefits are paid at least monthly.
+}
+
+::health-provisions-10::Under the NAIC model's payment of claims provision, who receives a death benefit if no beneficiary designation is in effect?{
+~The policyholder's employer
+=The insured's estate
+~The insurer
+~The agent who sold the policy
+####With no effective designation, the loss of life benefit goes to the insured's estate.
+}
+
+::health-provisions-11::During a pending disability claim, the insurer wants Rosa examined by a doctor. Under the NAIC model, who pays, and how often may it be required?{
+~Rosa and the insurer split the cost, once each year
+=The insurer pays, as often as it may reasonably require
+~The insurer pays, but only once during any claim
+~Rosa pays, as often as the insurer may reasonably require
+####The insurer may examine at its own expense when and as often as reasonably needed, and may autopsy where the law does not forbid it.
+}
+
+::health-provisions-12::Under the NAIC model, what is the earliest an insured may sue to recover on a health policy?{
+~20 days after written notice of claim is given
+~90 days after the date of the loss
+~3 years after proof of loss is required
+=60 days after written proof of loss is furnished
+####No legal action may be brought until 60 days after proof of loss. The 3-year figure is the outer limit.
+}
+
+::health-provisions-13::Sam named his sister as a revocable beneficiary of his accident policy and now wants to name his partner. Under the NAIC model, what is true?{
+~Sam may change it only when the policy renews
+=Sam may change it without his sister's consent
+~Sam cannot change a beneficiary once named
+~Sam must get his sister's written consent first
+####Unless the designation is irrevocable, the insured may change beneficiaries without consent.
+}
+
+::health-provisions-14::Under the optional change of occupation provision, Tess moves from office work to a more hazardous job without telling the insurer and is then injured. What does the insurer pay?{
+~Nothing, and the policy is void from the date of the job change
+=The benefits her premium would have bought for the more hazardous job
+~Only a refund of the premiums paid since the job change
+~The full policy benefits, with no adjustment of any kind
+####Benefits are scaled to what the premium would have purchased at the more hazardous rate.
+}
+
+::health-provisions-15::Uma understated her age on her health policy application. Under the misstatement of age provision, how is a claim handled?{
+~The claim is denied unless the error is found within the grace period
+=Amounts payable are what the premium would have bought at her correct age
+~The policy is void and the insurer refunds all of the premiums paid
+~The claim is paid in full and her future premium is left unchanged
+####The benefit is adjusted to the correct age. The policy is not voided.
+}
+
+::health-provisions-16::Under the optional unpaid premium provision, what may the insurer do when paying a claim?{
+~Deny the whole claim because a premium is unpaid
+~Deduct a penalty equal to one year of premium
+~Hold the payment until the next renewal date
+=Deduct any premium that is due and unpaid from the payment
+####Unpaid premium may simply be subtracted from the claim payment.
+}
+
+::health-provisions-17::A health policy provision conflicts with a law of the insured's state on the date the policy takes effect. What does the conformity with state statutes provision do?{
+~Keeps the provision as written until the next renewal
+~Voids the entire policy and refunds the premiums
+=Amends the provision to meet the law's minimum requirements
+~Applies the law of the insurer's home state instead
+####The conflicting wording is automatically brought up to the state's minimum.
+}
+
+::health-provisions-18::Under the optional illegal occupation provision, when may the insurer refuse to pay?{
+~The insured once received a traffic ticket years before the loss
+=A contributing cause of the loss was the insured's attempt to commit a felony
+~The insured changed employers without first telling the insurer
+~The loss happened while the insured was away from home on vacation
+####The provision reaches losses where committing or attempting a felony, or an illegal occupation, contributed.
+}
+
+::health-provisions-19::Under the NAIC model, the optional intoxicants and narcotics provision may NOT be used in which kind of policy?{
+~An accident only policy paying weekly benefits
+~A disability income policy
+=A medical expense policy
+~An accidental death policy
+####The model bars this exclusion from policies providing hospital, medical and surgical expense coverage.
+}
+
+::health-provisions-20::Which renewability provision lets the insurer neither refuse renewal nor change the premium rates?{
+=Noncancelable
+~Conditionally renewable
+~Optionally renewable
+~Guaranteed renewable
+####Noncancelable locks both renewal and rates. Guaranteed renewable allows rate changes by class.
+}
+
+::health-provisions-21::Victor's policy must be renewed as long as he pays, but the insurer may raise rates for his whole class. What is this policy?{
+~Conditionally renewable
+~Optionally renewable
+=Guaranteed renewable
+~Noncancelable
+####Renewal is assured while rates may change by class.
+}
+
+::health-provisions-22::Under which renewability provision is renewal at the option of the insurance company?{
+=Optionally renewable
+~Noncancelable
+~Guaranteed renewable
+~Conditionally renewable
+####The insurer chooses whether to renew. Conditional renewal limits it to stated grounds.
+}
+
+::health-provisions-23::Which reason may NOT be used to decline renewal of a conditionally renewable health policy?{
+=The insured's health has deteriorated
+~A class of policies is no longer renewed
+~Renewal is ending in a geographic area
+~A condition stated in the policy occurs
+####Conditional renewal may be refused by class, area or stated reasons, but not because health got worse.
+}
+
+::health-provisions-24::Under the NAIC minimum standards model, what is the longest probationary period a sickness definition may provide from the effective date of coverage?{
+=30 days
+~10 days
+~90 days
+~12 months
+####A definition of sickness may include a probationary period of no more than 30 days.
+}
+
+::health-provisions-25::Which of these is an exclusion the NAIC minimum standards model permits in individual health policies?{
+~Complications of pregnancy
+~Any illness that requires surgery
+~Injury from a fall at home
+=Intentionally self-inflicted injury
+####Self-inflicted injury is a permitted exclusion. Complications of pregnancy are carved out of the pregnancy exclusion.
+}
+
+::health-provisions-26::Wen has a group health plan through her own job and is also a dependent on her spouse's group plan. Both spouses work and neither is on Medicare. Under coordination of benefits, which plan is primary for Wen?{
+~Her spouse's plan
+~The plan with the lower deductible
+=The plan through her own job
+~The two plans split every bill equally
+####The plan covering a person as an employee pays before the plan covering them as a dependent.
+}
+
+::health-provisions-27::A child's married parents each cover the child. The father was born on March 20, 1980, and the mother on July 5, 1978. Under the birthday rule, whose plan is primary?{
+=The father's, because March comes before July
+~The mother's, because she is the older parent
+~The father's, because fathers are listed first
+~The mother's, because July comes after March
+####The birthday rule looks at month and day, not year of birth.
+}
+
+::health-provisions-28::Xavier's employer pays the whole premium for his disability income plan and does not include it in his wages. How are benefits he receives taxed?{
+~They are tax free to him
+~Only half of them is taxable
+=They are taxable income to him
+~They are taxed only after one year
+####Benefits from coverage the employer paid for are generally income.
+}
+
+::health-provisions-29::Yara pays the entire premium for an individual disability income policy with after-tax money. She receives $2,000 a month in benefits. How much of each payment is taxable income?{
+=$0
+~$1,000
+~$500
+~$2,000
+####When the insured pays the whole cost with taxed money, the benefits are not taxed.
+}
+
+::health-provisions-30::An employer pays 60% of a disability plan's cost and the employee pays 40% with after-tax money. A monthly benefit is $2,000. How much of it is generally taxable?{
+=$1,200
+~$800
+~$2,000
+~$0
+####Only the part due to the employer's payments is income\: 60% of $2,000 is $1,200.
+}
+
+::health-provisions-31::How are an employer's contributions for employees' accident and health insurance generally treated for the employee?{
+~Taxed to the employee as a dividend
+~Treated as a loan to the employee
+~Added to the employee's taxable wages
+=Excluded from the employee's wages
+####Employer contributions to accident or health coverage are generally excluded from wages. Special rules apply to 2% S corporation shareholders.
+}
+
+::health-provisions-32::Zane buys a policy that pays him for lost earnings if he is sick or disabled. Can he count its premiums as medical expenses on his tax return?{
+=No, premiums for loss of earnings coverage are not medical expenses
+~Yes, the whole premium counts as a medical expense
+~Yes, but only half of the premium counts
+~Yes, but only if he files a claim during the year
+####Medical expense premiums may count, but coverage for lost earnings is not medical care.
+}
+
+::health-provisions-33::A business owner pays premiums for overhead insurance that covers business expenses during a long disability. How are the premiums treated for tax purposes?{
+=They are a deductible business expense
+~They are never deductible
+~They are deductible only after a claim is paid
+~They are treated as a personal medical expense
+####Business overhead premiums are deductible. Premiums for coverage of the owner's own lost earnings are not.
+}
+
+::health-provisions-34::What is the purpose of medical underwriting?{
+~To set the order in which two health plans pay the same bill
+=To judge the applicant's health and decide on coverage, price and limits
+~To decide how much the insurer owes on a claim already filed
+~To certify that an insured needs long-term care services
+####Underwriting happens at application. Claim decisions and coordination of benefits come later.
+}
+
+::health-provisions-35::An insurer declines Amir's application based on information in a consumer report. Under the Fair Credit Reporting Act, what must it give him?{
+~A temporary policy that stays in force until he finds other coverage
+=Notice of the adverse action and contact details for the reporting agency
+~A written promise to approve him if he applies again in a year
+~A copy of the insurer's underwriting manual and rate tables
+####A user who takes adverse action based on a report must tell the consumer and identify the agency that supplied it.
+}
+
+::social-insurance-1::Omar, who has Original Medicare, needs a wheelchair for use at home. Which part of Medicare helps cover this durable medical equipment?{
+=Part B
+~Part A
+~A Medigap policy alone
+~Part D
+####Durable medical equipment falls under Part B. Part A is for inpatient, skilled nursing, hospice and some home health care, and Medigap only helps with cost sharing.
+}
+
+::social-insurance-2::Medicare Part C is best described as which of the following?{
+=A private plan approved by Medicare that provides Part A and Part B benefits
+~A stand-alone drug plan that is added to Original Medicare
+~A federal and state program for people with low income and few assets
+~A supplement that pays the cost sharing left over by Original Medicare
+####Part C is Medicare Advantage, another way to get Part A and Part B benefits. The supplement is Medigap, which is a different product.
+}
+
+::social-insurance-3::Teresa is turning 65 and is not covered by any job-based plan. When does her first chance to sign up for Part A and Part B run?{
+~From October 15 to December 7 of the year she turns 65
+~From the month she turns 65 to 6 months after that month
+=From 3 months before the month she turns 65 to 3 months after it
+~From 8 months before the month she turns 65 to the month itself
+####The initial enrollment period covers the birthday month plus 3 months on each side. October 15 to December 7 is the yearly open enrollment for plan changes.
+}
+
+::social-insurance-4::Ray kept working past 65 and was covered by his employer's group plan. After he stops working, how long is his Special Enrollment Period to sign up for Part B?{
+=8 months
+~6 months
+~63 days
+~3 months
+####The period is 8 months from the end of work, even if Ray elects COBRA. Six months is the length of Medigap open enrollment.
+}
+
+::social-insurance-5::A person under 65 receives Social Security disability benefits and does not have ALS or kidney failure. After how many months of benefit entitlement does Medicare begin?{
+~12 months
+=24 months
+~5 months
+~36 months
+####Medicare generally starts after 24 months of disability benefit entitlement. Five months is the waiting period for the cash disability benefit itself.
+}
+
+::social-insurance-6::Which condition lets a person get Medicare without the usual 24-month wait that applies to disability?{
+=Amyotrophic lateral sclerosis (ALS)
+~Type 1 diabetes
+~Parkinson's disease
+~Multiple sclerosis
+####Federal law waives the 24-month wait for ALS. End stage renal disease has its own separate entitlement rules.
+}
+
+::social-insurance-7::The yearly Medicare open enrollment period for changing Medicare Advantage and drug plans runs from\:{
+~January 1 to March 31
+=October 15 to December 7
+~April 1 to June 30
+~November 1 to January 31
+####October 15 to December 7 is the fall period. January 1 to March 31 is only for people already in a Medicare Advantage plan.
+}
+
+::social-insurance-8::For Medicare Part A to cover a stay in a skilled nursing facility under Original Medicare, the patient generally must first have\:{
+~Enrolled in a Part D plan before entering the facility
+~Paid for 90 days of nursing home care out of pocket
+=An inpatient hospital stay of at least 3 days in a row
+~An outpatient observation stay of at least 2 nights
+####The qualifying stay is at least 3 inpatient days, not counting the discharge day. Time under observation does not count.
+}
+
+::social-insurance-9::The federal Medigap open enrollment period lasts how long, and when does it start?{
+~6 months, starting each year on the policyholder's birthday
+~7 months, starting 3 months before the 65th birthday month
+~8 months, starting with the month a person stops working
+=6 months, starting with the first month a person is 65 or older and has Part B
+####It is a one-time 6-month period tied to being 65 or older and enrolled in Part B. The 7-month window is for signing up for Medicare itself.
+}
+
+::social-insurance-10::During their Medigap open enrollment period, a 65-year-old with diabetes applies for a policy. What may the insurer do?{
+~Decline the application because the condition existed before
+=Accept the application without using health to deny it or raise the price
+~Charge a higher premium because of the diabetes
+~Sell only the plan with the fewest benefits
+####In open enrollment the insurer cannot use medical underwriting to refuse or surcharge. A waiting period for preexisting conditions may still apply in some cases.
+}
+
+::social-insurance-11::Two insurers each sell a Medigap Plan G in the same state (one that uses the standard lettered plans). What can differ between the two policies?{
+~The basic benefits
+=The premium charged
+~The list of services Medicare approves
+~The amount of the Part B coinsurance paid
+####Plans with the same letter have the same basic benefits, so price is what differs.
+}
+
+::social-insurance-12::Grace buys a new Medigap policy to replace her old one while still in her open enrollment period. How long does she have to decide whether to keep the new policy?{
+=30 days
+~10 days
+~60 days
+~90 days
+####Medigap has a 30-day free look. She should not cancel the old policy until she decides, and pays both premiums for that month.
+}
+
+::social-insurance-13::Which of these do Medigap plans generally NOT cover?{
+~Cost sharing for hospice care
+=Hearing aids
+~Part B copayments
+~Part A coinsurance
+####Medigap generally leaves out hearing aids, dental and vision care and long-term care. It is built around cost sharing on Medicare-covered services.
+}
+
+::social-insurance-14::Medicaid is best described as\:{
+~A private supplement that states require Medicare members to buy
+~A state program that pays cash to workers who are disabled
+=A joint federal and state program for people with limited income and resources
+~A federal program for people 65 and older, funded by payroll taxes
+####Medicaid is run jointly and is based on financial need, with rules that differ by state. The age 65 program is Medicare.
+}
+
+::social-insurance-15::Lin has both Medicare and full Medicaid and receives a service that both cover. Which pays first?{
+~Medicaid
+~They split the bill equally
+=Medicare
+~Whichever Lin enrolled in first
+####Medicare pays first for dual eligibles. Medicaid is the payer of last resort.
+}
+
+::social-insurance-16::For Social Security, a worker is permanently fully insured once they have earned how many quarters of coverage?{
+~30
+=40
+~20
+~6
+####Forty quarters, about 10 years of work, gives fully insured status for life. Six quarters is the minimum for younger workers in some cases.
+}
+
+::social-insurance-17::A worker who dies is currently insured if they had at least\:{
+~13 quarters of coverage in the 6 years before death
+~20 quarters of coverage in the 40-quarter period ending with death
+~40 quarters of coverage at any time before death
+=6 quarters of coverage in the 13-quarter period ending with death
+####Currently insured means 6 of the last 13 quarters. The 20 of 40 test belongs to disability insured status.
+}
+
+::social-insurance-18::Which definition of disability applies to Social Security disability benefits for most workers?{
+~Unable to perform two activities of daily living for at least 90 days
+~Unable to earn the same pay as before for at least 24 months
+~Unable to do the duties of one's own occupation for at least 6 months
+=Unable to do any substantial gainful activity, for at least 12 months or until death
+####The test is strict\: any substantial gainful activity, with an impairment expected to last 12 months or result in death. Own occupation wording is found in private policies.
+}
+
+::social-insurance-19::The waiting period before Social Security disability benefits can begin is generally\:{
+=5 full months
+~30 days
+~12 full months
+~24 full months
+####The law sets a waiting period of 5 consecutive months. The 24-month figure relates to Medicare eligibility.
+}
+
+::social-insurance-20::Which surviving spouse may qualify for a Social Security benefit before age 60 because of a child in their care?{
+=One caring for the deceased worker's child under age 16 who is entitled to benefits
+~One who has a child from a later marriage that is under age 18
+~One caring for any grandchild under age 21 who lives in the home
+~One caring for the deceased worker's child of any age who is in college
+####The mother's or father's benefit requires an entitled child in care, and a child 16 or older counts only if disabled.
+}
+
+::social-insurance-21::Without any disability, the earliest age at which a widow or widower can receive a survivor benefit based on age is\:{
+=60
+~62
+~55
+~65
+####Aged survivor benefits can start at 60, or at 50 if disabled. Age 62 is the earliest for a worker's own retirement benefit.
+}
+
+::social-insurance-22::How much is the one-time Social Security lump-sum death payment?{
+~$2,500
+=$255
+~One month of the worker's full benefit
+~The worker's last month of wages
+####It is $255, a figure that has not changed in decades, and it goes to an eligible spouse or child.
+}
+
+::social-insurance-23::For workers who reach age 62 after 2021, Social Security full retirement age is\:{
+~65
+~70
+~66
+=67
+####Federal law sets 67 for this group. Early retirement remains available at 62 with a reduced benefit.
+}
+
+::social-insurance-24::COBRA generally applies to a group health plan when the employer normally had at least how many employees during the preceding year?{
+~100
+~15
+=20
+~50
+####Plans of employers with fewer than 20 employees are exempt from federal COBRA, though a state may have its own continuation law.
+}
+
+::social-insurance-25::Devon is laid off for reasons other than gross misconduct. For how long must COBRA continuation generally be available?{
+~36 months
+~12 months
+~29 months
+=18 months
+####Job loss or reduced hours gives 18 months. Thirty-six months applies to events such as divorce or a covered employee's death.
+}
+
+::social-insurance-26::Nora loses group health coverage because she divorces the covered employee. What is the maximum COBRA period for her?{
+~18 months
+~29 months
+~24 months
+=36 months
+####Divorce is a qualifying event with a 36-month maximum for the spouse.
+}
+
+::social-insurance-27::A qualified beneficiary is found by Social Security to have been disabled during the first 60 days of COBRA coverage and gives proper notice. The 18-month period can extend to\:{
+~48 months
+~24 months
+=29 months
+~36 months
+####The disability extension adds 11 months, for a total of 29.
+}
+
+::social-insurance-28::Which of these is a COBRA qualifying event?{
+=A dependent child losing dependent status under the plan
+~The employee being fired for gross misconduct
+~The employee choosing a cheaper plan at open enrollment
+~The insurer raising the group premium at renewal
+####Losing dependent status is a listed event. Termination for gross misconduct is expressly excluded.
+}
+
+::social-insurance-29::While an eligible employee is on FMLA leave, the employer must\:{
+=Keep group health coverage on the same conditions as if they were working
+~Move the employee to COBRA coverage at full cost
+~End coverage and reinstate it when the employee returns
+~Pay the employee's full share of the premium for them
+####FMLA requires health coverage to continue at the same level and conditions. The employee may still owe their normal share.
+}
+
+::social-insurance-30::Under the Affordable Care Act, a Silver plan is designed to pay about what share of covered costs for a standard population?{
+~80 percent
+~60 percent
+~90 percent
+=70 percent
+####Bronze is 60, Silver 70, Gold 80 and Platinum 90 percent actuarial value.
+}
+
+::social-insurance-31::Which of these is NOT one of the Affordable Care Act's essential health benefit categories?{
+=Adult dental care
+~Maternity and newborn care
+~Mental health and substance use disorder services
+~Prescription drugs
+####Dental and vision care are essential benefits for children, not for adults.
+}
+
+::social-insurance-32::If a parent's health plan covers dependents, a child can generally stay on it until age\:{
+=26
+~19
+~30
+~23
+####The federal rule is age 26. Some states allow longer.
+}
+
+::social-insurance-33::Under the Affordable Care Act, which is true of dollar limits on essential health benefits?{
+~Both are allowed if the insured is told in advance
+~Annual limits are allowed but lifetime limits are not
+~Lifetime limits are allowed but annual limits are not
+=Neither lifetime nor annual dollar limits are allowed
+####Both kinds of dollar limit are prohibited on essential health benefits. Limits may still apply to benefits that are not essential.
+}
+
+::social-insurance-34::Sam has heart disease and applies for individual health coverage during open enrollment. Under federal law, the insurer\:{
+~May accept Sam only if Sam had prior coverage
+~Must accept Sam but may exclude the heart disease for a year
+=Must accept Sam and may not exclude the heart disease
+~May decline Sam after reviewing medical records
+####Guaranteed availability requires acceptance in enrollment periods, and preexisting condition exclusions are banned.
+}
+
+::social-insurance-35::Under federal law on Medicare as secondary payer, a group health plan is primary for a worker aged 65 or older who is still actively employed when the employer has at least\:{
+~50 employees
+=20 employees
+~100 employees
+~10 employees
+####With 20 or more employees the employer plan pays first. The 100-employee line applies to people who have Medicare because of disability.
+}
+
+::social-insurance-36::A covered worker develops end stage renal disease and becomes entitled to Medicare. For how long is their group health plan generally the primary payer?{
+=30 months
+~36 months
+~12 months
+~18 months
+####The coordination period for kidney failure is 30 months, whatever the employer's size.
+}
+
+::social-insurance-37::Under the Age Discrimination in Employment Act, an employer may give older workers a smaller insurance benefit only if\:{
+=It spends at least as much on their benefit as on a younger worker's
+~The smaller benefit is the same for everyone over 40
+~They agree in writing when they are hired
+~They are already eligible for Social Security
+####This is the equal benefit or equal cost rule\: the actual payment or cost for an older worker must be no less than for a younger one.
+}
+
+::social-insurance-38::Which plan is generally outside ERISA?{
+~A group life plan a private law firm sponsors
+~A group health plan a private manufacturer sponsors
+=A health plan a city government sponsors for its employees
+~A disability plan a private retailer funds for its staff
+####Governmental and church plans are generally exempt from ERISA.
+}
+
+::social-insurance-39::ERISA requires a plan administrator to give each participant which document explaining the plan?{
+~An outline of coverage
+~A certificate of authority
+=A summary plan description
+~A statement of good health
+####The summary plan description tells participants their rights and benefits.
+}
+
+::social-insurance-40::Under the HIPAA Privacy Rule, the minimum necessary standard does NOT apply to\:{
+~Uses by office staff who schedule appointments
+=Disclosures to a health care provider for treatment
+~Disclosures to a business for payroll planning
+~Requests by a health plan for billing review
+####Treatment disclosures are excepted so that providers can get what they need to care for the patient.
+}
+
+::underwriting-1::What is meant by field underwriting?{
+~The home office setting the premium rate for each risk class
+=The producer gathering accurate information and screening the applicant for the insurer
+~An examiner from the state reviewing the insurer's issued policies
+~The claims staff investigating a death during the contest period
+####The producer is the insurer's first source of facts about the risk. Final acceptance and pricing belong to the underwriter.
+}
+
+::underwriting-2::The tendency of people with a higher chance of loss to seek insurance more than others is called\:{
+~Risk retention
+~Moral hazard
+=Adverse selection
+~Indemnity
+####Underwriting exists largely to control adverse selection. Moral hazard is about dishonest behavior.
+}
+
+::underwriting-3::While checking a completed life application, a producer sees that the applicant wrote the wrong year of a past surgery. What should the producer do?{
+~Ask the beneficiary to sign a note giving the right year
+=Have the applicant correct it and approve the change in writing
+~Correct the year quietly before sending the form to the insurer
+~Leave the error and tell the underwriter about it by phone
+####An application may not be altered by someone else without the applicant's written consent. Correcting it quietly is exactly what is forbidden.
+}
+
+::underwriting-4::Why does it matter that each health question on a life application is answered fully and accurately?{
+~The application is destroyed once issued, so it cannot be corrected later
+~The answers set the length of the grace period that the policy will carry
+~The answers decide whether the policy is allowed to have a named beneficiary
+=The application becomes part of the contract, and false answers can defeat a claim
+####Inaccurate or incomplete answers can lead to the policy being terminated or a claim denied.
+}
+
+::underwriting-5::An applicant pays the first premium and gets a conditional receipt. They die before the policy is issued, and the insurer finds they were insurable as applied for on the application date. What happens?{
+~Nothing is paid because no policy was delivered
+~Only the premium is returned
+~Half of the death benefit is payable
+=The death benefit is payable
+####A conditional receipt puts coverage back to the application date if the applicant met the insurability requirements.
+}
+
+::underwriting-6::Kofi pays a premium and receives a conditional insurability receipt. The insurer later finds that he was not insurable when he applied. What is the result?{
+~A policy must be issued at the standard rate
+~Coverage applies until the insurer's decision is mailed
+~The full death benefit applies for 30 days
+=No coverage took effect under the receipt
+####Coverage under a conditional receipt depends on meeting the insurability condition. Cover regardless of insurability is what a binding receipt gives.
+}
+
+::underwriting-7::Which receipt gives temporary coverage while the application is being processed, even if the applicant later proves uninsurable?{
+~Inspection receipt
+~Conditional receipt
+~Delivery receipt
+=Binding receipt
+####A binding (unconditional) receipt provides interim cover whether or not the applicant is insurable.
+}
+
+::underwriting-8::What does an attending physician statement (APS) give the underwriter?{
+~A report on the applicant's driving record and violations
+=Records and findings from a doctor who has treated the applicant
+~The applicant's history of earlier insurance applications
+~The producer's personal opinion of the applicant's health
+####An APS comes from the applicant's own treating doctor. Driving records come from a motor vehicle report.
+}
+
+::underwriting-9::Why might an insurer order a paramedical exam for a $1 million application but not for a $25,000 one?{
+~Exams are used only to set the premium payment mode
+=The larger amount at risk justifies the cost of more evidence
+~The exam fee is charged to the applicant only on large policies
+~Small policies are exempt by law from any underwriting
+####Insurers weigh the cost of evidence against the amount at risk, so requirements rise with face amount and age.
+}
+
+::underwriting-10::What is MIB, as used in life underwriting?{
+=A database of underwriting information shared by member insurers
+~A state fund that pays claims when an insurer becomes insolvent
+~A company that performs medical exams in applicants' homes
+~A federal agency that approves life insurance premium rates
+####Members report and check coded underwriting information, with the applicant's permission.
+}
+
+::underwriting-11::An underwriter finds that an applicant's MIB file conflicts with the application. What should the insurer do?{
+~Decline the application at once on the MIB record
+~Charge the highest rate class without asking questions
+=Investigate further before making an underwriting decision
+~Cancel any other policies the applicant already owns
+####Insurers may not base a decision on the MIB file alone without further investigation.
+}
+
+::underwriting-12::Under the Fair Credit Reporting Act, when an insurer orders an investigative consumer report, the applicant must be told in writing\:{
+~Only if the applicant asks about it
+~Only if the application is declined
+~Within 30 days after the report is received
+=Within 3 days after the report is first requested
+####The disclosure must be mailed or delivered not later than three days after the request, and tells the consumer they may ask for more detail.
+}
+
+::underwriting-13::An insurer charges Mei a higher premium based partly on a consumer report. What must the insurer do under the Fair Credit Reporting Act?{
+~Hand Mei the underwriter's complete working file
+~Ask the reporting agency to explain the decision to Mei
+=Give an adverse action notice naming the reporting agency
+~Refund the premium and close the application
+####The notice identifies the agency and tells the consumer of the right to a free copy and to dispute. The agency did not make the decision and cannot explain it.
+}
+
+::underwriting-14::An applicant in excellent health with no tobacco use and a clean family history is most likely to be placed in which class?{
+~Declined
+~Standard
+~Substandard
+=Preferred
+####Preferred classes are for better than average mortality. Standard is for average risk.
+}
+
+::underwriting-15::A substandard (rated) applicant is one who\:{
+=Can be insured, but at a higher than standard premium
+~Qualifies for the lowest premium the company offers
+~Cannot be insured by the company on any terms
+~Is insured at standard rates with no medical evidence
+####Substandard does not mean declined\: the extra mortality risk is priced with a table rating or extra premium.
+}
+
+::underwriting-16::In life insurance, when must an insurable interest exist?{
+~When the insured dies
+~Whenever the beneficiary is changed
+~Both when issued and at death
+=When the policy is taken out
+####Life insurance needs insurable interest at inception only. Property insurance is the line that needs it at the time of loss.
+}
+
+::underwriting-17::Which arrangement is stranger-originated life insurance (STOLI)?{
+~A married couple buy policies on each other to protect their household income
+=Investors with no tie to a senior arrange a policy on their life in order to own it
+~A policyowner later sells a policy they bought years ago for family protection
+~A company insures a key officer with the officer's written consent
+####In STOLI, strangers start the application as an investment. Selling a policy bought in good faith for real protection is an ordinary life settlement.
+}
+
+::underwriting-18::Which three elements make up a traditional life insurance premium?{
+~Morbidity, taxes and surrender charges
+~Mortality, dividends and reserves
+=Mortality, interest and expense
+~Face amount, cash value and loans
+####Life premiums reflect the cost of death claims, investment earnings and the insurer's expenses.
+}
+
+::underwriting-19::All else equal, if an insurer expects to earn more interest on invested premiums, the premium it needs to charge will be\:{
+~Higher
+~Unchanged
+~Doubled
+=Lower
+####Investment earnings help pay claims, so more expected interest means less premium is needed.
+}
+
+::underwriting-20::An insurer's table shows a death rate of 0.002 at a given age. Ignoring interest and expense, what is the mortality cost for $100,000 of one-year term insurance?{
+~$2,000
+~$20
+=$200
+~$500
+####Multiply the death rate by the amount\: 0.002 x $100,000 \= $200.
+}
+
+::underwriting-21::An applicant may usually choose to pay premiums annually, semiannually, quarterly or monthly. This choice is called the\:{
+=Premium mode
+~Premium class
+~Dividend option
+~Settlement option
+####The mode is how often premiums are paid. A class reflects risk, and settlement options concern how benefits are paid out.
+}
+
+::underwriting-22::Under NAIC Life Insurance Illustrations rules, a producer using an illustration must NOT\:{
+~Label the policy as a life insurance policy
+~Show guaranteed values beside non-guaranteed values
+=Suggest that non-guaranteed amounts are guaranteed
+~Give the applicant a copy of the illustration
+####Non-guaranteed elements may change, so presenting them as guaranteed is prohibited.
+}
+
+::underwriting-23::Under the NAIC illustration model, if a policy is issued other than as applied for, what must happen?{
+~The applicant must submit a new application within 30 days
+=A revised illustration must be signed no later than policy delivery
+~The original illustration stays in force until the first anniversary
+~No illustration is needed once the policy has been issued
+####The revised illustration matches the policy actually issued and is signed by the applicant and producer by delivery.
+}
+
+::underwriting-24::Under the NAIC Life Insurance Disclosure model, when must the buyer's guide generally be given?{
+~At the first policy anniversary
+=Before the insurer accepts the first premium
+~Only when the applicant asks for it in writing
+~Within 60 days after the policy is issued
+####It comes before the initial premium is accepted. It may come with the policy if there is an unconditional refund period of at least 10 days.
+}
+
+::underwriting-25::What does a life insurance policy summary describe?{
+~The insurer's underwriting rules for each risk class
+=The values and elements of the particular policy being considered
+~General advice on comparing the basic types of life insurance
+~The producer's commission schedule for the sale
+####The summary is about the specific policy, such as premiums, death benefit and cash values. General buying advice is the buyer's guide.
+}
+
+::underwriting-26::Under the NAIC replacement model, what goes with each application that a producer initiates?{
+~A medical exam report less than 30 days old
+~A receipt showing the old policy has been surrendered
+~A letter from the existing insurer approving the new purchase
+=A statement signed by applicant and producer on whether there are existing policies
+####The signed statement comes first. If the answer is no, the producer's replacement duties are complete.
+}
+
+::underwriting-27::Under the NAIC replacement model, when the applicant has existing coverage and a replacement notice is required, the producer must\:{
+~Give the notice orally with no signatures needed
+~Send the notice only to the insurer being replaced
+=Present and read the notice no later than when taking the application
+~Mail the notice within 30 days after the policy is delivered
+####The notice is signed by applicant and producer and left with the applicant. The applicant may decline to have it read aloud.
+}
+
+::underwriting-28::Under the NAIC replacement model, how long does the owner have to return a replacement policy for a full refund?{
+~60 days from issue
+=30 days from delivery
+~10 days from delivery
+~20 days from application
+####The replacing insurer must give a 30-day right to return, longer than the usual free look.
+}
+
+::underwriting-29::A policy was applied for without payment. At delivery, the insurer requires a statement of good health. What does the statement confirm?{
+=The insured's health has not changed for the worse since the application
+~The beneficiary is in good health and able to claim
+~The producer examined the insured and found no illness
+~The insured will take a new medical exam every year
+####The first premium must be paid while the insured is in good health and insurable.
+}
+
+::underwriting-30::Under a HIPAA authorization to release medical information to an insurer, which item is required?{
+~A statement from the insurer's actuary
+=An expiration date or event
+~The applicant's beneficiary
+~The producer's license number
+####A valid authorization describes the information, who discloses and receives it, the purpose, an expiration, and the signature.
+}
+
+::underwriting-31::Dana signed a HIPAA authorization and then changed their mind. Which is true?{
+~Only the insurer may cancel the authorization
+~Revoking it erases information already properly disclosed
+~Dana cannot revoke it once the application is submitted
+=Dana may revoke it in writing, except as to action already taken on it
+####An authorization can be revoked in writing, but that does not undo reliance already placed on it.
+}
+
+::underwriting-32::An applicant asks to backdate a new life policy by a few months. What is the usual reason?{
+~To lengthen the free look period
+~To avoid paying for the earlier months
+~To skip the underwriting process
+=To get the premium for a younger age
+####Backdating can save age. Premiums are owed from the earlier date, and states limit how far back a policy may go.
+}
+
+::regulation-1::Under the McCarran-Ferguson Act, who has the main role in regulating the business of insurance?{
+~The National Association of Insurance Commissioners
+~The U.S. Department of the Treasury
+~The Federal Trade Commission
+=The individual states
+####The Act makes insurance subject to state laws on regulation and taxation. The NAIC helps state regulators coordinate but is not itself the regulator.
+}
+
+::regulation-2::Congress passes a general business law that does not mention insurance, and it would override part of a state's insurance regulatory statute. Under the McCarran-Ferguson Act, what is the result?{
+~The insurer may choose which of the two laws to follow
+~The federal law controls because it is newer
+~The state law is void until the legislature passes it again
+=The state insurance law is not overridden
+####A federal law does not supersede a state law regulating insurance unless it specifically relates to the business of insurance.
+}
+
+::regulation-3::Which statement best describes the National Association of Insurance Commissioners (NAIC)?{
+~A fund that pays the claims of insolvent insurers
+=An organization of state regulators that sets standards and drafts model laws
+~A trade group of insurers that sets premium rates
+~A federal agency that licenses and examines every insurer
+####The NAIC is governed by the chief insurance regulators of the states and supports them. Its models have force only when a state adopts them.
+}
+
+::regulation-4::An insurer is described as an admitted company in a state. What does that mean?{
+~It was organized under that state's laws in every case
+~It has passed the state's producer examination
+=It is licensed to do business in that state
+~It sells only surplus lines coverage there
+####An admitted insurer is licensed (authorized) in the state, whether or not it was formed there. A company formed there is called domestic.
+}
+
+::regulation-5::Under the NAIC Model Law on Examinations, how often must the commissioner examine every insurer licensed in the state, at a minimum?{
+=Once every five years
+~Once every two years
+~Once every ten years
+~Once every year
+####The commissioner may examine as often as they see fit, but not less than once every five years.
+}
+
+::regulation-6::What is the purpose of a state insurance guaranty fund?{
+~To insure bank deposits held by insurance companies
+~To guarantee the investment returns on variable products
+=To cover policyholder obligations of insolvent insurers
+~To pay producers' commissions when an insurer is late
+####Guaranty funds protect policyholders and claimants when an insurer fails, up to limits set by law.
+}
+
+::regulation-7::Under the NAIC Life and Health Insurance Guaranty Association Model Act, what is the most the association covers in life insurance death benefits on one life?{
+~$100,000
+~$500,000
+~$250,000
+=$300,000
+####The model sets $300,000 for death benefits, with no more than $100,000 of it in net cash surrender values. $250,000 is the annuity figure and $500,000 is for health benefit plans.
+}
+
+::regulation-8::Under the NAIC Property and Casualty Insurance Guaranty Association Model Act, a claimant has a covered liability claim of $650,000 against an insolvent insurer, within the policy limit. Workers' compensation is not involved. What is the most the association pays on it?{
+~$10,000
+~$650,000
+=$500,000
+~$300,000
+####The model caps covered claims other than workers' compensation and unearned premium at $500,000 per claimant. $10,000 is the cap for return of unearned premium.
+}
+
+::regulation-9::A producer wants to tell a prospect that the policy is safe to buy because the state guaranty association stands behind it. Under the NAIC guaranty association model, is this allowed?{
+=No, the association may not be used to sell insurance
+~Yes, but only for life insurance and annuities
+~Yes, as long as the coverage limits are stated correctly
+~Only if the insurer approves the wording in writing
+####The model prohibits advertisements or statements that use the existence of the guaranty association to sell or solicit insurance.
+}
+
+::regulation-10::Under the NAIC Producer Licensing Model Act, a person must be licensed for a line of authority in order to do what with insurance in the state?{
+~Investigate, adjust or settle claims on it
+=Sell, solicit or negotiate it
+~Print or distribute general advertising about it
+~Underwrite, rate or classify it
+####Section 3 requires a license to sell, solicit or negotiate. Underwriting and claim work by insurer employees are listed exceptions.
+}
+
+::regulation-11::Under the NAIC Producer Licensing Model Act, which person needs an insurance producer license?{
+~A salaried underwriter who earns no commission
+~A benefits clerk who runs their own employer's group plan and gets nothing from the insurer
+~A claims adjuster employee of an insurer who settles claims and earns no commission
+=An agency receptionist who urges callers to apply for a particular insurer's policy
+####Urging someone to apply for insurance from a particular company is soliciting. The other three fall within the Act's exceptions.
+}
+
+::regulation-12::As defined in the NAIC Producer Licensing Model Act, what does "negotiate" mean?{
+~To agree with an insurer on the commission rate a producer will earn
+~To advertise an insurer's products in media that reach several states
+=To confer with or advise a purchaser about a contract's benefits, terms or conditions
+~To exchange a contract of insurance for money on behalf of an insurer
+####Negotiating is direct advice about a particular contract by someone who sells it or obtains it. Exchanging a contract for money is the definition of "sell".
+}
+
+::regulation-13::Under the NAIC Producer Licensing Model Act, which line of authority covers insurance against legal liability for injury or property damage?{
+~Credit
+=Casualty
+~Property
+~Personal lines
+####Casualty is coverage against legal liability. Property covers direct or consequential loss or damage to property itself.
+}
+
+::regulation-14::Under the NAIC Producer Licensing Model Act, what is one condition for a nonresident to receive a license in another state?{
+~Keeping an office and a mailing address in the other state
+~Having held a resident license for at least five years
+=Being licensed as a resident and in good standing in their home state
+~Passing the other state's full written examination first
+####Nonresident licensing rests on the home state license plus reciprocity, without a new examination.
+}
+
+::regulation-15::Under the NAIC Producer Licensing Model Act, a producer licensed in one state moves their legal residence to another and applies for a resident license there. Within how many days of establishing residence must they apply to keep the exemption from prelicensing and examination?{
+=90 days
+~120 days
+~30 days
+~180 days
+####The model gives 90 days. The 30-day rule is for filing a change of address.
+}
+
+::regulation-16::Under the NAIC Producer Licensing Model Act, what is the longest period for which a temporary producer license may be issued?{
+~30 days
+~One year
+~90 days
+=180 days
+####Section 11 limits a temporary license to no more than 180 days.
+}
+
+::regulation-17::Under the NAIC Producer Licensing Model Act (in states that use appointments), who files the notice of appointment and when?{
+=The insurer, within 15 days of the agency contract or the first application
+~The producer, within 30 days of passing the examination
+~The producer, before receiving a license from the commissioner
+~The insurer, within 90 days of the first policy renewal
+####Appointment is the insurer's filing that makes a licensed producer its agent. The clock runs from the contract date or the first application.
+}
+
+::regulation-18::Under the NAIC Producer Licensing Model Act, an insurer ends a producer's appointment because the producer misused premium money. What must the insurer do?{
+~Report it at the insurer's next financial examination
+~Keep the reason private to avoid a defamation claim
+=Notify the commissioner within 30 days of the termination
+~Notify the commissioner only if the producer is later convicted
+####Termination for cause must be reported within 30 days, and the model gives immunity for reports made without actual malice.
+}
+
+::regulation-19::Under the NAIC Producer Licensing Model Act, another state fines a producer in an administrative action. When must the producer report it to the commissioner of this state?{
+~At the next license renewal
+=Within 30 days of the final disposition
+~Only if the other state revoked the license
+~Within 90 days of the final disposition
+####Section 17 requires a report within 30 days with a copy of the order, whatever the penalty.
+}
+
+::regulation-20::Under the NAIC Producer Licensing Model Act, a producer is charged with a crime. What starts the 30-day period for reporting the prosecution to the commissioner?{
+~The date of sentencing
+=The initial pretrial hearing date
+~The date of conviction
+~The date of the arrest
+####A criminal prosecution is reported within 30 days of the initial pretrial hearing, without waiting for a verdict.
+}
+
+::regulation-21::Under the NAIC Producer Licensing Model Act, which of these is NOT listed as a ground for suspending or revoking a producer's license?{
+~Forging another person's name on an insurance application
+~Knowingly accepting insurance business from an unlicensed person
+=Failing to meet an insurer's annual sales quota
+~Failing to comply with a court order for child support
+####Sales volume is a matter between producer and insurer. The other three are listed causes in Section 12.
+}
+
+::regulation-22::Under the NAIC Producer Licensing Model Act, a producer was properly licensed when they sold a policy and has since let the license end. May they be paid renewal commissions on that sale?{
+=Yes, because they were licensed when the sale was made
+~No, commissions may go only to a person licensed on the date of payment
+~Only for the first 12 months after the license ends
+~Only if a licensed producer countersigns each payment
+####Section 13 allows renewal and deferred commissions if the person was licensed at the time of the sale.
+}
+
+::regulation-23::A producer tells a prospect that a whole life policy's dividends are guaranteed when they are not. Under the NAIC Unfair Trade Practices Act, which practice is this?{
+=Misrepresentation
+~Rebating
+~Unfair discrimination
+~Defamation
+####Misstating the benefits, terms or dividends of a policy is misrepresentation.
+}
+
+::regulation-24::A producer uses a misleading comparison to persuade a client to drop a policy and buy one from a different insurer. What is this usually called?{
+~Churning
+=Twisting
+~Rebating
+~Coercion
+####Twisting moves the client to another insurer by misleading statements. Churning uses the existing policy's values to buy a new one from the same insurer.
+}
+
+::regulation-25::A producer persuades a client to use the cash value of a life policy to buy a new policy from the same insurer, mainly to earn a new commission, with no real benefit to the client. What is this usually called?{
+~Commingling
+~Twisting
+~Boycott
+=Churning
+####Churning is replacement within the same insurer for compensation. Twisting involves moving the business to another insurer by misleading the client.
+}
+
+::regulation-26::An applicant is offered $100 of the producer's commission back in cash if they buy a life policy, and the policy says nothing about it. Under the NAIC Unfair Trade Practices Act, this is{
+~twisting
+=rebating
+~a permitted dividend
+~defamation
+####Giving part of the premium or anything of value not specified in the policy as an inducement to buy is a rebate, unless a stated exception applies.
+}
+
+::regulation-27::Under the NAIC Unfair Trade Practices Act, circulating a false statement about another insurer's financial condition that is calculated to injure it is called{
+=defamation
+~unfair discrimination
+~misrepresentation of a policy
+~coercion
+####The model's defamation rule covers false or maliciously critical statements about an insurer's finances.
+}
+
+::regulation-28::Several agencies agree to refuse business from any client who also buys from a new competitor, which restrains trade in insurance. Under the NAIC Unfair Trade Practices Act, this falls under{
+=boycott, coercion and intimidation
+~defamation
+~false financial statements
+~rebating
+####An agreement or concerted act of boycott that tends to restrain insurance trade or create a monopoly is prohibited.
+}
+
+::regulation-29::Under the NAIC Unfair Trade Practices Act, which is unfair discrimination in life insurance?{
+~Declining an applicant who has a terminal illness
+~Charging a smoker more than a nonsmoker of the same age
+~Charging an older applicant more than a younger one
+=Charging different rates to people of the same class and equal life expectancy
+####Differences based on real differences in risk are permitted underwriting. Treating equal risks unequally is not.
+}
+
+::regulation-30::A lender tells a borrower that a home loan will be approved only if the homeowners policy is bought through the lender's own agency. Under the NAIC Unfair Trade Practices Act, this is{
+=prohibited, since the borrower may choose the insurer and producer
+~allowed if the lender's premium is the lowest available
+~prohibited only when the lender is not a licensed producer
+~allowed, since insurance may be required for a loan
+####A lender may require acceptable insurance but may not require that it be bought from a particular insurer or producer.
+}
+
+::regulation-31::Under the NAIC Unfair Claims Settlement Practices Act, when does an act such as failing to acknowledge claim letters promptly become an improper claims practice?{
+=When done flagrantly or often enough to show a general business practice
+~Only after a court has awarded the claimant punitive damages
+~Only when the claimant has hired a lawyer
+~When it happens even once by honest mistake
+####The model reaches flagrant conduct in conscious disregard of the law, or conduct frequent enough to indicate a business practice.
+}
+
+::regulation-32::Under the NAIC Unfair Claims Settlement Practices Act, which of these is a listed unfair claims practice?{
+~Asking a claimant for a proof of loss form
+~Denying a claim for a loss the policy excludes, with the reason explained
+~Paying a claim in full while naming the coverage it falls under
+=Refusing to pay claims without a reasonable investigation
+####Denying without investigating is listed. The other choices describe ordinary, proper claim handling.
+}
+
+::regulation-33::A producer deposits clients' premium payments into the same bank account that holds the agency's operating money. What is this called?{
+~Twisting
+=Commingling
+~Churning
+~Rebating
+####Commingling is keeping fiduciary funds and other funds in one account. States limit or forbid it because the premium money belongs to others.
+}
+
+::regulation-34::Under 18 USC 1033, a person once convicted of a felony involving dishonesty or breach of trust wants to work in the business of insurance affecting interstate commerce. What do they need?{
+~A letter from the hiring insurer accepting the risk
+=Written consent from an insurance regulatory official that refers to this law
+~A wait of seven years after completing the sentence
+~A new producer examination with a passing score
+####Without that written consent, willfully taking part is itself a federal crime. No waiting period removes the bar.
+}
+
+::regulation-35::Under 18 USC 1033, an agency employee willfully takes $20,000 of premiums for personal use, without endangering any insurer's soundness. What is the maximum prison term?{
+~15 years
+~1 year
+~5 years
+=10 years
+####Embezzlement above $5,000 carries up to 10 years. The 1-year limit is for $5,000 or less, and 15 years applies when it helps put an insurer into receivership.
+}
+
+::regulation-36::An insurer charges an applicant a higher premium partly because of information in a consumer report. What does the Fair Credit Reporting Act require?{
+~Deletion of the report after the policy is issued
+=An adverse action notice naming the consumer reporting agency
+~A refund of the first year's premium difference
+~Written approval from the state commissioner
+####The user must give notice of the adverse action, identify the agency, and tell the consumer of the right to a free copy and to dispute.
+}
+
+::regulation-37::Under the Gramm-Leach-Bliley Act, before a financial institution such as an insurer shares nonpublic personal information with a nonaffiliated third party, what must the consumer generally be given?{
+=Notice and a chance to opt out
+~A payment for each use of the information
+~A written opt-in form signed before a notary
+~Nothing, if the third party promises to keep it private
+####The general rule is notice plus an opportunity to say no. There are exceptions, such as processing a transaction the consumer asked for.
+}
+
+::regulation-38::Under the federal telemarketing rules (47 CFR 64.1200), a producer in New York calls a residential number in California to solicit insurance, with no prior permission. When may the call be made?{
+~Between 9 a.m. and 8 p.m. New York time
+=Between 8 a.m. and 9 p.m. California time
+~At any hour on weekdays
+~Between 8 a.m. and 9 p.m. New York time
+####The window is 8 a.m. to 9 p.m. local time where the called person is.
+}
+
+::regulation-39::Under 47 CFR 64.1200, an agency relying on the safe harbor for the National Do Not Call Registry must call from a copy of the registry obtained no more than how many days before the call?{
+~180 days
+~90 days
+=31 days
+~10 days
+####The registry version used must be no more than 31 days old, with records of the process kept.
+}
+
+::regulation-40::A person on a telemarketing call asks an agency not to call again. Under 47 CFR 64.1200, how long may the agency take at most to honor the request?{
+~90 calendar days
+~30 calendar days
+=10 business days
+~31 calendar days
+####The request is recorded when made and honored within a reasonable time not exceeding 10 business days. It then lasts 5 years.
+}
+
+::regulation-41::Under the Telephone Consumer Protection Act rules, a producer wants to send sales messages in a prerecorded voice to a consumer's residential line. What is generally needed first?{
+~A published business address for the producer
+~Nothing, if the call is made before 9 p.m.
+=The consumer's prior express written consent
+~A listing of the producer's license number with the carrier
+####Prerecorded advertising or telemarketing calls to residential lines require prior express written consent.
+}
+
+::regulation-42::A producer sends a marketing email to people who did not ask for it. Which item does the CAN-SPAM Act require the message to include?{
+~The producer's Social Security number
+~A copy of the producer's state license
+=A valid physical postal address of the sender
+~The full policy form being advertised
+####A commercial email needs identification as an advertisement, a way to opt out and a valid physical postal address.
+}
+
+::regulation-43::Under the NAIC Insurance Fraud Prevention Model Act, a producer reasonably believes a client's claim is fraudulent. What must the producer do?{
+=Report the information to the commissioner
+~Return the claim to the client and keep quiet
+~Settle the claim for a smaller amount
+~Report it only after a court finds fraud
+####People engaged in the business of insurance must report knowledge or reasonable belief of a fraudulent insurance act, and get civil immunity if there is no actual malice.
+}
+
+::regulation-44::An applicant asks a producer to leave a recent serious diagnosis off a health insurance application so the premium will be lower, and the producer agrees. How does the NAIC Insurance Fraud Prevention Model Act treat this?{
+~As a matter only between the applicant and the insurer
+=As a fraudulent insurance act
+~As fraud only if a claim is later filed for that condition
+~As permitted if the applicant signs the application
+####Knowingly, with intent to defraud, concealing a material fact in an application, or helping to do it, is a fraudulent insurance act. No claim is needed.
+}
+
+::regulation-45::A client's check for a premium reaches a producer, who uses it to pay office rent and plans to send the insurer the money next month. Under the NAIC Producer Licensing Model Act, what is this?{
+~Proper if the policy stays in force throughout
+~Proper, as long as the insurer is paid before the due date
+~A matter for discipline only after a criminal conviction
+=Cause for license discipline, even if the money is later repaid
+####Improperly withholding, misappropriating or converting money received in the business is itself a listed cause. Repayment does not undo it.
+}
