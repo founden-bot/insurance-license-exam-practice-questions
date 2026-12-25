@@ -99,6 +99,6 @@ Some insurers pay for the course and the exam, or hire you first and give you we
 
 They were written with AI from published rules: the NAIC's glossary and model laws, federal law and the state departments' own guides. A second model answered every question without seeing the key, and each one the two did not agree on was left out. No licensed instructor has reviewed them. They cover the general part of the exam, which every state shares; your state's own law questions are not in them.
 
-Found a mistake? Open an issue and we correct it here, on the site and in the files.
+Found a mistake? Write to hello@salesjobs.now and we correct it here, on the site and in the files.
 
 Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=insurance-exam), a free job board for salespeople. Free to reuse with credit (CC BY 4.0).
